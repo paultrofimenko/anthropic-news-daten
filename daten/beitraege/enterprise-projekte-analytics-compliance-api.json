@@ -1,0 +1,13 @@
+{
+  "id": "enterprise-projekte-analytics-compliance-api",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "titel_original": "Analytics API and Compliance API cover the new projects experience",
+  "titel_de": "Neue Projekte (Beta): Analytics API und Compliance API ziehen nach",
+  "kurz_de": "Für Claude Enterprise (Beta) meldet die Analytics API die tägliche Nutzung der neuen Projekte unter `GET /v1/organizations/analytics/projects`. Die Compliance API deckt diese Projekte und ihre Remote-Sessions jetzt ebenfalls ab.",
+  "briefing_de": "Release Notes vom 30. November 2026, für die neue Projekte-Erfahrung (Beta für Claude-Enterprise-Organisationen):\n- Enterprise Analytics API: tägliche Nutzung der neuen Projekte unter `GET /v1/organizations/analytics/projects`. Der klassische Endpunkt für Projekte meldet nur klassische Projekte.\n- Compliance API: Die Projekt-Endpunkte liefern diese Projekte mit `is_coordinated` auf `true` und IDs, die mit `chan_` beginnen; die Endpunkte für Remote-Sessions liefern deren Sessions.\n- Neuer Filter `project_ids[]` auf der Remote-Session-Liste: gibt die Sessions der genannten Projekte zurück und nimmt nur die IDs dieser Projekte.",
+  "arbeitsweise_de": "Nur relevant für Claude-Enterprise-Organisationen, die die Beta der neuen Projekte nutzen und Analytics oder Compliance API auswerten.",
+  "bereich": "unternehmen",
+  "datum": "2026-11-30",
+  "wichtig": false
+}

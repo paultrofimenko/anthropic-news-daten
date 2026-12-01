@@ -1,0 +1,13 @@
+{
+  "id": "claude-code-2-1-333",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.333",
+  "titel_de": "Claude Code 2.1.333: REVIEW.md, viele neue Mod-Schnittstellen und Fixes",
+  "kurz_de": "Fassung 2.1.333 liest für lokale `/code-review`-Läufe die REVIEW.md des Standardbranches, erlaubt das Stoppen einzelner Workflow-Agenten und erweitert die Mod-Schnittstellen stark. Dazu viele Fixes zu Hängern.",
+  "briefing_de": "Neu in Fassung 2.1.333:\n- `/code-review`: Lokale Reviews folgen der REVIEW.md im Wurzelverzeichnis des Standardbranches deines Repositorys.\n- Claude kann einen einzelnen laufenden Agenten eines Workflows stoppen, während die anderen weiterlaufen.\n- Gateway: Das 429 bei erreichtem Ausgabelimit eines Nutzers enthält `error.details.error_code: spend_limit_reached`.\n- Mods: viele neue Möglichkeiten, u. a. `$.http.stream`, `$.session.load`, `$.model.stream`, Compare-and-set für Dateien und `$.store`, eigene OpenTelemetry-Ereignisse (`claude_code.plugin_event`) und neue Render-Stellen im Terminal. `claude plugin validate` zeigt jetzt Namen und eine `Runs`-Liste; `/plugin` hat einen Built-in-Tab.\n- Fixes u. a.: Hänger bei langsamem `git status`, bei großen Dateien/MCP-Ergebnissen und HTTP-MCP-Servern ohne GET-Stream, Speicher- und CPU-Last unter Linux, `!`-Befehle in Cloud- und Headless-Sessions, die von Standardeingabe lesen, und Endlosschleifen durch `asyncRewake`-Hooks (jetzt nach 8 Wecks in Folge Schluss).",
+  "arbeitsweise_de": "Wer Mods schreibt, sollte Tests prüfen, die `next.origin` exakt vergleichen: Es gibt neue Felder (`pluginId`, wo zutreffend `isOfficial`). Eine REVIEW.md im Standardbranch steuert nur lokale `/code-review`-Läufe. Die Fixes betreffen nur die genannten Fälle.",
+  "bereich": "claude-code",
+  "datum": "2026-12-01",
+  "wichtig": false
+}

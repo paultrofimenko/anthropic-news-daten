@@ -1,0 +1,13 @@
+{
+  "id": "server-firmware-schwachstelle-18-jahre",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+  "titel_original": "Finding and fixing an 18-year-old vulnerability in server firmware",
+  "titel_de": "Claude findet 18 Jahre alte Schwachstelle in Server-Firmware",
+  "kurz_de": "Ein unveröffentlichtes internes Forschungsmodell fand in EDK II die Schwachstelle CVE-2026-97631 (Remote Code Execution beim PXE-Netzwerkboot), seit April 2008 im Code. Der Fix ist seit 15. Oktober im Referenzcode.",
+  "briefing_de": "Veröffentlicht am 30. November 2026 vom Frontier Red Team:\n- Ein unveröffentlichtes internes Forschungsmodell fand im Netzwerk-Code von EDK II, dem Open-Source-Projekt hinter den meisten Server-Firmwares, CVE-2026-97631: Remote Code Execution im PXE-Treiber, vor dem Laden des Betriebssystems. TianoCore bewertet sie mit 9,5 von 10 (CVSS 4.0). Der Code stammt von April 2008.\n- Betroffen sind Maschinen, die per Netzwerk booten; Systeme, die nur von lokaler Platte booten, sind nicht betroffen. Ursache sind zwei Fehler in der Kopierschleife für ICMP-Fehlermeldungen.\n- Claude entwarf auch den Patch; TianoCore übernahm eine verfeinerte Fassung am 15. Oktober. Ein Team von Google fand die Lücke etwa gleichzeitig unabhängig; die Offenlegung lief über die Akrites-Initiative.\n- Bis der Fix auf ausgelieferten Maschinen ankommt, erwartet Anthropic Monate. Bis dahin helfen: Provisionierungsnetze isolieren und Netzwerk-Boot abschalten, wo er nicht gebraucht wird.",
+  "arbeitsweise_de": "Wer Server per PXE provisioniert: Netzwerk-Boot nur dort lassen, wo nötig, und Provisionierungsnetze isolieren, bis Firmware-Updates der Hersteller da sind.",
+  "bereich": "forschung",
+  "datum": "2026-11-30",
+  "wichtig": false
+}

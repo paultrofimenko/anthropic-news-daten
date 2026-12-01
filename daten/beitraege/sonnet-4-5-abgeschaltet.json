@@ -1,0 +1,23 @@
+{
+  "id": "sonnet-4-5-abgeschaltet",
+  "quelle": "abschaltungen",
+  "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+  "titel_original": "Claude Sonnet 4.5 retired",
+  "titel_de": "Sonnet 4.5 ist abgeschaltet – Anfragen liefern jetzt Fehler",
+  "kurz_de": "Claude Sonnet 4.5 (`claude-sonnet-4-5-20250929`, `claude-sonnet-4-5`) ist seit 30. November 2026 auf der Claude API abgeschaltet; Anfragen liefern einen Fehler. Empfohlener Ersatz: Sonnet 5.5.",
+  "briefing_de": "Die Abschaltung ist jetzt vollzogen:\n- Auf der Claude API liefern alle Anfragen an `claude-sonnet-4-5-20250929` und `claude-sonnet-4-5` einen Fehler.\n- Die Abschaltliste führt das Modell als „Retired“; abgeschaltet wurde es am 30. November 2026 auf von Anthropic betriebenen Plattformen.\n- Ausnahme: Auf Amazon Bedrock (`bedrock-runtime`) ist es noch als veraltetes Modell verfügbar. Die Modellübersicht nennt es „retired, except on Amazon Bedrock (bedrock-runtime)“.\n- Empfehlung: Sonnet 5.5, mit Umstiegsleitfaden „Migrating from Claude Sonnet 4.5 or earlier“.\n- Auf Cloud-Plattformen gelten die Daten der jeweiligen Plattform; die Seite empfiehlt, die für dich geltenden Abschaltdaten zu prüfen, statt auf eine E-Mail zu warten.",
+  "arbeitsweise_de": "Prüfe, ob Code, Subagenten oder Konfiguration noch Sonnet 4.5 (auch ohne Datum in der ID) nennen, und stelle auf Sonnet 5.5 um. Das gilt für die Claude API; auf Amazon Bedrock läuft das Modell weiter, andere Plattformen haben eigene Termine.",
+  "bereich": "modelle",
+  "datum": "2026-11-30",
+  "wichtig": true,
+  "lernkarten": [
+    {
+      "frage_de": "Was passiert seit dem 30. November 2026 mit Anfragen an Claude Sonnet 4.5 auf der Claude API?",
+      "antwort_de": "Sie liefern einen Fehler (`claude-sonnet-4-5-20250929` und `claude-sonnet-4-5`). Empfohlener Ersatz: Claude Sonnet 5.5."
+    },
+    {
+      "frage_de": "Wo ist Claude Sonnet 4.5 trotz Abschaltung noch verfügbar?",
+      "antwort_de": "Auf Amazon Bedrock (`bedrock-runtime`), dort als veraltetes Modell."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "fast-mode-opus-4-8-entfernt",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "titel_original": "Fast mode removed for Claude Opus 4.8",
+  "titel_de": "Fast Mode für Opus 4.8 ist entfernt – speed: \"fast\" liefert Fehler",
+  "kurz_de": "Fast Mode für Claude Opus 4.8 ist entfernt: Anfragen an `claude-opus-4-8` mit `speed: \"fast\"` liefern einen Fehler. Opus 4.8 selbst bleibt verfügbar; für Fast Mode ist der Wechsel auf Opus 5.5 vorgesehen.",
+  "briefing_de": "Laut Release Notes vom 30. November 2026:\n- Anfragen an `claude-opus-4-8` mit `speed: \"fast\"` geben jetzt einen Fehler zurück. Claude Opus 4.8 selbst bleibt verfügbar – um bei ihm zu bleiben, `speed` aus den Anfragen entfernen.\n- Wer Fast Mode weiter nutzen will, migriert auf Claude Opus 5.5 und behält `speed: \"fast\"`.\n- Claude Managed Agents: Jeden Agenten mit `speed: \"fast\"` auf Opus 4.8 aktualisieren. Dafür ein `model`-Objekt ohne `speed` senden, das die übrigen Einstellungen wiederholt. Das Update erzeugt eine neue Agent-Version, die du wie unter „When a model is retired“ in Gebrauch nimmst.\n- Können Fast-Mode-Anfragen auf Opus 4.8 zurückfallen: den Fallback-Eintrag dieses Modells prüfen; die Seite zum Fallback sagt, was für `speed` bei serverseitigem Fallback und bei der SDK-Middleware zu setzen ist.",
+  "arbeitsweise_de": "Prüfe Aufrufe und Managed Agents, die `speed: \"fast\"` mit Opus 4.8 setzen – sie schlagen jetzt fehl. Opus 4.8 ohne Fast Mode ist nicht betroffen.",
+  "bereich": "api",
+  "datum": "2026-11-30",
+  "wichtig": true,
+  "lernkarten": [
+    {
+      "frage_de": "Was passiert seit dem 30. November 2026 bei Anfragen an claude-opus-4-8 mit speed: \"fast\"?",
+      "antwort_de": "Sie geben einen Fehler zurück, weil Fast Mode für Claude Opus 4.8 entfernt wurde. Opus 4.8 ohne `speed` bleibt verfügbar."
+    },
+    {
+      "frage_de": "Wie behält man bei Claude Opus 4.8 und Fast Mode seine Anfragen funktionsfähig?",
+      "antwort_de": "Entweder `speed` aus den Anfragen an Opus 4.8 entfernen oder auf Claude Opus 5.5 migrieren und dort `speed: \"fast\"` behalten."
+    }
+  ]
+}

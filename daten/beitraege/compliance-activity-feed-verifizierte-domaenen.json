@@ -1,0 +1,13 @@
+{
+  "id": "compliance-activity-feed-verifizierte-domaenen",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "titel_original": "Compliance API Activity Feed: account activities only for verified domains",
+  "titel_de": "Activity Feed: Konto-Aktivitäten nur noch für verifizierte Domains",
+  "kurz_de": "Der Activity Feed der Compliance API erfasst Aktivitäten, die zum Konto eines Mitglieds gehören, nur noch, wenn dessen E-Mail-Domain von der Parent-Organisation verifiziert ist. SSO-Anmeldungen werden wie bisher erfasst.",
+  "briefing_de": "Release Notes vom 13. November 2026:\n- Aktivitäten, die zum Konto eines Mitglieds gehören (u. a. Abmeldungen, Kontolöschungen, Anmeldungen per E-Mail-Link oder Social Login), erfasst der Activity Feed nur noch, wenn die E-Mail-Adresse auf einer von deiner Parent-Organisation verifizierten Domain liegt. Vorher wurden sie für jedes Mitglied erfasst.\n- Bereits erfasste Aktivitäten bleiben im Feed; SSO-Anmeldungen werden wie bisher erfasst.\n- Für Mitglieder anderer Domains: diese Domains verifizieren. Das kann SSO beeinflussen – Details unter „Activities that belong to an account“.",
+  "arbeitsweise_de": "Wer den Activity Feed für Audits nutzt: Prüfe, ob alle Domains deiner Mitglieder verifiziert sind, sonst fehlen deren Konto-Aktivitäten. Die Domain-Verifizierung kann SSO beeinflussen – vorher die verlinkte Seite lesen.",
+  "bereich": "unternehmen",
+  "datum": "2026-11-13",
+  "wichtig": false
+}
