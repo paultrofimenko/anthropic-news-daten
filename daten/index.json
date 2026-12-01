@@ -1,8 +1,117 @@
 {
  "version": 1,
- "erzeugt": "2026-11-26T03:36:31.292Z",
- "anzahl": 175,
+ "erzeugt": "2026-12-01T05:50:18.937Z",
+ "anzahl": 183,
  "beitraege": [
+  {
+   "id": "claude-code-2-1-333",
+   "quelle": "code-changelog",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel_original": "Claude Code 2.1.333",
+   "titel_de": "Claude Code 2.1.333: REVIEW.md, viele neue Mod-Schnittstellen und Fixes",
+   "kurz_de": "Fassung 2.1.333 liest für lokale `/code-review`-Läufe die REVIEW.md des Standardbranches, erlaubt das Stoppen einzelner Workflow-Agenten und erweitert die Mod-Schnittstellen stark. Dazu viele Fixes zu Hängern.",
+   "briefing_de": "Neu in Fassung 2.1.333:\n- `/code-review`: Lokale Reviews folgen der REVIEW.md im Wurzelverzeichnis des Standardbranches deines Repositorys.\n- Claude kann einen einzelnen laufenden Agenten eines Workflows stoppen, während die anderen weiterlaufen.\n- Gateway: Das 429 bei erreichtem Ausgabelimit eines Nutzers enthält `error.details.error_code: spend_limit_reached`.\n- Mods: viele neue Möglichkeiten, u. a. `$.http.stream`, `$.session.load`, `$.model.stream`, Compare-and-set für Dateien und `$.store`, eigene OpenTelemetry-Ereignisse (`claude_code.plugin_event`) und neue Render-Stellen im Terminal. `claude plugin validate` zeigt jetzt Namen und eine `Runs`-Liste; `/plugin` hat einen Built-in-Tab.\n- Fixes u. a.: Hänger bei langsamem `git status`, bei großen Dateien/MCP-Ergebnissen und HTTP-MCP-Servern ohne GET-Stream, Speicher- und CPU-Last unter Linux, `!`-Befehle in Cloud- und Headless-Sessions, die von Standardeingabe lesen, und Endlosschleifen durch `asyncRewake`-Hooks (jetzt nach 8 Wecks in Folge Schluss).",
+   "arbeitsweise_de": "Wer Mods schreibt, sollte Tests prüfen, die `next.origin` exakt vergleichen: Es gibt neue Felder (`pluginId`, wo zutreffend `isOfficial`). Eine REVIEW.md im Standardbranch steuert nur lokale `/code-review`-Läufe. Die Fixes betreffen nur die genannten Fälle.",
+   "bereich": "claude-code",
+   "datum": "2026-12-01",
+   "wichtig": false
+  },
+  {
+   "id": "enterprise-projekte-analytics-compliance-api",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel_original": "Analytics API and Compliance API cover the new projects experience",
+   "titel_de": "Neue Projekte (Beta): Analytics API und Compliance API ziehen nach",
+   "kurz_de": "Für Claude Enterprise (Beta) meldet die Analytics API die tägliche Nutzung der neuen Projekte unter `GET /v1/organizations/analytics/projects`. Die Compliance API deckt diese Projekte und ihre Remote-Sessions jetzt ebenfalls ab.",
+   "briefing_de": "Release Notes vom 30. November 2026, für die neue Projekte-Erfahrung (Beta für Claude-Enterprise-Organisationen):\n- Enterprise Analytics API: tägliche Nutzung der neuen Projekte unter `GET /v1/organizations/analytics/projects`. Der klassische Endpunkt für Projekte meldet nur klassische Projekte.\n- Compliance API: Die Projekt-Endpunkte liefern diese Projekte mit `is_coordinated` auf `true` und IDs, die mit `chan_` beginnen; die Endpunkte für Remote-Sessions liefern deren Sessions.\n- Neuer Filter `project_ids[]` auf der Remote-Session-Liste: gibt die Sessions der genannten Projekte zurück und nimmt nur die IDs dieser Projekte.",
+   "arbeitsweise_de": "Nur relevant für Claude-Enterprise-Organisationen, die die Beta der neuen Projekte nutzen und Analytics oder Compliance API auswerten.",
+   "bereich": "unternehmen",
+   "datum": "2026-11-30",
+   "wichtig": false
+  },
+  {
+   "id": "fast-mode-opus-4-8-entfernt",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel_original": "Fast mode removed for Claude Opus 4.8",
+   "titel_de": "Fast Mode für Opus 4.8 ist entfernt – speed: \"fast\" liefert Fehler",
+   "kurz_de": "Fast Mode für Claude Opus 4.8 ist entfernt: Anfragen an `claude-opus-4-8` mit `speed: \"fast\"` liefern einen Fehler. Opus 4.8 selbst bleibt verfügbar; für Fast Mode ist der Wechsel auf Opus 5.5 vorgesehen.",
+   "briefing_de": "Laut Release Notes vom 30. November 2026:\n- Anfragen an `claude-opus-4-8` mit `speed: \"fast\"` geben jetzt einen Fehler zurück. Claude Opus 4.8 selbst bleibt verfügbar – um bei ihm zu bleiben, `speed` aus den Anfragen entfernen.\n- Wer Fast Mode weiter nutzen will, migriert auf Claude Opus 5.5 und behält `speed: \"fast\"`.\n- Claude Managed Agents: Jeden Agenten mit `speed: \"fast\"` auf Opus 4.8 aktualisieren. Dafür ein `model`-Objekt ohne `speed` senden, das die übrigen Einstellungen wiederholt. Das Update erzeugt eine neue Agent-Version, die du wie unter „When a model is retired“ in Gebrauch nimmst.\n- Können Fast-Mode-Anfragen auf Opus 4.8 zurückfallen: den Fallback-Eintrag dieses Modells prüfen; die Seite zum Fallback sagt, was für `speed` bei serverseitigem Fallback und bei der SDK-Middleware zu setzen ist.",
+   "arbeitsweise_de": "Prüfe Aufrufe und Managed Agents, die `speed: \"fast\"` mit Opus 4.8 setzen – sie schlagen jetzt fehl. Opus 4.8 ohne Fast Mode ist nicht betroffen.",
+   "bereich": "api",
+   "datum": "2026-11-30",
+   "wichtig": true,
+   "lernkarten": [
+    {
+     "frage_de": "Was passiert seit dem 30. November 2026 bei Anfragen an claude-opus-4-8 mit speed: \"fast\"?",
+     "antwort_de": "Sie geben einen Fehler zurück, weil Fast Mode für Claude Opus 4.8 entfernt wurde. Opus 4.8 ohne `speed` bleibt verfügbar."
+    },
+    {
+     "frage_de": "Wie behält man bei Claude Opus 4.8 und Fast Mode seine Anfragen funktionsfähig?",
+     "antwort_de": "Entweder `speed` aus den Anfragen an Opus 4.8 entfernen oder auf Claude Opus 5.5 migrieren und dort `speed: \"fast\"` behalten."
+    }
+   ]
+  },
+  {
+   "id": "irland-gender-pay-gap-bericht",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/legal/ireland-gender-pay-gap-report",
+   "titel_original": "Ireland Gender Pay Gap Report",
+   "titel_de": "Irland: Bericht zum Gender Pay Gap veröffentlicht",
+   "kurz_de": "Anthropic Ireland hat im Legal Center seinen jährlichen Bericht zum Gender Pay Gap veröffentlicht (Gender Pay Report 2026), gemäß Irlands Gender Pay Gap Information Act 2021.",
+   "briefing_de": "Neue Seite im Legal Center (gültig ab 30. November 2026):\n- Die Berichte nennen die Kennzahlen, erklären, was dahintersteckt, und beschreiben, wie Anthropic die Lücke angeht.\n- Grundlage ist Irlands Gender Pay Gap Information Act 2021.\n- Verfügbar ist der „Gender Pay Report 2026“.",
+   "bereich": "richtlinien",
+   "datum": "2026-11-30",
+   "wichtig": false
+  },
+  {
+   "id": "national-security-advisory-council",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/national-security-and-public-sector-advisory-council",
+   "titel_original": "Anthropic National Security and Public Sector Advisory Council",
+   "titel_de": "Beirat für nationale Sicherheit und öffentlichen Sektor: Mitgliederseite",
+   "kurz_de": "Anthropic hat eine Seite zum Beirat für nationale Sicherheit und öffentlichen Sektor veröffentlicht: parteiübergreifende Praktiker, die helfen, Anwendungen für die US-Regierung und enge Verbündete zu entwickeln.",
+   "briefing_de": "Neue Seite (30. November 2026):\n- Der Beirat wurde 2025 angekündigt; er besteht aus parteiübergreifenden Praktikern der nationalen Sicherheit und Politik.\n- Mitglieder sind ehemalige gewählte Vertreter sowie frühere Führungskräfte aus Verteidigungsministerium, Nachrichtendiensten, Energieministerium und Justizministerium.\n- Er hilft, wirkungsvolle Anwendungen von der Cybersicherheit über Geheimdienstanalyse bis zur Forschung zu erkennen, öffentlich-private Partnerschaften zu vertiefen und Standards für verantwortungsvolle Anwendungen zu fördern.",
+   "bereich": "unternehmen",
+   "datum": "2026-11-30",
+   "wichtig": false
+  },
+  {
+   "id": "server-firmware-schwachstelle-18-jahre",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+   "titel_original": "Finding and fixing an 18-year-old vulnerability in server firmware",
+   "titel_de": "Claude findet 18 Jahre alte Schwachstelle in Server-Firmware",
+   "kurz_de": "Ein unveröffentlichtes internes Forschungsmodell fand in EDK II die Schwachstelle CVE-2026-97631 (Remote Code Execution beim PXE-Netzwerkboot), seit April 2008 im Code. Der Fix ist seit 15. Oktober im Referenzcode.",
+   "briefing_de": "Veröffentlicht am 30. November 2026 vom Frontier Red Team:\n- Ein unveröffentlichtes internes Forschungsmodell fand im Netzwerk-Code von EDK II, dem Open-Source-Projekt hinter den meisten Server-Firmwares, CVE-2026-97631: Remote Code Execution im PXE-Treiber, vor dem Laden des Betriebssystems. TianoCore bewertet sie mit 9,5 von 10 (CVSS 4.0). Der Code stammt von April 2008.\n- Betroffen sind Maschinen, die per Netzwerk booten; Systeme, die nur von lokaler Platte booten, sind nicht betroffen. Ursache sind zwei Fehler in der Kopierschleife für ICMP-Fehlermeldungen.\n- Claude entwarf auch den Patch; TianoCore übernahm eine verfeinerte Fassung am 15. Oktober. Ein Team von Google fand die Lücke etwa gleichzeitig unabhängig; die Offenlegung lief über die Akrites-Initiative.\n- Bis der Fix auf ausgelieferten Maschinen ankommt, erwartet Anthropic Monate. Bis dahin helfen: Provisionierungsnetze isolieren und Netzwerk-Boot abschalten, wo er nicht gebraucht wird.",
+   "arbeitsweise_de": "Wer Server per PXE provisioniert: Netzwerk-Boot nur dort lassen, wo nötig, und Provisionierungsnetze isolieren, bis Firmware-Updates der Hersteller da sind.",
+   "bereich": "forschung",
+   "datum": "2026-11-30",
+   "wichtig": false
+  },
+  {
+   "id": "sonnet-4-5-abgeschaltet",
+   "quelle": "abschaltungen",
+   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "titel_original": "Claude Sonnet 4.5 retired",
+   "titel_de": "Sonnet 4.5 ist abgeschaltet – Anfragen liefern jetzt Fehler",
+   "kurz_de": "Claude Sonnet 4.5 (`claude-sonnet-4-5-20250929`, `claude-sonnet-4-5`) ist seit 30. November 2026 auf der Claude API abgeschaltet; Anfragen liefern einen Fehler. Empfohlener Ersatz: Sonnet 5.5.",
+   "briefing_de": "Die Abschaltung ist jetzt vollzogen:\n- Auf der Claude API liefern alle Anfragen an `claude-sonnet-4-5-20250929` und `claude-sonnet-4-5` einen Fehler.\n- Die Abschaltliste führt das Modell als „Retired“; abgeschaltet wurde es am 30. November 2026 auf von Anthropic betriebenen Plattformen.\n- Ausnahme: Auf Amazon Bedrock (`bedrock-runtime`) ist es noch als veraltetes Modell verfügbar. Die Modellübersicht nennt es „retired, except on Amazon Bedrock (bedrock-runtime)“.\n- Empfehlung: Sonnet 5.5, mit Umstiegsleitfaden „Migrating from Claude Sonnet 4.5 or earlier“.\n- Auf Cloud-Plattformen gelten die Daten der jeweiligen Plattform; die Seite empfiehlt, die für dich geltenden Abschaltdaten zu prüfen, statt auf eine E-Mail zu warten.",
+   "arbeitsweise_de": "Prüfe, ob Code, Subagenten oder Konfiguration noch Sonnet 4.5 (auch ohne Datum in der ID) nennen, und stelle auf Sonnet 5.5 um. Das gilt für die Claude API; auf Amazon Bedrock läuft das Modell weiter, andere Plattformen haben eigene Termine.",
+   "bereich": "modelle",
+   "datum": "2026-11-30",
+   "wichtig": true,
+   "lernkarten": [
+    {
+     "frage_de": "Was passiert seit dem 30. November 2026 mit Anfragen an Claude Sonnet 4.5 auf der Claude API?",
+     "antwort_de": "Sie liefern einen Fehler (`claude-sonnet-4-5-20250929` und `claude-sonnet-4-5`). Empfohlener Ersatz: Claude Sonnet 5.5."
+    },
+    {
+     "frage_de": "Wo ist Claude Sonnet 4.5 trotz Abschaltung noch verfügbar?",
+     "antwort_de": "Auf Amazon Bedrock (`bedrock-runtime`), dort als veraltetes Modell."
+    }
+   ]
+  },
   {
    "id": "claude-code-2-1-332",
    "quelle": "code-changelog",
@@ -467,6 +576,19 @@
    "briefing_de": "Code Mode ist experimentell, standardmäßig aus und kann sich in jeder Fassung ändern oder entfallen.\n- Statt Tools wie Bash, Read oder Edit einzeln aufzurufen, schreibt Claude JavaScript, das die Aufrufe macht – auch parallel oder mit Ergebnissen aus vorherigen Aufrufen. Im Gespräch siehst du die Tool-Aufrufe, den Code mit Strg+O im Transcript-Viewer.\n- Einschalten: Umgebungsvariable CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 (Shell oder ~/.claude/settings.json; in Projekt-Settings wird sie ignoriert). Voraussetzungen: Claude Code v2.1.323 oder neuer, native Fassung, Claude-Abo oder Console-Konto, Modell Opus 5.5, Sonnet 5.5, Haiku 5.5 oder Fable 5.2.\n- Nicht möglich über Gateway, Bedrock, Claude Platform on AWS, Google Cloud, Foundry; nicht mit HIPAA-Konfiguration oder Zero Data Retention; nicht mit -p, Agent SDK, VS-Code-Panel, Desktop-App oder Cloud-Sessions. Remote Control, Claude in Chrome und Computer Use stehen nicht zur Verfügung.\n- Grenzen: Sitzungen lassen sich nur im Terminal mit eingeschaltetem Code Mode fortsetzen. Im Auto-Modus prüft der Classifier den Code, nicht jeden Tool-Aufruf. Code, auf den Claude wartet, stoppt nach zehn Minuten; im Hintergrund (Start im Auto- oder bypassPermissions-Modus) bis zu zwei Stunden.\n- Organisationen sperren Code Mode, indem sie CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=0 in die Managed Settings schreiben.",
    "arbeitsweise_de": "Interessant für Aufgaben mit vielen zusammenhängenden Tool-Aufrufen: Änderungen über viele Dateien, Suchen mit Filterung vor dem Lesen, mehrere unabhängige Befehle gleichzeitig. Wegen des experimentellen Status und der Einschränkungen (nur interaktives Terminal, kein -p oder SDK, nicht über Gateways oder Cloud-Anbieter) nicht als feste Grundlage für Automatisierung einplanen. Wer Regeln durchsetzen muss: Deny-/Ask-Regeln und PreToolUse-Hooks gelten für die Tool-Aufrufe des Codes; im Auto-Modus sieht der Classifier zur Laufzeit berechnete Werte nicht.",
    "bereich": "claude-code",
+   "datum": "2026-11-13",
+   "wichtig": false
+  },
+  {
+   "id": "compliance-activity-feed-verifizierte-domaenen",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel_original": "Compliance API Activity Feed: account activities only for verified domains",
+   "titel_de": "Activity Feed: Konto-Aktivitäten nur noch für verifizierte Domains",
+   "kurz_de": "Der Activity Feed der Compliance API erfasst Aktivitäten, die zum Konto eines Mitglieds gehören, nur noch, wenn dessen E-Mail-Domain von der Parent-Organisation verifiziert ist. SSO-Anmeldungen werden wie bisher erfasst.",
+   "briefing_de": "Release Notes vom 13. November 2026:\n- Aktivitäten, die zum Konto eines Mitglieds gehören (u. a. Abmeldungen, Kontolöschungen, Anmeldungen per E-Mail-Link oder Social Login), erfasst der Activity Feed nur noch, wenn die E-Mail-Adresse auf einer von deiner Parent-Organisation verifizierten Domain liegt. Vorher wurden sie für jedes Mitglied erfasst.\n- Bereits erfasste Aktivitäten bleiben im Feed; SSO-Anmeldungen werden wie bisher erfasst.\n- Für Mitglieder anderer Domains: diese Domains verifizieren. Das kann SSO beeinflussen – Details unter „Activities that belong to an account“.",
+   "arbeitsweise_de": "Wer den Activity Feed für Audits nutzt: Prüfe, ob alle Domains deiner Mitglieder verifiziert sind, sonst fehlen deren Konto-Aktivitäten. Die Domain-Verifizierung kann SSO beeinflussen – vorher die verlinkte Seite lesen.",
+   "bereich": "unternehmen",
    "datum": "2026-11-13",
    "wichtig": false
   },
@@ -2724,7 +2846,7 @@
    "titel_de": "Modelle",
    "kurz_de": "Fable, Opus, Sonnet, Haiku – was sie können, was sie kosten, wann sie abgeschaltet werden.",
    "einleitung_de": "Claude gibt es in vier aktuellen Modellen, vom schnellen, günstigen Haiku bis zum besonders starken Fable. Abgerechnet wird nach Token – Wortstücken, aus denen ein Modell Text zusammensetzt. Oft hilft die Einstellung „Effort“ mehr als ein anderes Modell.",
-   "stand": "2026-11-24",
+   "stand": "2026-12-01",
    "grafik": {
     "art": "balken",
     "titel_de": "Preis je Million Token",
@@ -2877,7 +2999,7 @@
      "titel_de": "Abschaltungen",
      "text_de": "Jedes Modell wird irgendwann abgeschaltet. Anthropic nennt für aktive Modelle ein frühestes Datum („nicht vor“) und kündigt die echte Abschaltung vorher an, mit Empfehlung für den Nachfolger.",
      "punkte_de": [
-      "Sonnet 4.5 ist seit 30.09.2026 abgekündigt und wird am 30.11.2026 abgeschaltet – Nachfolger: Sonnet 5.5. Das gilt auch für die ID ohne Datum, claude-sonnet-4-5.",
+      "Sonnet 4.5 ist seit 30.11.2026 abgeschaltet (abgekündigt am 30.09.2026): Anfragen an claude-sonnet-4-5-20250929 und claude-sonnet-4-5 liefern auf der Claude API einen Fehler – Nachfolger: Sonnet 5.5. Auf Amazon Bedrock (bedrock-runtime) ist es noch als veraltetes Modell verfügbar.",
       "Opus 4.5 ist seit 23.11.2026 abgekündigt und wird am 22.01.2027 abgeschaltet – Nachfolger: Opus 5.5. Das gilt auch für die ID ohne Datum, claude-opus-4-5.",
       "Claude Code nutzt die Claude API, auch mit Claude-Plan – die Daten dieser Seite gelten dann; bei anderer Plattform oder Gateway gelten deren Daten. Nach der Abschaltung zeigt Claude Code einen Fehler, außer eine Fallback-Modellkette ist gesetzt.",
       "Haiku 4.5: nicht vor dem 15.10.2026.",
@@ -2887,22 +3009,23 @@
        "quelle": "https://platform.claude.com/docs/en/models/overview"
       },
       {
-       "text_de": "Fast Mode für Opus 4.8 ist veraltet und wird am 30.11.2026 entfernt. Danach liefern Anfragen an claude-opus-4-8 mit speed: \"fast\" einen Fehler – Wechsel auf Opus 5.5.",
-       "quelle": "https://platform.claude.com/docs/en/build-with-claude/fast-mode"
+       "text_de": "Fast Mode für Opus 4.8 ist seit 30.11.2026 entfernt: Anfragen an claude-opus-4-8 mit speed: \"fast\" liefern einen Fehler. Opus 4.8 selbst bleibt verfügbar; für Fast Mode ist der Wechsel auf Opus 5.5 vorgesehen.",
+       "quelle": "https://platform.claude.com/docs/en/release-notes/overview"
       }
      ],
      "quelle": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
      "geaendert": {
-      "am": "2026-11-24",
+      "am": "2026-12-01",
       "durch": [
-       "opus-4-5-abschaltung"
+       "sonnet-4-5-abgeschaltet",
+       "fast-mode-opus-4-8-entfernt"
       ]
      }
     }
    ],
    "gesehen": [
-    "sonnet-4-5-abschaltung-claude-code",
-    "opus-4-5-abschaltung"
+    "sonnet-4-5-abgeschaltet",
+    "fast-mode-opus-4-8-entfernt"
    ],
    "grafik_geaendert": {
     "am": "2026-11-10",
@@ -3120,7 +3243,7 @@
    "titel_de": "API und Plattform",
    "kurz_de": "Wie Programme Claude einbauen: Schnittstellen, Werkzeuge, Grenzen.",
    "einleitung_de": "Über die Claude-API (eine Schnittstelle, über die Programme mit Claude sprechen) bauen Entwickler Claude in eigene Anwendungen ein. Dafür gibt es zwei Wege: die Messages-API für volle Kontrolle und Claude Managed Agents für lange Aufgaben, die Anthropic betreibt.",
-   "stand": "2026-11-12",
+   "stand": "2026-12-01",
    "grafik": {
     "art": "schritte",
     "titel_de": "Der Weg für neue Entwickler",
@@ -3270,8 +3393,7 @@
     }
    ],
    "gesehen": [
-    "fable-5-2-api-aenderungen",
-    "managed-agents-self-hosted"
+    "fast-mode-opus-4-8-entfernt"
    ]
   },
   {
