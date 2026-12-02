@@ -1,8 +1,33 @@
 {
  "version": 1,
- "erzeugt": "2026-12-01T05:50:18.937Z",
- "anzahl": 183,
+ "erzeugt": "2026-12-02T02:38:58.761Z",
+ "anzahl": 186,
  "beitraege": [
+  {
+   "id": "claude-code-2-1-334",
+   "quelle": "code-changelog",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel_original": "Claude Code 2.1.334",
+   "titel_de": "Claude Code 2.1.334: /model-Suche, Mod-Vollbild-Pane und viele Fixes",
+   "kurz_de": "Fassung 2.1.334 bringt eine Suche in /model bei mehr als 25 Modellen, Vollbild-Panes für Mods, REVIEW.md in Ordnern für /code-review und neue Preisfelder für Haiku 5.5.",
+   "briefing_de": "Neu in Fassung 2.1.334:\n- /model hat ein Suchfeld, wenn die Liste mehr als 25 Modelle zeigt; es sucht in Namen und Modell-IDs.\n- Mods: `placement: \"full\"` und `Client` `autoFocus` lassen das Pane eines Mods im Vollbildmodus das Terminal füllen, bis du Esc drückst.\n- /code-review: Lokale Reviews folgen auch REVIEW.md-Dateien in Ordnern oberhalb einer committeten Änderung.\n- Neue Felder `cacheWrite5m`, `cacheWrite1h` und, für Haiku 5.5, `longPrompt` in `modelPricing` sowie `cache_write_5m`, `cache_write_1h`, `long_prompt` in Gateway-`pricing.overrides`; alte Schlüssel funktionieren weiter.\n- /config zeigt eine Zeile „Auto-compact window“; Windows auf Arm: /desktop und `claude --desktop`; Self-hosted Runner: `--health-host 127.0.0.1`; Gateway: `--config <Datei> --check config`.\n- Sehr viele Fixes, u. a. zu Worktrees, mTLS-Zertifikaten, Plugins, Code Mode, MCP-Servern (hohe CPU-Last) und /design-sync (bis zu 4.080 Dateien statt 1.024).",
+   "arbeitsweise_de": "Wer Preise über `modelPricing` oder Gateway-`pricing.overrides` überschreibt, kann Cache-Schreibpreise nun getrennt für 5 Minuten und 1 Stunde angeben; die alten Schlüssel bleiben gültig. Die Suche in /model gibt es nur bei Listen mit mehr als 25 Modellen.",
+   "bereich": "claude-code",
+   "datum": "2026-12-02",
+   "wichtig": false
+  },
+  {
+   "id": "platform-doku-api-keys-user-profiles-sammlung",
+   "quelle": "platform-doku",
+   "url": "https://platform.claude.com/docs/en/manage-claude/api-keys",
+   "titel_original": "28 new entries in the Claude Platform docs (API keys, administration, user profiles)",
+   "titel_de": "Platform-Doku: 28 neue Seiten zu API-Keys, Administration und User Profiles",
+   "kurz_de": "Die Platform-Doku hat 28 neue Seiten, u. a. zu Developer-API-Keys, Administration, Scopes für Enterprise-Admin-Keys und User Profiles samt API-Referenz.",
+   "briefing_de": "Neu im Bereich „Manage Claude“ und in der API-Referenz:\n- Developer API keys: Personal Keys, Service-Account-Keys und Workspace-Keys (legacy); für neue Integrationen Personal oder Service Account nutzen. Ablauf wählbar (3 Stunden, 1, 7 oder 30 Tage, eigenes Datum oder „Never“), später nicht änderbar; abgelaufene Keys liefern 401 `authentication_error`.\n- Enterprise Admin API key scopes: listet Scopes wie `read:members`, `write:plugins` oder `read:claude_tag`; der Primary Owner kann alle wählen, Organization Owner nur Compliance-API-Scopes für die eigene Organisation.\n- User Profiles: Ein Profil sagt Anthropic, für welchen Endkunden eine Anfrage ist, damit Sicherheitsmaßnahmen nur diesen Kunden treffen. Relevant für Plattformbetreiber, Gateways und Wiederverkäufer; die eigene Nutzung braucht keines. Abrechnung ändert sich dadurch nicht.\n- Auf Amazon Bedrock geht die `user_profile_id` ins Top-Level des Request-Bodys (nicht in den Header), nur bei Claude 4.7 und neuer, Sonnet 4.6 und Haiku 4.5; nicht mit `Converse` und nicht bei Batch-Inference.",
+   "bereich": "api",
+   "datum": "2026-12-02",
+   "wichtig": false
+  },
   {
    "id": "claude-code-2-1-333",
    "quelle": "code-changelog",
@@ -13,6 +38,19 @@
    "briefing_de": "Neu in Fassung 2.1.333:\n- `/code-review`: Lokale Reviews folgen der REVIEW.md im Wurzelverzeichnis des Standardbranches deines Repositorys.\n- Claude kann einen einzelnen laufenden Agenten eines Workflows stoppen, während die anderen weiterlaufen.\n- Gateway: Das 429 bei erreichtem Ausgabelimit eines Nutzers enthält `error.details.error_code: spend_limit_reached`.\n- Mods: viele neue Möglichkeiten, u. a. `$.http.stream`, `$.session.load`, `$.model.stream`, Compare-and-set für Dateien und `$.store`, eigene OpenTelemetry-Ereignisse (`claude_code.plugin_event`) und neue Render-Stellen im Terminal. `claude plugin validate` zeigt jetzt Namen und eine `Runs`-Liste; `/plugin` hat einen Built-in-Tab.\n- Fixes u. a.: Hänger bei langsamem `git status`, bei großen Dateien/MCP-Ergebnissen und HTTP-MCP-Servern ohne GET-Stream, Speicher- und CPU-Last unter Linux, `!`-Befehle in Cloud- und Headless-Sessions, die von Standardeingabe lesen, und Endlosschleifen durch `asyncRewake`-Hooks (jetzt nach 8 Wecks in Folge Schluss).",
    "arbeitsweise_de": "Wer Mods schreibt, sollte Tests prüfen, die `next.origin` exakt vergleichen: Es gibt neue Felder (`pluginId`, wo zutreffend `isOfficial`). Eine REVIEW.md im Standardbranch steuert nur lokale `/code-review`-Läufe. Die Fixes betreffen nur die genannten Fälle.",
    "bereich": "claude-code",
+   "datum": "2026-12-01",
+   "wichtig": false
+  },
+  {
+   "id": "claude-managed-agents-amazon-bedrock",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock#claude-managed-agents",
+   "titel_original": "Claude Managed Agents in beta on Amazon Bedrock",
+   "titel_de": "Managed Agents starten als Beta auf Amazon Bedrock",
+   "kurz_de": "Claude Managed Agents gibt es jetzt als Beta auf Amazon Bedrock. AWS betreibt den Dienst und rechnet die Nutzung ab; der Zugriff läuft über AWS IAM.",
+   "briefing_de": "Am 1. Dezember 2026 gemeldet:\n- Claude Managed Agents ist auf Amazon Bedrock in der Beta verfügbar.\n- AWS betreibt den Dienst, rechnet die Nutzung ab und steuert den Zugriff über AWS IAM; Anfragen gehen an Amazon Bedrock und sind mit AWS-Zugangsdaten signiert.\n- Die eingebauten Tools des Agenten laufen in deinem eigenen AWS-Konto oder auf deinem eigenen Rechner.\n- Ohne Berechtigungsrichtlinie bekommen Agent- und MCP-Toolsets die Richtlinie `auto`, oder `always_ask`, wo `auto` nicht verfügbar ist.\n- Verfügbar in 14 AWS-Regionen, u. a. `us-east-1`, `us-west-2`, `eu-central-1`, `eu-west-1` und `ap-northeast-1`.",
+   "arbeitsweise_de": "Clients, die für die Claude API geschrieben wurden, sollten auf Bedrock Bestätigungsanfragen behandeln, weil Aufrufe dort pausieren können. Wer sicherstellen will, dass ein Mensch Aufrufe freigibt, setzt `default_config.permission_policy` auf `always_ask`.",
+   "bereich": "api",
    "datum": "2026-12-01",
    "wichtig": false
   },
