@@ -1,0 +1,13 @@
+{
+  "id": "claude-managed-agents-amazon-bedrock",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock#claude-managed-agents",
+  "titel_original": "Claude Managed Agents in beta on Amazon Bedrock",
+  "titel_de": "Managed Agents starten als Beta auf Amazon Bedrock",
+  "kurz_de": "Claude Managed Agents gibt es jetzt als Beta auf Amazon Bedrock. AWS betreibt den Dienst und rechnet die Nutzung ab; der Zugriff läuft über AWS IAM.",
+  "briefing_de": "Am 1. Dezember 2026 gemeldet:\n- Claude Managed Agents ist auf Amazon Bedrock in der Beta verfügbar.\n- AWS betreibt den Dienst, rechnet die Nutzung ab und steuert den Zugriff über AWS IAM; Anfragen gehen an Amazon Bedrock und sind mit AWS-Zugangsdaten signiert.\n- Die eingebauten Tools des Agenten laufen in deinem eigenen AWS-Konto oder auf deinem eigenen Rechner.\n- Ohne Berechtigungsrichtlinie bekommen Agent- und MCP-Toolsets die Richtlinie `auto`, oder `always_ask`, wo `auto` nicht verfügbar ist.\n- Verfügbar in 14 AWS-Regionen, u. a. `us-east-1`, `us-west-2`, `eu-central-1`, `eu-west-1` und `ap-northeast-1`.",
+  "arbeitsweise_de": "Clients, die für die Claude API geschrieben wurden, sollten auf Bedrock Bestätigungsanfragen behandeln, weil Aufrufe dort pausieren können. Wer sicherstellen will, dass ein Mensch Aufrufe freigibt, setzt `default_config.permission_policy` auf `always_ask`.",
+  "bereich": "api",
+  "datum": "2026-12-01",
+  "wichtig": false
+}

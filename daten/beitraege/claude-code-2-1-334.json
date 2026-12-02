@@ -1,0 +1,13 @@
+{
+  "id": "claude-code-2-1-334",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.334",
+  "titel_de": "Claude Code 2.1.334: /model-Suche, Mod-Vollbild-Pane und viele Fixes",
+  "kurz_de": "Fassung 2.1.334 bringt eine Suche in /model bei mehr als 25 Modellen, Vollbild-Panes für Mods, REVIEW.md in Ordnern für /code-review und neue Preisfelder für Haiku 5.5.",
+  "briefing_de": "Neu in Fassung 2.1.334:\n- /model hat ein Suchfeld, wenn die Liste mehr als 25 Modelle zeigt; es sucht in Namen und Modell-IDs.\n- Mods: `placement: \"full\"` und `Client` `autoFocus` lassen das Pane eines Mods im Vollbildmodus das Terminal füllen, bis du Esc drückst.\n- /code-review: Lokale Reviews folgen auch REVIEW.md-Dateien in Ordnern oberhalb einer committeten Änderung.\n- Neue Felder `cacheWrite5m`, `cacheWrite1h` und, für Haiku 5.5, `longPrompt` in `modelPricing` sowie `cache_write_5m`, `cache_write_1h`, `long_prompt` in Gateway-`pricing.overrides`; alte Schlüssel funktionieren weiter.\n- /config zeigt eine Zeile „Auto-compact window“; Windows auf Arm: /desktop und `claude --desktop`; Self-hosted Runner: `--health-host 127.0.0.1`; Gateway: `--config <Datei> --check config`.\n- Sehr viele Fixes, u. a. zu Worktrees, mTLS-Zertifikaten, Plugins, Code Mode, MCP-Servern (hohe CPU-Last) und /design-sync (bis zu 4.080 Dateien statt 1.024).",
+  "arbeitsweise_de": "Wer Preise über `modelPricing` oder Gateway-`pricing.overrides` überschreibt, kann Cache-Schreibpreise nun getrennt für 5 Minuten und 1 Stunde angeben; die alten Schlüssel bleiben gültig. Die Suche in /model gibt es nur bei Listen mit mehr als 25 Modellen.",
+  "bereich": "claude-code",
+  "datum": "2026-12-02",
+  "wichtig": false
+}

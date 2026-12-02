@@ -1,0 +1,12 @@
+{
+  "id": "platform-doku-api-keys-user-profiles-sammlung",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/manage-claude/api-keys",
+  "titel_original": "28 new entries in the Claude Platform docs (API keys, administration, user profiles)",
+  "titel_de": "Platform-Doku: 28 neue Seiten zu API-Keys, Administration und User Profiles",
+  "kurz_de": "Die Platform-Doku hat 28 neue Seiten, u. a. zu Developer-API-Keys, Administration, Scopes für Enterprise-Admin-Keys und User Profiles samt API-Referenz.",
+  "briefing_de": "Neu im Bereich „Manage Claude“ und in der API-Referenz:\n- Developer API keys: Personal Keys, Service-Account-Keys und Workspace-Keys (legacy); für neue Integrationen Personal oder Service Account nutzen. Ablauf wählbar (3 Stunden, 1, 7 oder 30 Tage, eigenes Datum oder „Never“), später nicht änderbar; abgelaufene Keys liefern 401 `authentication_error`.\n- Enterprise Admin API key scopes: listet Scopes wie `read:members`, `write:plugins` oder `read:claude_tag`; der Primary Owner kann alle wählen, Organization Owner nur Compliance-API-Scopes für die eigene Organisation.\n- User Profiles: Ein Profil sagt Anthropic, für welchen Endkunden eine Anfrage ist, damit Sicherheitsmaßnahmen nur diesen Kunden treffen. Relevant für Plattformbetreiber, Gateways und Wiederverkäufer; die eigene Nutzung braucht keines. Abrechnung ändert sich dadurch nicht.\n- Auf Amazon Bedrock geht die `user_profile_id` ins Top-Level des Request-Bodys (nicht in den Header), nur bei Claude 4.7 und neuer, Sonnet 4.6 und Haiku 4.5; nicht mit `Converse` und nicht bei Batch-Inference.",
+  "bereich": "api",
+  "datum": "2026-12-02",
+  "wichtig": false
+}
