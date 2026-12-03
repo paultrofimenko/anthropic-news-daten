@@ -1,8 +1,21 @@
 {
  "version": 1,
- "erzeugt": "2026-12-02T02:38:58.761Z",
- "anzahl": 186,
+ "erzeugt": "2026-12-03T02:25:36.260Z",
+ "anzahl": 190,
  "beitraege": [
+  {
+   "id": "sonnet-4-nicht-mehr-auf-bedrock",
+   "quelle": "modelle",
+   "url": "https://platform.claude.com/docs/en/models/overview",
+   "titel_original": "Claude Sonnet 4: Bedrock exception removed",
+   "titel_de": "Modellübersicht: Sonnet 4 nur noch auf Google Cloud (Google managed) verfügbar",
+   "kurz_de": "Die Modellübersicht nennt Claude Sonnet 4 als „retired“ und führt Amazon Bedrock nicht mehr als Ausnahme auf; nur Claude Models on Google Cloud (Google managed) bleibt.",
+   "briefing_de": "Änderung in der Modellübersicht:\n- Claude Sonnet 4 ist dort „retired, except on Claude Models on Google Cloud (Google managed)“; vorher stand zusätzlich „and Bedrock“.\n- Kontext und Preis sind unverändert: 200K Tokens Kontext, 64K Tokens Ausgabe, $3 / $15 je MTok.\n- Claude Sonnet 4.5 bleibt „retired, except on Amazon Bedrock (bedrock-runtime)“.",
+   "arbeitsweise_de": "Wer Sonnet 4 über Amazon Bedrock nutzt, sollte die Bedrock-Modelltabellen prüfen, denn Partnerplattformen setzen eigene Abschaltpläne. Die Modellübersicht nennt nur die Streichung der Ausnahme, kein Datum.",
+   "bereich": "modelle",
+   "datum": "2026-12-03",
+   "wichtig": false
+  },
   {
    "id": "claude-code-2-1-334",
    "quelle": "code-changelog",
@@ -17,6 +30,31 @@
    "wichtig": false
   },
   {
+   "id": "claude-code-2-1-335",
+   "quelle": "code-changelog",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel_original": "Claude Code 2.1.335",
+   "titel_de": "Claude Code 2.1.335: MCP über claude.ai, Interrupt-Hook und viele Fixes",
+   "kurz_de": "Fassung 2.1.335 bringt `claude mcp add --web`, Tab-Vervollständigung für Befehlsargumente, Klick-zum-Ansehen für Dateipfade, einen `Interrupt`-Hook, `/access` und `/claude-api harness-audit` sowie viele Fixes.",
+   "briefing_de": "Neu in Fassung 2.1.335:\n- `claude mcp add --web` fügt einen Remote-MCP-Server als claude.ai-Connector hinzu, vom Terminal aus, auf bezahlten Tarifen.\n- Tab-Vervollständigung für Argumente von `/model`, `/effort`, `/mcp`, `/advisor`, `/tui` und `/color`; in diesen sowie den Menüs `/plugin` und `/config` führt Enter aus, was du getippt hast, außer du wählst per Pfeil eine Zeile.\n- Klick zum Ansehen: im Vollbild außerhalb von VS Code, in einem Git-Repository und bei mindestens 110 Spalten öffnet ein Klick auf einen Dateipfad die Datei neben dem Chat an der genannten Zeile.\n- Neu: `/claude-api harness-audit` (findet Harness-Code für ältere Modelle und schlägt Korrekturen als Diff vor), `/access` (zeigt Verifizierungsprogramme deines claude.ai-Kontos, z. B. Cyber Verification Program), `/desktop` und `claude --desktop` auf Linux-Desktops sowie ein `Interrupt`-Hook-Ereignis.\n- Mods: `on()` im `session.start`-Hook erlaubt; `session.stop` hat `source` und `via`. Cloud-Sitzungen laden Plugins und Mods aus `.claude/skills` eines Repositorys; ein Hook, der mit `../` aus dem Plugin-Ordner greift, schlägt dort fehl und kann Shell-Befehle blockieren.\n- Windows: Managed Setting `disableWindowsBashCommandSplit` (Pro und Max, ab v2.1.319); außerdem sehr viele Fixes zu Cloud-Sitzungen, MCP, Plugins und Windows.",
+   "arbeitsweise_de": "Wer Plugins mit Hooks pflegt, sollte prüfen, ob ein Hook per `../` aus seinem Plugin-Ordner herausgreift: In Cloud-Sitzungen schlägt er fehl und kann Shell-Befehle blockieren. `claude mcp add --web` gilt nur auf bezahlten Tarifen.",
+   "bereich": "claude-code",
+   "datum": "2026-12-02",
+   "wichtig": false
+  },
+  {
+   "id": "logikfehler-finden-ohne-bug-orakel",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/research/finding-logic-bugs",
+   "titel_original": "Finding logic bugs without general-purpose bug oracles",
+   "titel_de": "Logikfehler finden: Code-Review schlägt Fuzzing und symbolische Ausführung",
+   "kurz_de": "Das Frontier Red Team testete vier LLM-Techniken an 21 gepatchten Logikfehlern. Agentic Code Review fand ohne Hinweis 11 von 21, Fuzzing und symbolische Ausführung keinen.",
+   "briefing_de": "Das Frontier Red Team von Anthropic verglich Techniken, um Logikfehler ohne allgemeines „Bug-Orakel“ (Abstürze, Speicherfehler) zu finden:\n- Benchmark: 21 gepatchte Logikfehler aus SQLite (9), zstd (3), brotli (1) und image-png (8); die Modelle bekamen nur den ungepatchten Code, pro Technik drei Läufe mit bis zu 1.000 Eingaben.\n- Mit Claude Mythos 5 gefunden (informed / blind): LLM-Orakel für Fuzzing 1 / 0, symbolische Ausführung 13 / 0, Agentic Code Review 20 / 11, informelle Korrektheitsbeweise 21 / 8. „Informed“ heißt: die verletzte Invariante wurde mitgeliefert.\n- Agentic Code Review blind, von 21: Sonnet 4.5 – 1, Opus 4.5 – 5, Sonnet 5 – 4, Opus 5 – 9, Mythos 5 – 11, Mythos 5.1 – 13, Opus 5.5 – 13, Mythos 5.2 – 15.\n- Außerhalb des Benchmarks 316 zusätzliche Bugs in veralteten Versionen (189 behoben oder bekannt, 127 werden noch gemeldet) sowie 0-Day-Funde, u. a. in Caliptra (CVE-2026-11835), macOS DesktopServicesHelper (CVE-2026-43783, gepatcht) und im eBPF-Verifier (CVE-2026-98041).\n- Empfehlung an Verteidiger: zuerst agentic Code Review und informelle Korrektheitsbeweise auf die eigene Codebasis anwenden; aktuelle Modelle haben laut Artikel noch Grenzen beim Erzeugen nützlicher Invarianten.",
+   "bereich": "forschung",
+   "datum": "2026-12-02",
+   "wichtig": false
+  },
+  {
    "id": "platform-doku-api-keys-user-profiles-sammlung",
    "quelle": "platform-doku",
    "url": "https://platform.claude.com/docs/en/manage-claude/api-keys",
@@ -25,6 +63,18 @@
    "kurz_de": "Die Platform-Doku hat 28 neue Seiten, u. a. zu Developer-API-Keys, Administration, Scopes für Enterprise-Admin-Keys und User Profiles samt API-Referenz.",
    "briefing_de": "Neu im Bereich „Manage Claude“ und in der API-Referenz:\n- Developer API keys: Personal Keys, Service-Account-Keys und Workspace-Keys (legacy); für neue Integrationen Personal oder Service Account nutzen. Ablauf wählbar (3 Stunden, 1, 7 oder 30 Tage, eigenes Datum oder „Never“), später nicht änderbar; abgelaufene Keys liefern 401 `authentication_error`.\n- Enterprise Admin API key scopes: listet Scopes wie `read:members`, `write:plugins` oder `read:claude_tag`; der Primary Owner kann alle wählen, Organization Owner nur Compliance-API-Scopes für die eigene Organisation.\n- User Profiles: Ein Profil sagt Anthropic, für welchen Endkunden eine Anfrage ist, damit Sicherheitsmaßnahmen nur diesen Kunden treffen. Relevant für Plattformbetreiber, Gateways und Wiederverkäufer; die eigene Nutzung braucht keines. Abrechnung ändert sich dadurch nicht.\n- Auf Amazon Bedrock geht die `user_profile_id` ins Top-Level des Request-Bodys (nicht in den Header), nur bei Claude 4.7 und neuer, Sonnet 4.6 und Haiku 4.5; nicht mit `Converse` und nicht bei Batch-Inference.",
    "bereich": "api",
+   "datum": "2026-12-02",
+   "wichtig": false
+  },
+  {
+   "id": "wohlbefinden-ki-nutzung-studie",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+   "titel_original": "Wellbeing and AI use: a study of 2,000 Claude users",
+   "titel_de": "Studie: Wohlbefinden und KI-Nutzung bei 2.000 Claude-Nutzern",
+   "kurz_de": "Anthropic befragte rund 2.000 Claude-Nutzer zu Wohlbefinden und KI-Nutzung. Nach sechs Monaten sank nur der Wert für Fähigkeiten signifikant (4,21 auf 4,12); die Studie zeigt Korrelationen, keine Kausalität.",
+   "briefing_de": "Das Team Societal Impacts untersuchte, wie Wohlbefinden und KI-Nutzung zusammenhängen:\n- Design: bezahlte, beobachtende Studie mit etwa 2.000 Claude.ai-Nutzern im März 2026 (Umfrage und KI-geführte Interviews), Nachbefragung im September mit 624 Teilnehmern. Gemessen: Lebenszufriedenheit, Fähigkeiten, Selbstkenntnis, Beziehungen und die Intentionalität der Nutzung.\n- Nach sechs Monaten sank nur „Fähigkeiten“ signifikant (4,21 auf 4,12; bei 18- bis 24-Jährigen um 0,27). Lebenszufriedenheit (3,88 auf 3,81), Selbstkenntnis, Beziehungen und Intentionalität änderten sich nicht signifikant.\n- Nutzungsmenge auf Claude.ai hing mit keinem Wohlbefindenswert zusammen; in Claude Code gingen mehr Minuten und aktive Tage mit höherer Lebenszufriedenheit einher (β = 0,12 bzw. 0,11).\n- 86 % nannten ihre Nutzung eine bewusste Entscheidung, 38 % griffen manchmal aus Gewohnheit zu KI. Intentionalität hing am stärksten mit Selbstkenntnis zusammen (r = 0,36).\n- Einschränkungen laut Autoren: Korrelation statt Kausalität, nicht validierte Messinstrumente, Selbstauskunft, nur bezahlte aktive Claude.ai-Nutzer ohne Vergleichsgruppe, Nutzungsdaten nur aus persönlichen Konten.",
+   "bereich": "forschung",
    "datum": "2026-12-02",
    "wichtig": false
   },
