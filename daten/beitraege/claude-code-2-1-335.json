@@ -1,0 +1,13 @@
+{
+  "id": "claude-code-2-1-335",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.335",
+  "titel_de": "Claude Code 2.1.335: MCP über claude.ai, Interrupt-Hook und viele Fixes",
+  "kurz_de": "Fassung 2.1.335 bringt `claude mcp add --web`, Tab-Vervollständigung für Befehlsargumente, Klick-zum-Ansehen für Dateipfade, einen `Interrupt`-Hook, `/access` und `/claude-api harness-audit` sowie viele Fixes.",
+  "briefing_de": "Neu in Fassung 2.1.335:\n- `claude mcp add --web` fügt einen Remote-MCP-Server als claude.ai-Connector hinzu, vom Terminal aus, auf bezahlten Tarifen.\n- Tab-Vervollständigung für Argumente von `/model`, `/effort`, `/mcp`, `/advisor`, `/tui` und `/color`; in diesen sowie den Menüs `/plugin` und `/config` führt Enter aus, was du getippt hast, außer du wählst per Pfeil eine Zeile.\n- Klick zum Ansehen: im Vollbild außerhalb von VS Code, in einem Git-Repository und bei mindestens 110 Spalten öffnet ein Klick auf einen Dateipfad die Datei neben dem Chat an der genannten Zeile.\n- Neu: `/claude-api harness-audit` (findet Harness-Code für ältere Modelle und schlägt Korrekturen als Diff vor), `/access` (zeigt Verifizierungsprogramme deines claude.ai-Kontos, z. B. Cyber Verification Program), `/desktop` und `claude --desktop` auf Linux-Desktops sowie ein `Interrupt`-Hook-Ereignis.\n- Mods: `on()` im `session.start`-Hook erlaubt; `session.stop` hat `source` und `via`. Cloud-Sitzungen laden Plugins und Mods aus `.claude/skills` eines Repositorys; ein Hook, der mit `../` aus dem Plugin-Ordner greift, schlägt dort fehl und kann Shell-Befehle blockieren.\n- Windows: Managed Setting `disableWindowsBashCommandSplit` (Pro und Max, ab v2.1.319); außerdem sehr viele Fixes zu Cloud-Sitzungen, MCP, Plugins und Windows.",
+  "arbeitsweise_de": "Wer Plugins mit Hooks pflegt, sollte prüfen, ob ein Hook per `../` aus seinem Plugin-Ordner herausgreift: In Cloud-Sitzungen schlägt er fehl und kann Shell-Befehle blockieren. `claude mcp add --web` gilt nur auf bezahlten Tarifen.",
+  "bereich": "claude-code",
+  "datum": "2026-12-02",
+  "wichtig": false
+}

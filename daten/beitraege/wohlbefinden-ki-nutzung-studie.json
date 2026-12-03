@@ -1,0 +1,12 @@
+{
+  "id": "wohlbefinden-ki-nutzung-studie",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+  "titel_original": "Wellbeing and AI use: a study of 2,000 Claude users",
+  "titel_de": "Studie: Wohlbefinden und KI-Nutzung bei 2.000 Claude-Nutzern",
+  "kurz_de": "Anthropic befragte rund 2.000 Claude-Nutzer zu Wohlbefinden und KI-Nutzung. Nach sechs Monaten sank nur der Wert für Fähigkeiten signifikant (4,21 auf 4,12); die Studie zeigt Korrelationen, keine Kausalität.",
+  "briefing_de": "Das Team Societal Impacts untersuchte, wie Wohlbefinden und KI-Nutzung zusammenhängen:\n- Design: bezahlte, beobachtende Studie mit etwa 2.000 Claude.ai-Nutzern im März 2026 (Umfrage und KI-geführte Interviews), Nachbefragung im September mit 624 Teilnehmern. Gemessen: Lebenszufriedenheit, Fähigkeiten, Selbstkenntnis, Beziehungen und die Intentionalität der Nutzung.\n- Nach sechs Monaten sank nur „Fähigkeiten“ signifikant (4,21 auf 4,12; bei 18- bis 24-Jährigen um 0,27). Lebenszufriedenheit (3,88 auf 3,81), Selbstkenntnis, Beziehungen und Intentionalität änderten sich nicht signifikant.\n- Nutzungsmenge auf Claude.ai hing mit keinem Wohlbefindenswert zusammen; in Claude Code gingen mehr Minuten und aktive Tage mit höherer Lebenszufriedenheit einher (β = 0,12 bzw. 0,11).\n- 86 % nannten ihre Nutzung eine bewusste Entscheidung, 38 % griffen manchmal aus Gewohnheit zu KI. Intentionalität hing am stärksten mit Selbstkenntnis zusammen (r = 0,36).\n- Einschränkungen laut Autoren: Korrelation statt Kausalität, nicht validierte Messinstrumente, Selbstauskunft, nur bezahlte aktive Claude.ai-Nutzer ohne Vergleichsgruppe, Nutzungsdaten nur aus persönlichen Konten.",
+  "bereich": "forschung",
+  "datum": "2026-12-02",
+  "wichtig": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sonnet-4-nicht-mehr-auf-bedrock",
+  "quelle": "modelle",
+  "url": "https://platform.claude.com/docs/en/models/overview",
+  "titel_original": "Claude Sonnet 4: Bedrock exception removed",
+  "titel_de": "Modellübersicht: Sonnet 4 nur noch auf Google Cloud (Google managed) verfügbar",
+  "kurz_de": "Die Modellübersicht nennt Claude Sonnet 4 als „retired“ und führt Amazon Bedrock nicht mehr als Ausnahme auf; nur Claude Models on Google Cloud (Google managed) bleibt.",
+  "briefing_de": "Änderung in der Modellübersicht:\n- Claude Sonnet 4 ist dort „retired, except on Claude Models on Google Cloud (Google managed)“; vorher stand zusätzlich „and Bedrock“.\n- Kontext und Preis sind unverändert: 200K Tokens Kontext, 64K Tokens Ausgabe, $3 / $15 je MTok.\n- Claude Sonnet 4.5 bleibt „retired, except on Amazon Bedrock (bedrock-runtime)“.",
+  "arbeitsweise_de": "Wer Sonnet 4 über Amazon Bedrock nutzt, sollte die Bedrock-Modelltabellen prüfen, denn Partnerplattformen setzen eigene Abschaltpläne. Die Modellübersicht nennt nur die Streichung der Ausnahme, kein Datum.",
+  "bereich": "modelle",
+  "datum": "2026-12-03",
+  "wichtig": false
+}

@@ -1,0 +1,12 @@
+{
+  "id": "logikfehler-finden-ohne-bug-orakel",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/research/finding-logic-bugs",
+  "titel_original": "Finding logic bugs without general-purpose bug oracles",
+  "titel_de": "Logikfehler finden: Code-Review schlägt Fuzzing und symbolische Ausführung",
+  "kurz_de": "Das Frontier Red Team testete vier LLM-Techniken an 21 gepatchten Logikfehlern. Agentic Code Review fand ohne Hinweis 11 von 21, Fuzzing und symbolische Ausführung keinen.",
+  "briefing_de": "Das Frontier Red Team von Anthropic verglich Techniken, um Logikfehler ohne allgemeines „Bug-Orakel“ (Abstürze, Speicherfehler) zu finden:\n- Benchmark: 21 gepatchte Logikfehler aus SQLite (9), zstd (3), brotli (1) und image-png (8); die Modelle bekamen nur den ungepatchten Code, pro Technik drei Läufe mit bis zu 1.000 Eingaben.\n- Mit Claude Mythos 5 gefunden (informed / blind): LLM-Orakel für Fuzzing 1 / 0, symbolische Ausführung 13 / 0, Agentic Code Review 20 / 11, informelle Korrektheitsbeweise 21 / 8. „Informed“ heißt: die verletzte Invariante wurde mitgeliefert.\n- Agentic Code Review blind, von 21: Sonnet 4.5 – 1, Opus 4.5 – 5, Sonnet 5 – 4, Opus 5 – 9, Mythos 5 – 11, Mythos 5.1 – 13, Opus 5.5 – 13, Mythos 5.2 – 15.\n- Außerhalb des Benchmarks 316 zusätzliche Bugs in veralteten Versionen (189 behoben oder bekannt, 127 werden noch gemeldet) sowie 0-Day-Funde, u. a. in Caliptra (CVE-2026-11835), macOS DesktopServicesHelper (CVE-2026-43783, gepatcht) und im eBPF-Verifier (CVE-2026-98041).\n- Empfehlung an Verteidiger: zuerst agentic Code Review und informelle Korrektheitsbeweise auf die eigene Codebasis anwenden; aktuelle Modelle haben laut Artikel noch Grenzen beim Erzeugen nützlicher Invarianten.",
+  "bereich": "forschung",
+  "datum": "2026-12-02",
+  "wichtig": false
+}
