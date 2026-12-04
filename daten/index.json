@@ -1,6 +1,6 @@
 {
  "version": 1,
- "erzeugt": "2026-12-04T04:22:42.980Z",
+ "erzeugt": "2026-12-04T14:28:02.733Z",
  "anzahl": 195,
  "beitraege": [
   {
@@ -556,11 +556,11 @@
    "wichtig": true,
    "lernkarten": [
     {
-     "frage_de": "Welche Sonnet-4.5-IDs betrifft die Abschaltung am 30. November 2026?",
+     "frage_de": "Welche IDs von Sonnet 4.5 betrifft die Abschaltung am 30. November 2026?",
      "antwort_de": "`claude-sonnet-4-5-20250929` und auch `claude-sonnet-4-5`, die ID ohne Datum. Ersatz: `claude-sonnet-5-5`."
     },
     {
-     "frage_de": "Was passiert in Claude Code nach der Sonnet-4.5-Abschaltung, wenn eine Fallback-Modellkette gesetzt ist?",
+     "frage_de": "Was passiert in Claude Code nach der Abschaltung von Sonnet 4.5, wenn eine Fallback-Modellkette gesetzt ist?",
      "antwort_de": "Claude Code wechselt zum nächsten Modell der Kette und versucht Sonnet 4.5 bei der nächsten Nachricht erneut. Ohne Kette erscheint ein Fehler „There's an issue with the selected model“."
     }
    ]
@@ -915,7 +915,7 @@
      "antwort_de": "Über das Toolset computer_toolset_20260801. Das frühere Tool computer_20251124 liefert einen 400-Fehler, außer auf Amazon Bedrock."
     },
     {
-     "frage_de": "Welchen Advisor akzeptiert ein Claude-Fable-5.2-Executor im Advisor-Tool?",
+     "frage_de": "Welchen Advisor akzeptiert ein Fable/Mythos-5.2-Executor im Advisor-Tool?",
      "antwort_de": "Nur Claude Fable 5.2 oder Claude Mythos 5.2; jeder andere Advisor liefert einen 400-Fehler. Umgekehrt akzeptiert jeder Executor Fable 5.2 als Advisor."
     }
    ]
@@ -960,7 +960,7 @@
     },
     {
      "frage_de": "Wie viel schneller macht der Fast Mode Claude Fable 5.2 laut Anthropic?",
-     "antwort_de": "Er beschleunigt die Token-Erzeugung um bis zu das 2,5-Fache und kostet $16 je Mio. Input- und $80 je Mio. Output-Token."
+     "antwort_de": "Er bringt bis zu 2,5-fache Token-Geschwindigkeit und kostet $16 je Mio. Input- und $80 je Mio. Output-Token."
     }
    ]
   },
