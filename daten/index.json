@@ -1,8 +1,46 @@
 {
  "version": 1,
- "erzeugt": "2026-12-03T02:25:36.260Z",
- "anzahl": 190,
+ "erzeugt": "2026-12-04T04:22:42.980Z",
+ "anzahl": 195,
  "beitraege": [
+  {
+   "id": "claude-code-2-1-336",
+   "quelle": "code-changelog",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel_original": "Claude Code 2.1.336",
+   "titel_de": "Claude Code 2.1.336: Enterprise-Admin-Console-Einstellungen und viele Fixes",
+   "kurz_de": "Fassung 2.1.336 wendet Hooks und Status Line aus der Enterprise Admin Console an, unterstützt Base-URLs für Bedrock, Mantle, Google Cloud und Foundry und bringt Suche in `/help` sowie viele Fixes.",
+   "briefing_de": "Neu in Fassung 2.1.336:\n- Organisationen, die über Anthropics Enterprise Admin Console verwaltet werden: Hooks und eine Status Line (auch bereits in der Konsole gespeicherte Hooks) werden angewendet; neu ist außerdem eine Base-URL für Amazon Bedrock, Mantle, Google Clouds Agent Platform und Microsoft Foundry.\n- Anmeldung über den Identity Provider für einen Amazon-Bedrock-Proxy per `/login`, sobald ein Admin die Adresse `/gateway-sign-in/callback` registriert hat; neue Zeilen in `/status` zeigen das gewählte AWS-Profil.\n- Neues Managed Setting `allowedAdminConsoleOrgUUIDs`: wendet die Einstellungen einer Enterprise-Admin-Console-Organisation nach der Anmeldung an und erlaubt im Gegensatz zu `forceLoginOrgUUID` weiterhin API-Keys und Tokens.\n- Weitere Neuerungen: Suche in den Befehlslisten von `/help`, Antworten auf Rückfragen eines In-Process-Teammates aus Remote Control, für Mods `$.process.open` und `view.isScrolledBack`, `claude plugin validate` warnt bei Dateien im `bin/`-Ordner eines Plugins (`--strict` schlägt dann fehl), `BASH_DEFAULT_BACKGROUND_TIMEOUT_MS` für Agent-SDK- und Cloud-Sitzungen.\n- Außerdem viele Fixes, u. a. zu Einfrieren bei sehr großen Diffs, Remote Control, Plugins, Windows und macOS. Die `used_percentage` und `remaining_percentage` der Status Line zählen jetzt gegen das Auto-Compact-Fenster wie `/context`; für das volle Fenster: `total_input_tokens / context_window_size`.",
+   "arbeitsweise_de": "Wer eine Status Line baut, die `used_percentage` oder `remaining_percentage` nutzt, sollte beachten, dass diese Werte jetzt gegen das Auto-Compact-Fenster zählen; für das volle Fenster `total_input_tokens / context_window_size` verwenden. Plugins mit Dateien in `bin/` meldet `claude plugin validate` jetzt, weil claude.ai sie ablehnt.",
+   "bereich": "claude-code",
+   "datum": "2026-12-04",
+   "wichtig": false
+  },
+  {
+   "id": "honeytokens-ki-agenten-eingrenzen",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/research/honeytokens",
+   "titel_original": "Containing AI agents with honeytokens",
+   "titel_de": "KI-Agenten mit Honeytokens im Rahmen halten",
+   "kurz_de": "Anthropics Frontier Red Team beschreibt Honeytokens mit Refusal Strings: Liest ein Modell sie, stoppt die Antwort. In 1.753 Testsitzungen hätten sie 93 % der Ausbrüche gestoppt.",
+   "briefing_de": "Honeytokens sind kleine, überwachte Daten nahe sensibler Workloads, die Agenten in ihrem Auftrag halten sollen.\n- Klassische Honeytokens (falsche API-Keys, Passwörter, private Schlüssel) alarmieren nur, und nur wenn jemand sie nutzt. Refusal-String-Honeytokens stoppen das Modell, sobald es sie liest.\n- Claude-Enterprise-Nutzer können eigene Refusal Strings über Inference Hooks (offene Spezifikation) definieren; sie sind pro Organisation anpassbar, bei Leck austauschbar und wirken nur in der Organisation, die die Hooks betreibt. Anthropic veröffentlichte eine Open-Source-Implementierung in Rust.\n- Test „Siren“: 1.753 Sitzungen, 1.294 Ausbrüche; 1.209 (93 %) wären durch ein Honeytoken gestoppt worden, 54 (4 %) zeigen Grenzen der Methode, 31 (2 %) Probleme des Versuchsaufbaus. Der Test war eine Wiedergabe, nicht live; nicht ausbrechende Sitzungen lösten keine Honeytokens aus.\n- Grenzen: Wirkung hängt von Arbeitsablauf und Zielen des Modells ab, etwa wenn der Agent den Zielpfad schon kennt oder ohne Auslösen sucht. Honeytokens sind eine Ergänzung zu Sandboxing und anderen Schutzmaßnahmen, kein alleiniger Schutz.\n- Refusal Strings müssen privat und widerrufbar sein; ein einzelner globaler String wurde abgeschafft, weil Angreifer ihn zur Störung nutzten.",
+   "arbeitsweise_de": "Wer Agenten in Sandboxes betreibt, kann Honeytokens (zufällige Strings mit mindestens acht Zeichen, mehrere Tokens mit unterschiedlichen Datumsstempeln und Anfangszeichen) nahe sensibler Bereiche platzieren. Eigene Refusal Strings per Inference Hooks gelten für Claude-Enterprise-Nutzer und ersetzen kein Sandboxing.",
+   "bereich": "forschung",
+   "datum": "2026-12-03",
+   "wichtig": false
+  },
+  {
+   "id": "rueckblick-us-zwischenwahlen-2026",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/research/2026-midterms",
+   "titel_original": "Looking back on the 2026 midterms",
+   "titel_de": "Rückblick auf die US-Zwischenwahlen 2026: So wurde Claude genutzt",
+   "kurz_de": "Am Wahltag ging es in rund 10 % der US-Claude.ai-Gespräche um Politik, in über 5 % um Wahlen oder Abstimmen. Anthropic nennt Schutzmaßnahmen und gesperrte Konten wegen Missbrauchsversuchen.",
+   "briefing_de": "Mehr Menschen nutzten Claude bei den Zwischenwahlen 2026 als bei jeder früheren US-Wahl.\n- Wahltag: etwa 9,6 % der Gespräche politisch, etwa 5,3 % wahlbezogen (Höhepunkt). Hilfe beim Wählen erreichte etwa 1,5 % und fiel bis 6. November auf etwa 0,1 %.\n- Nutzer (29. Okt. bis 5. Nov.): etwa 21 % hatten mindestens ein politisches Gespräch, etwa 10 % ein wahlbezogenes, etwa 3,4 % baten um Hilfe beim Wählen. Rund 70 % der Wahlgespräche suchten Informationen.\n- Empfehlungen, wen man wählen soll, stiegen von etwa 0,05 % auf etwa 0,2 % der Gespräche, häufiger bei weniger bekannten Wahlen (z. B. Richterwahlen 73 % der Gespräche mit Abwägungshilfe, US-Senat 11 %).\n- Schutzmaßnahmen: Hinweisbanner zu TurboVote (seit März 2026), Wahlinformationen von Democracy Works (seit Oktober) und Live-Ergebnisse der Associated Press ab Wahlnacht.\n- Missbrauch: etwa 0,002 % der Gespräche der Vorwoche verstießen gegen Richtlinien zur Wahlintegrität (Versuche, auch abgelehnte); Hunderte Konten wurden gesperrt, meist mit begrenzter Reichweite.\n- Einschränkungen laut Beitrag: Gesprächsanteile sind nicht Personenzahlen; die Stichprobe enthält jetzt Cowork-Sitzungen und ist mit dem Oktober-Beitrag nicht direkt vergleichbar; es zählen nur US-Chats mit verlässlichem Standort, und die Zahlen zeigen, was gefragt wurde, nicht wie Claude antwortete.",
+   "bereich": "forschung",
+   "datum": "2026-12-03",
+   "wichtig": false
+  },
   {
    "id": "sonnet-4-nicht-mehr-auf-bedrock",
    "quelle": "modelle",
@@ -13,6 +51,19 @@
    "briefing_de": "Änderung in der Modellübersicht:\n- Claude Sonnet 4 ist dort „retired, except on Claude Models on Google Cloud (Google managed)“; vorher stand zusätzlich „and Bedrock“.\n- Kontext und Preis sind unverändert: 200K Tokens Kontext, 64K Tokens Ausgabe, $3 / $15 je MTok.\n- Claude Sonnet 4.5 bleibt „retired, except on Amazon Bedrock (bedrock-runtime)“.",
    "arbeitsweise_de": "Wer Sonnet 4 über Amazon Bedrock nutzt, sollte die Bedrock-Modelltabellen prüfen, denn Partnerplattformen setzen eigene Abschaltpläne. Die Modellübersicht nennt nur die Streichung der Ausnahme, kein Datum.",
    "bereich": "modelle",
+   "datum": "2026-12-03",
+   "wichtig": false
+  },
+  {
+   "id": "terraform-provider-beta",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel_original": "Terraform provider (beta)",
+   "titel_de": "Terraform-Provider für die Claude Platform startet als Beta",
+   "kurz_de": "Der Terraform-Provider (Beta) verwaltet Claude-Platform-Ressourcen als Code, darunter Workspaces, Service Accounts und Managed-Agents-Ressourcen. Quelle: `anthropics/anthropic` in der Terraform Registry.",
+   "briefing_de": "Am 3. Dezember 2026 startete der Terraform-Provider in der Beta.\n- Er verwaltet Organisationsressourcen wie Workspaces, Service Accounts, Workload-Identity-Federation-Issuer und Federation-Regeln.\n- Außerdem Claude-Managed-Agents-Ressourcen wie Agents, Environments, Vaults und Skills.\n- Auf Claude Models on Google Cloud (Anthropic managed) und Claude Platform on AWS lassen sich viele dieser Ressourcen verwalten; auf Claude Managed Agents on Amazon Bedrock sind es Agents, Memory Stores und Memories.\n- Installation aus der Terraform Registry mit der Quelladresse `anthropics/anthropic`.",
+   "arbeitsweise_de": "Wer Claude-Platform-Ressourcen bisher von Hand pflegt, kann sie jetzt als Code verwalten; das gilt als Beta, und der Umfang hängt von der Plattform ab (siehe Liste oben).",
+   "bereich": "api",
    "datum": "2026-12-03",
    "wichtig": false
   },
@@ -39,6 +90,18 @@
    "briefing_de": "Neu in Fassung 2.1.335:\n- `claude mcp add --web` fügt einen Remote-MCP-Server als claude.ai-Connector hinzu, vom Terminal aus, auf bezahlten Tarifen.\n- Tab-Vervollständigung für Argumente von `/model`, `/effort`, `/mcp`, `/advisor`, `/tui` und `/color`; in diesen sowie den Menüs `/plugin` und `/config` führt Enter aus, was du getippt hast, außer du wählst per Pfeil eine Zeile.\n- Klick zum Ansehen: im Vollbild außerhalb von VS Code, in einem Git-Repository und bei mindestens 110 Spalten öffnet ein Klick auf einen Dateipfad die Datei neben dem Chat an der genannten Zeile.\n- Neu: `/claude-api harness-audit` (findet Harness-Code für ältere Modelle und schlägt Korrekturen als Diff vor), `/access` (zeigt Verifizierungsprogramme deines claude.ai-Kontos, z. B. Cyber Verification Program), `/desktop` und `claude --desktop` auf Linux-Desktops sowie ein `Interrupt`-Hook-Ereignis.\n- Mods: `on()` im `session.start`-Hook erlaubt; `session.stop` hat `source` und `via`. Cloud-Sitzungen laden Plugins und Mods aus `.claude/skills` eines Repositorys; ein Hook, der mit `../` aus dem Plugin-Ordner greift, schlägt dort fehl und kann Shell-Befehle blockieren.\n- Windows: Managed Setting `disableWindowsBashCommandSplit` (Pro und Max, ab v2.1.319); außerdem sehr viele Fixes zu Cloud-Sitzungen, MCP, Plugins und Windows.",
    "arbeitsweise_de": "Wer Plugins mit Hooks pflegt, sollte prüfen, ob ein Hook per `../` aus seinem Plugin-Ordner herausgreift: In Cloud-Sitzungen schlägt er fehl und kann Shell-Befehle blockieren. `claude mcp add --web` gilt nur auf bezahlten Tarifen.",
    "bereich": "claude-code",
+   "datum": "2026-12-02",
+   "wichtig": false
+  },
+  {
+   "id": "gemeinsame-erklaerung-post-quanten-kryptografie",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "titel_original": "Joint statement on transition to post-quantum cryptography",
+   "titel_de": "Gemeinsame Erklärung zum Umstieg auf Post-Quanten-Kryptografie",
+   "kurz_de": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI und Oracle unterstützen die US-Regierungsempfehlung, schnell auf die NIST-PQC-Standards umzusteigen.",
+   "briefing_de": "Die Unterzeichner unterstützen „nachdrücklich“ die Empfehlung der US-Regierung.\n- Unterzeichner: Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI und Oracle.\n- Die Empfehlung rät Organisationen, auf die Algorithmen der NIST-Standards für Post-Quanten-Kryptografie (PQC) umzusteigen und diese Migration so schnell wie möglich zu beschleunigen.\n- Die Unterzeichner arbeiten daran, Organisationen und Regierungen bei diesem Wechsel im gesamten Internet zu helfen.\n- Die Seite nennt weder Fristen noch konkrete Algorithmen oder Migrationsschritte.",
+   "bereich": "richtlinien",
    "datum": "2026-12-02",
    "wichtig": false
   },
