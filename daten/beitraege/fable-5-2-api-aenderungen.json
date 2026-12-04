@@ -20,7 +20,7 @@
       "antwort_de": "Über das Toolset computer_toolset_20260801. Das frühere Tool computer_20251124 liefert einen 400-Fehler, außer auf Amazon Bedrock."
     },
     {
-      "frage_de": "Welchen Advisor akzeptiert ein Claude-Fable-5.2-Executor im Advisor-Tool?",
+      "frage_de": "Welchen Advisor akzeptiert ein Fable/Mythos-5.2-Executor im Advisor-Tool?",
       "antwort_de": "Nur Claude Fable 5.2 oder Claude Mythos 5.2; jeder andere Advisor liefert einen 400-Fehler. Umgekehrt akzeptiert jeder Executor Fable 5.2 als Advisor."
     }
   ]

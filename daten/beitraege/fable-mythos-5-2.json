@@ -25,7 +25,7 @@
     },
     {
       "frage_de": "Wie viel schneller macht der Fast Mode Claude Fable 5.2 laut Anthropic?",
-      "antwort_de": "Er beschleunigt die Token-Erzeugung um bis zu das 2,5-Fache und kostet $16 je Mio. Input- und $80 je Mio. Output-Token."
+      "antwort_de": "Er bringt bis zu 2,5-fache Token-Geschwindigkeit und kostet $16 je Mio. Input- und $80 je Mio. Output-Token."
     }
   ]
 }

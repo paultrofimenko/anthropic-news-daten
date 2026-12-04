@@ -12,11 +12,11 @@
   "wichtig": true,
   "lernkarten": [
     {
-      "frage_de": "Welche Sonnet-4.5-IDs betrifft die Abschaltung am 30. November 2026?",
+      "frage_de": "Welche IDs von Sonnet 4.5 betrifft die Abschaltung am 30. November 2026?",
       "antwort_de": "`claude-sonnet-4-5-20250929` und auch `claude-sonnet-4-5`, die ID ohne Datum. Ersatz: `claude-sonnet-5-5`."
     },
     {
-      "frage_de": "Was passiert in Claude Code nach der Sonnet-4.5-Abschaltung, wenn eine Fallback-Modellkette gesetzt ist?",
+      "frage_de": "Was passiert in Claude Code nach der Abschaltung von Sonnet 4.5, wenn eine Fallback-Modellkette gesetzt ist?",
       "antwort_de": "Claude Code wechselt zum nächsten Modell der Kette und versucht Sonnet 4.5 bei der nächsten Nachricht erneut. Ohne Kette erscheint ein Fehler „There's an issue with the selected model“."
     }
   ]
