@@ -1,8 +1,20 @@
 {
  "version": 1,
- "erzeugt": "2026-12-04T14:28:02.733Z",
- "anzahl": 195,
+ "erzeugt": "2026-12-04T22:32:31.723Z",
+ "anzahl": 199,
  "beitraege": [
+  {
+   "id": "analytics-api-projekte-nutzung",
+   "quelle": "platform-doku",
+   "url": "https://platform.claude.com/docs/en/api/beta/organization/analytics/projects/list",
+   "titel_original": "Get Project Usage",
+   "titel_de": "Analytics-API: Projektnutzung abrufen (Beta)",
+   "kurz_de": "Neue Doku-Seiten zur Analytics-API: „Get Project Usage“ (GET /v1/organizations/analytics/projects) liefert Tagesaktivität je Projekt der neuen Projekte-Erfahrung, nur für Claude-Enterprise-Organisationen.",
+   "briefing_de": "Zwei neue Seiten (Projects und Get Project Usage) beschreiben `GET /v1/organizations/analytics/projects`:\n- Liefert Aktivität je Projekt der neuen Projekte-Erfahrung, sortiert nach Projekt-ID; klassische Projekte meldet stattdessen `/apps/chat/projects`.\n- Verfügbar für Claude-Enterprise-Organisationen, die diese Projekte aktiviert haben; andere bekommen 404. Der API-Key braucht den Scope `read:analytics`.\n- Mit `group_by[]` (`rbac_group_id`, `user_id`) und `filter[]` (`project_id`, `rbac_group_id`, `user_id`) eingrenzen oder aufschlüsseln; Gruppen sind keine exklusive Aufteilung, Summen können über den Gesamtwerten liegen.\n- Zeitraum: `date` oder `starting_date`/`ending_date` (höchstens 366 Tage, frühestens 2026-01-01); Daten kommen meist mit 1 Tag Verzögerung und können um wenige Prozent korrigiert werden.\n- Je Seite 1–1000 Ergebnisse (Standard 100), Cursor über `next_page`.",
+   "bereich": "api",
+   "datum": "2026-12-04",
+   "wichtig": false
+  },
   {
    "id": "claude-code-2-1-336",
    "quelle": "code-changelog",
@@ -13,6 +25,44 @@
    "briefing_de": "Neu in Fassung 2.1.336:\n- Organisationen, die über Anthropics Enterprise Admin Console verwaltet werden: Hooks und eine Status Line (auch bereits in der Konsole gespeicherte Hooks) werden angewendet; neu ist außerdem eine Base-URL für Amazon Bedrock, Mantle, Google Clouds Agent Platform und Microsoft Foundry.\n- Anmeldung über den Identity Provider für einen Amazon-Bedrock-Proxy per `/login`, sobald ein Admin die Adresse `/gateway-sign-in/callback` registriert hat; neue Zeilen in `/status` zeigen das gewählte AWS-Profil.\n- Neues Managed Setting `allowedAdminConsoleOrgUUIDs`: wendet die Einstellungen einer Enterprise-Admin-Console-Organisation nach der Anmeldung an und erlaubt im Gegensatz zu `forceLoginOrgUUID` weiterhin API-Keys und Tokens.\n- Weitere Neuerungen: Suche in den Befehlslisten von `/help`, Antworten auf Rückfragen eines In-Process-Teammates aus Remote Control, für Mods `$.process.open` und `view.isScrolledBack`, `claude plugin validate` warnt bei Dateien im `bin/`-Ordner eines Plugins (`--strict` schlägt dann fehl), `BASH_DEFAULT_BACKGROUND_TIMEOUT_MS` für Agent-SDK- und Cloud-Sitzungen.\n- Außerdem viele Fixes, u. a. zu Einfrieren bei sehr großen Diffs, Remote Control, Plugins, Windows und macOS. Die `used_percentage` und `remaining_percentage` der Status Line zählen jetzt gegen das Auto-Compact-Fenster wie `/context`; für das volle Fenster: `total_input_tokens / context_window_size`.",
    "arbeitsweise_de": "Wer eine Status Line baut, die `used_percentage` oder `remaining_percentage` nutzt, sollte beachten, dass diese Werte jetzt gegen das Auto-Compact-Fenster zählen; für das volle Fenster `total_input_tokens / context_window_size` verwenden. Plugins mit Dateien in `bin/` meldet `claude plugin validate` jetzt, weil claude.ai sie ablehnt.",
    "bereich": "claude-code",
+   "datum": "2026-12-04",
+   "wichtig": false
+  },
+  {
+   "id": "claude-code-2-1-337",
+   "quelle": "code-changelog",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel_original": "Claude Code 2.1.337",
+   "titel_de": "Claude Code 2.1.337: Plugin per Git-Adresse, Mod-Neuerungen, viele Fixes",
+   "kurz_de": "Fassung 2.1.337 installiert Plugins per `/plugin install <git address>`, bringt Neuerungen für Mods (Bildkarten, Scrollen, Spinner) und „Run in background“ für laufende Skills in Desktop-, Cloud- und Remote-Control-Sitzungen.",
+   "briefing_de": "Neu in Fassung 2.1.337:\n- `/plugin install <git address>` im Terminal: `git@`-, `https://`- oder `owner/repo`-Adresse eingeben oder einfügen, das Plugin ist sofort nutzbar.\n- Mods: `overflowY=\"scroll\"` für ein Pane, ungebundene Chords in `ui.key`, Spinner für ein laufendes `Progress`, klickbare Dateipfade in Markdown; im Terminal kann ein `Button` `Box` und `Image` als ein Bedienelement enthalten.\n- „Run in background“ für einen laufenden Skill in Desktop-, Cloud- und Remote-Control-Sitzungen, außer bei Drittanbietern; `background: false` im Frontmatter hält ihn in der Konversation.\n- Hooks erhalten `built_in` in den MCP-Server-Details: Claude Desktop setzt es bei eigenen Servern, von denen einige Befehle ausführen oder den Computer steuern.\n- Dazu sehr viele Fixes, u. a. zu `--allowedTools`/`--tools` (Regression aus 2.1.333), `/diff`, `/code-review` (REVIEW.md-Regeln), `/plugin`, Remote Control und Windows.",
+   "arbeitsweise_de": "Wer Plugins verteilt, kann sie jetzt per Git-Adresse direkt im Terminal installieren lassen. Wer `--allowedTools` oder `--tools` mit alten Tool-Namen oder einem nackten `*` nutzt: Der Start schlug seit 2.1.333 fehl und ist in dieser Fassung behoben.",
+   "bereich": "claude-code",
+   "datum": "2026-12-04",
+   "wichtig": false
+  },
+  {
+   "id": "inference-hooks-datei-pruefungen-beta",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks",
+   "titel_original": "File checks for Inference hooks are in beta",
+   "titel_de": "Inference hooks: Dateiprüfung für claude.ai-Uploads (Beta)",
+   "kurz_de": "File checks für Inference hooks sind für Claude-Enterprise-Organisationen in der Beta: Dein KI-Sicherheitsserver kann Dateien, die Mitglieder auf claude.ai hochladen, erlauben oder ablehnen, bevor sie gespeichert werden.",
+   "briefing_de": "Laut Release Notes vom 4. Dezember 2026 und der Doku:\n- Beim Hochladen sendet Anthropic einen „file frame“ (Metadaten, Sensitivitätslabels, Mitglieds-ID, ggf. E-Mail, App, Konversations-ID) an deinen Server; die ganze Datei nur, wenn „Send file content“ an ist. Der Upload wartet auf das Urteil.\n- Bei `deny` wird die Datei nicht gespeichert und nicht an Claude weitergegeben. Zu große Dateien lehnt Anthropic ohne Frame ab.\n- Nicht für alle: manche Organisationen, etwa mit HIPAA-ready Enterprise-Plan, können File checks nicht nutzen.\n- Nicht erfasst: Claude Code, Cowork, Cloud-Sitzungen, die neue Version der Projekte, Files API, Claude Tag und Claude in Chrome sowie Connector-Inhalte und als Text gesendete Textdateien (hier hilft nur die Prompt-Prüfung).\n- Wer die Prüfung umgehen will, kann das.",
+   "arbeitsweise_de": "Sicherheitsteams, die Uploads auf claude.ai kontrollieren wollen, können File checks zusätzlich zur Prompt-Prüfung einsetzen; sie ersetzen sie nicht. Mitglieder sollten wissen, dass Dateidetails schon beim Anhängen an den Server gehen.",
+   "bereich": "unternehmen",
+   "datum": "2026-12-04",
+   "wichtig": false
+  },
+  {
+   "id": "messen-faehigkeiten-tempo-der-grenze",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "titel_original": "Measuring model capabilities for pacing the frontier",
+   "titel_de": "Pretraining-Loss als Maß, um das Tempo der KI-Spitze zu steuern",
+   "kurz_de": "Jared Kaplan teilt Anthropics Pretraining-Loss-Kurve und wägt ab, wie gut sich Loss als Maß für ein Tempolimit eignet: Er misst viele Fähigkeiten nicht, lässt sich beeinflussen und könnte Labs zu mehr RL drängen.",
+   "briefing_de": "Der Artikel antwortet auf OpenAIs Veröffentlichung der eigenen Loss-Kurve und zeigt Anthropics Kurve (jedes Lab misst auf der eigenen Codebasis, die Skalen sind nicht vergleichbar).\n- Vorteile von Loss: eine Zahl beschreibt viele Fähigkeiten, bleibt über Jahre aussagekräftig und kann früh vor dem RL gemessen werden.\n- Nachteil 1: Loss erfasst nur Pretraining; große RL-Fortschritte ändern ihn kaum. Claude 3.5, 3.6 und 3.7 Sonnet haben fast gleichen Loss, aber AECI-Werte von 130, 133 und 140.\n- Nachteil 2: Loss lässt sich ungewollt oder gezielt verschlechtern (Trainingsplan, Zielfunktionen, Datenverschiebung), ohne das Modell zu schwächen.\n- Nachteil 3: Ein Limit nur auf Pretraining würde Labs zu mehr RL treiben, was laut Kaplan der riskantere Weg sein könnte.\n- Trainingsaufwand: Die meisten 2026 veröffentlichten Claude-Modelle nutzten weniger als 1e26 FLOPs.",
+   "bereich": "forschung",
    "datum": "2026-12-04",
    "wichtig": false
   },
