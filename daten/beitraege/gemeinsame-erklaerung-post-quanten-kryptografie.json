@@ -1,0 +1,12 @@
+{
+  "id": "gemeinsame-erklaerung-post-quanten-kryptografie",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+  "titel_original": "Joint statement on transition to post-quantum cryptography",
+  "titel_de": "Gemeinsame Erklärung zum Umstieg auf Post-Quanten-Kryptografie",
+  "kurz_de": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI und Oracle unterstützen die US-Regierungsempfehlung, schnell auf die NIST-PQC-Standards umzusteigen.",
+  "briefing_de": "Die Unterzeichner unterstützen „nachdrücklich“ die Empfehlung der US-Regierung.\n- Unterzeichner: Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI und Oracle.\n- Die Empfehlung rät Organisationen, auf die Algorithmen der NIST-Standards für Post-Quanten-Kryptografie (PQC) umzusteigen und diese Migration so schnell wie möglich zu beschleunigen.\n- Die Unterzeichner arbeiten daran, Organisationen und Regierungen bei diesem Wechsel im gesamten Internet zu helfen.\n- Die Seite nennt weder Fristen noch konkrete Algorithmen oder Migrationsschritte.",
+  "bereich": "richtlinien",
+  "datum": "2026-12-02",
+  "wichtig": false
+}

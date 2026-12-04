@@ -1,0 +1,13 @@
+{
+  "id": "terraform-provider-beta",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "titel_original": "Terraform provider (beta)",
+  "titel_de": "Terraform-Provider für die Claude Platform startet als Beta",
+  "kurz_de": "Der Terraform-Provider (Beta) verwaltet Claude-Platform-Ressourcen als Code, darunter Workspaces, Service Accounts und Managed-Agents-Ressourcen. Quelle: `anthropics/anthropic` in der Terraform Registry.",
+  "briefing_de": "Am 3. Dezember 2026 startete der Terraform-Provider in der Beta.\n- Er verwaltet Organisationsressourcen wie Workspaces, Service Accounts, Workload-Identity-Federation-Issuer und Federation-Regeln.\n- Außerdem Claude-Managed-Agents-Ressourcen wie Agents, Environments, Vaults und Skills.\n- Auf Claude Models on Google Cloud (Anthropic managed) und Claude Platform on AWS lassen sich viele dieser Ressourcen verwalten; auf Claude Managed Agents on Amazon Bedrock sind es Agents, Memory Stores und Memories.\n- Installation aus der Terraform Registry mit der Quelladresse `anthropics/anthropic`.",
+  "arbeitsweise_de": "Wer Claude-Platform-Ressourcen bisher von Hand pflegt, kann sie jetzt als Code verwalten; das gilt als Beta, und der Umfang hängt von der Plattform ab (siehe Liste oben).",
+  "bereich": "api",
+  "datum": "2026-12-03",
+  "wichtig": false
+}

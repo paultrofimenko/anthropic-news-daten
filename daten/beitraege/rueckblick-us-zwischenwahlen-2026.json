@@ -1,0 +1,12 @@
+{
+  "id": "rueckblick-us-zwischenwahlen-2026",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/research/2026-midterms",
+  "titel_original": "Looking back on the 2026 midterms",
+  "titel_de": "Rückblick auf die US-Zwischenwahlen 2026: So wurde Claude genutzt",
+  "kurz_de": "Am Wahltag ging es in rund 10 % der US-Claude.ai-Gespräche um Politik, in über 5 % um Wahlen oder Abstimmen. Anthropic nennt Schutzmaßnahmen und gesperrte Konten wegen Missbrauchsversuchen.",
+  "briefing_de": "Mehr Menschen nutzten Claude bei den Zwischenwahlen 2026 als bei jeder früheren US-Wahl.\n- Wahltag: etwa 9,6 % der Gespräche politisch, etwa 5,3 % wahlbezogen (Höhepunkt). Hilfe beim Wählen erreichte etwa 1,5 % und fiel bis 6. November auf etwa 0,1 %.\n- Nutzer (29. Okt. bis 5. Nov.): etwa 21 % hatten mindestens ein politisches Gespräch, etwa 10 % ein wahlbezogenes, etwa 3,4 % baten um Hilfe beim Wählen. Rund 70 % der Wahlgespräche suchten Informationen.\n- Empfehlungen, wen man wählen soll, stiegen von etwa 0,05 % auf etwa 0,2 % der Gespräche, häufiger bei weniger bekannten Wahlen (z. B. Richterwahlen 73 % der Gespräche mit Abwägungshilfe, US-Senat 11 %).\n- Schutzmaßnahmen: Hinweisbanner zu TurboVote (seit März 2026), Wahlinformationen von Democracy Works (seit Oktober) und Live-Ergebnisse der Associated Press ab Wahlnacht.\n- Missbrauch: etwa 0,002 % der Gespräche der Vorwoche verstießen gegen Richtlinien zur Wahlintegrität (Versuche, auch abgelehnte); Hunderte Konten wurden gesperrt, meist mit begrenzter Reichweite.\n- Einschränkungen laut Beitrag: Gesprächsanteile sind nicht Personenzahlen; die Stichprobe enthält jetzt Cowork-Sitzungen und ist mit dem Oktober-Beitrag nicht direkt vergleichbar; es zählen nur US-Chats mit verlässlichem Standort, und die Zahlen zeigen, was gefragt wurde, nicht wie Claude antwortete.",
+  "bereich": "forschung",
+  "datum": "2026-12-03",
+  "wichtig": false
+}

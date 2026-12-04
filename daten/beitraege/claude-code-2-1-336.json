@@ -1,0 +1,13 @@
+{
+  "id": "claude-code-2-1-336",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.336",
+  "titel_de": "Claude Code 2.1.336: Enterprise-Admin-Console-Einstellungen und viele Fixes",
+  "kurz_de": "Fassung 2.1.336 wendet Hooks und Status Line aus der Enterprise Admin Console an, unterstützt Base-URLs für Bedrock, Mantle, Google Cloud und Foundry und bringt Suche in `/help` sowie viele Fixes.",
+  "briefing_de": "Neu in Fassung 2.1.336:\n- Organisationen, die über Anthropics Enterprise Admin Console verwaltet werden: Hooks und eine Status Line (auch bereits in der Konsole gespeicherte Hooks) werden angewendet; neu ist außerdem eine Base-URL für Amazon Bedrock, Mantle, Google Clouds Agent Platform und Microsoft Foundry.\n- Anmeldung über den Identity Provider für einen Amazon-Bedrock-Proxy per `/login`, sobald ein Admin die Adresse `/gateway-sign-in/callback` registriert hat; neue Zeilen in `/status` zeigen das gewählte AWS-Profil.\n- Neues Managed Setting `allowedAdminConsoleOrgUUIDs`: wendet die Einstellungen einer Enterprise-Admin-Console-Organisation nach der Anmeldung an und erlaubt im Gegensatz zu `forceLoginOrgUUID` weiterhin API-Keys und Tokens.\n- Weitere Neuerungen: Suche in den Befehlslisten von `/help`, Antworten auf Rückfragen eines In-Process-Teammates aus Remote Control, für Mods `$.process.open` und `view.isScrolledBack`, `claude plugin validate` warnt bei Dateien im `bin/`-Ordner eines Plugins (`--strict` schlägt dann fehl), `BASH_DEFAULT_BACKGROUND_TIMEOUT_MS` für Agent-SDK- und Cloud-Sitzungen.\n- Außerdem viele Fixes, u. a. zu Einfrieren bei sehr großen Diffs, Remote Control, Plugins, Windows und macOS. Die `used_percentage` und `remaining_percentage` der Status Line zählen jetzt gegen das Auto-Compact-Fenster wie `/context`; für das volle Fenster: `total_input_tokens / context_window_size`.",
+  "arbeitsweise_de": "Wer eine Status Line baut, die `used_percentage` oder `remaining_percentage` nutzt, sollte beachten, dass diese Werte jetzt gegen das Auto-Compact-Fenster zählen; für das volle Fenster `total_input_tokens / context_window_size` verwenden. Plugins mit Dateien in `bin/` meldet `claude plugin validate` jetzt, weil claude.ai sie ablehnt.",
+  "bereich": "claude-code",
+  "datum": "2026-12-04",
+  "wichtig": false
+}
