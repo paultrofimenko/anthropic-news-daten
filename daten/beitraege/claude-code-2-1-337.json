@@ -1,0 +1,13 @@
+{
+  "id": "claude-code-2-1-337",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.337",
+  "titel_de": "Claude Code 2.1.337: Plugin per Git-Adresse, Mod-Neuerungen, viele Fixes",
+  "kurz_de": "Fassung 2.1.337 installiert Plugins per `/plugin install <git address>`, bringt Neuerungen für Mods (Bildkarten, Scrollen, Spinner) und „Run in background“ für laufende Skills in Desktop-, Cloud- und Remote-Control-Sitzungen.",
+  "briefing_de": "Neu in Fassung 2.1.337:\n- `/plugin install <git address>` im Terminal: `git@`-, `https://`- oder `owner/repo`-Adresse eingeben oder einfügen, das Plugin ist sofort nutzbar.\n- Mods: `overflowY=\"scroll\"` für ein Pane, ungebundene Chords in `ui.key`, Spinner für ein laufendes `Progress`, klickbare Dateipfade in Markdown; im Terminal kann ein `Button` `Box` und `Image` als ein Bedienelement enthalten.\n- „Run in background“ für einen laufenden Skill in Desktop-, Cloud- und Remote-Control-Sitzungen, außer bei Drittanbietern; `background: false` im Frontmatter hält ihn in der Konversation.\n- Hooks erhalten `built_in` in den MCP-Server-Details: Claude Desktop setzt es bei eigenen Servern, von denen einige Befehle ausführen oder den Computer steuern.\n- Dazu sehr viele Fixes, u. a. zu `--allowedTools`/`--tools` (Regression aus 2.1.333), `/diff`, `/code-review` (REVIEW.md-Regeln), `/plugin`, Remote Control und Windows.",
+  "arbeitsweise_de": "Wer Plugins verteilt, kann sie jetzt per Git-Adresse direkt im Terminal installieren lassen. Wer `--allowedTools` oder `--tools` mit alten Tool-Namen oder einem nackten `*` nutzt: Der Start schlug seit 2.1.333 fehl und ist in dieser Fassung behoben.",
+  "bereich": "claude-code",
+  "datum": "2026-12-04",
+  "wichtig": false
+}

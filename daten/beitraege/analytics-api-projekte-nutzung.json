@@ -1,0 +1,12 @@
+{
+  "id": "analytics-api-projekte-nutzung",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/api/beta/organization/analytics/projects/list",
+  "titel_original": "Get Project Usage",
+  "titel_de": "Analytics-API: Projektnutzung abrufen (Beta)",
+  "kurz_de": "Neue Doku-Seiten zur Analytics-API: „Get Project Usage“ (GET /v1/organizations/analytics/projects) liefert Tagesaktivität je Projekt der neuen Projekte-Erfahrung, nur für Claude-Enterprise-Organisationen.",
+  "briefing_de": "Zwei neue Seiten (Projects und Get Project Usage) beschreiben `GET /v1/organizations/analytics/projects`:\n- Liefert Aktivität je Projekt der neuen Projekte-Erfahrung, sortiert nach Projekt-ID; klassische Projekte meldet stattdessen `/apps/chat/projects`.\n- Verfügbar für Claude-Enterprise-Organisationen, die diese Projekte aktiviert haben; andere bekommen 404. Der API-Key braucht den Scope `read:analytics`.\n- Mit `group_by[]` (`rbac_group_id`, `user_id`) und `filter[]` (`project_id`, `rbac_group_id`, `user_id`) eingrenzen oder aufschlüsseln; Gruppen sind keine exklusive Aufteilung, Summen können über den Gesamtwerten liegen.\n- Zeitraum: `date` oder `starting_date`/`ending_date` (höchstens 366 Tage, frühestens 2026-01-01); Daten kommen meist mit 1 Tag Verzögerung und können um wenige Prozent korrigiert werden.\n- Je Seite 1–1000 Ergebnisse (Standard 100), Cursor über `next_page`.",
+  "bereich": "api",
+  "datum": "2026-12-04",
+  "wichtig": false
+}

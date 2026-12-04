@@ -1,0 +1,12 @@
+{
+  "id": "messen-faehigkeiten-tempo-der-grenze",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "titel_original": "Measuring model capabilities for pacing the frontier",
+  "titel_de": "Pretraining-Loss als Maß, um das Tempo der KI-Spitze zu steuern",
+  "kurz_de": "Jared Kaplan teilt Anthropics Pretraining-Loss-Kurve und wägt ab, wie gut sich Loss als Maß für ein Tempolimit eignet: Er misst viele Fähigkeiten nicht, lässt sich beeinflussen und könnte Labs zu mehr RL drängen.",
+  "briefing_de": "Der Artikel antwortet auf OpenAIs Veröffentlichung der eigenen Loss-Kurve und zeigt Anthropics Kurve (jedes Lab misst auf der eigenen Codebasis, die Skalen sind nicht vergleichbar).\n- Vorteile von Loss: eine Zahl beschreibt viele Fähigkeiten, bleibt über Jahre aussagekräftig und kann früh vor dem RL gemessen werden.\n- Nachteil 1: Loss erfasst nur Pretraining; große RL-Fortschritte ändern ihn kaum. Claude 3.5, 3.6 und 3.7 Sonnet haben fast gleichen Loss, aber AECI-Werte von 130, 133 und 140.\n- Nachteil 2: Loss lässt sich ungewollt oder gezielt verschlechtern (Trainingsplan, Zielfunktionen, Datenverschiebung), ohne das Modell zu schwächen.\n- Nachteil 3: Ein Limit nur auf Pretraining würde Labs zu mehr RL treiben, was laut Kaplan der riskantere Weg sein könnte.\n- Trainingsaufwand: Die meisten 2026 veröffentlichten Claude-Modelle nutzten weniger als 1e26 FLOPs.",
+  "bereich": "forschung",
+  "datum": "2026-12-04",
+  "wichtig": false
+}

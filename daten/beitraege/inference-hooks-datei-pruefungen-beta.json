@@ -1,0 +1,13 @@
+{
+  "id": "inference-hooks-datei-pruefungen-beta",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks",
+  "titel_original": "File checks for Inference hooks are in beta",
+  "titel_de": "Inference hooks: Dateiprüfung für claude.ai-Uploads (Beta)",
+  "kurz_de": "File checks für Inference hooks sind für Claude-Enterprise-Organisationen in der Beta: Dein KI-Sicherheitsserver kann Dateien, die Mitglieder auf claude.ai hochladen, erlauben oder ablehnen, bevor sie gespeichert werden.",
+  "briefing_de": "Laut Release Notes vom 4. Dezember 2026 und der Doku:\n- Beim Hochladen sendet Anthropic einen „file frame“ (Metadaten, Sensitivitätslabels, Mitglieds-ID, ggf. E-Mail, App, Konversations-ID) an deinen Server; die ganze Datei nur, wenn „Send file content“ an ist. Der Upload wartet auf das Urteil.\n- Bei `deny` wird die Datei nicht gespeichert und nicht an Claude weitergegeben. Zu große Dateien lehnt Anthropic ohne Frame ab.\n- Nicht für alle: manche Organisationen, etwa mit HIPAA-ready Enterprise-Plan, können File checks nicht nutzen.\n- Nicht erfasst: Claude Code, Cowork, Cloud-Sitzungen, die neue Version der Projekte, Files API, Claude Tag und Claude in Chrome sowie Connector-Inhalte und als Text gesendete Textdateien (hier hilft nur die Prompt-Prüfung).\n- Wer die Prüfung umgehen will, kann das.",
+  "arbeitsweise_de": "Sicherheitsteams, die Uploads auf claude.ai kontrollieren wollen, können File checks zusätzlich zur Prompt-Prüfung einsetzen; sie ersetzen sie nicht. Mitglieder sollten wissen, dass Dateidetails schon beim Anhängen an den Server gehen.",
+  "bereich": "unternehmen",
+  "datum": "2026-12-04",
+  "wichtig": false
+}
