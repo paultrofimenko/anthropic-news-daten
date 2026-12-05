@@ -1,8 +1,20 @@
 {
  "version": 1,
- "erzeugt": "2026-12-04T22:32:31.723Z",
- "anzahl": 199,
+ "erzeugt": "2026-12-05T18:02:22.247Z",
+ "anzahl": 200,
  "beitraege": [
+  {
+   "id": "gemeinsame-erklaerung-kryptografie",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "titel_original": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "titel_de": "Anthropic und OpenAI: Schwächen in verbreiteter Kryptografie entdeckt",
+   "kurz_de": "Forschende von Anthropic und OpenAI fanden beim Test unveröffentlichter Modelle unabhängig voneinander Schwächen in Kryptografie, die das Internet schützt. Die Post-Quanten-Standards der NIST sind nicht betroffen.",
+   "briefing_de": "Gemeinsame Erklärung von Anthropic und OpenAI:\n- Beim Test unveröffentlichter Modelle fanden Forschende beider Firmen getrennt Schwächen in Teilen der Kryptografie, die das Internet schützt. Die Schwächen liegen in der zugrunde liegenden Mathematik und bestanden schon immer.\n- Die NIST-Standards für Post-Quanten-Kryptografie sind nicht betroffen, und die Funde sind laut Erklärung keine unmittelbare Gefahr für die Öffentlichkeit. Sie haben auch nichts mit Anthropics jüngsten Papieren zu Gitter-Kryptografie zu tun.\n- Die Funde wurden der US-Regierung gemeldet; beide Firmen unterstützen deren Aufruf, die Umstellung auf Post-Quanten-Kryptografie zu beschleunigen.\n- Anthropic und OpenAI ziehen die Migration ihrer eigenen Systeme von „mehreren Jahren“ auf die erste Hälfte 2027 vor, kritische Systeme früher.\n- Der Zugang zu den Funden ist beschränkt, Methoden und genaue Zeitpläne werden nicht veröffentlicht; die Schutzmaßnahmen um kommerzielle und interne Modelle werden verstärkt, damit sie keine neuen Angriffe auf verbreitete Kryptografie entwickeln helfen.",
+   "bereich": "news",
+   "datum": "2026-12-05",
+   "wichtig": false
+  },
   {
    "id": "analytics-api-projekte-nutzung",
    "quelle": "platform-doku",
