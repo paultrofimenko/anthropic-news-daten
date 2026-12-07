@@ -1,0 +1,13 @@
+{
+  "id": "claude-code-2-1-339",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.339",
+  "titel_de": "Claude Code 2.1.339: Haiku 5.5 auf Bedrock, Vertex und Foundry",
+  "kurz_de": "Fassung 2.1.339 nimmt Haiku 5.5 in /model auf Bedrock, Vertex und Foundry auf, warnt vor dem Ende der eingebauten Auto-Mode-Sicherheitsprüfung und bringt viele Fixes.",
+  "briefing_de": "Neu in Fassung 2.1.339:\n- Haiku 5.5 steht in `/model` auf Bedrock, Vertex und Foundry zur Wahl.\n- Auto Mode: Eine Warnung kündigt an, dass die eingebaute Sicherheitsprüfung endet – in Sitzungen, die direkt oder über ein Gateway mit Anthropic verbunden sind und die serverseitige Ersatzprüfung nicht bekommen. Eine zweite Warnung nennt, was sich dann für Hooks ändert, die Tool-Eingaben bearbeiten.\n- Remote Control, `/background` und `/fork` gibt es jetzt auch im Code Mode; laufende Befehle in Remote-Control-Sitzungen zeigen Live-Ausgabe.\n- Remote Control fragt im Terminal nach, bevor es standardmäßig startet; Admins können es weiter mit `remoteControlAtStartup` in MDM oder `managed-settings.json` einschalten. Wo es jetzt aus ist, hilft es, `disableRemoteControl: true` aus den Settings zu entfernen.\n- Neu: Prompt bei Fortsetzung eines Gesprächs mit anderem Konto oder anderer Organisation; `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` schaltet den Dialog ab.\n- Mods: `$.model.complete` und `$.model.stream` nehmen Nachrichten, Tools und die Option `from` entgegen.\n- Die Binaries aller Plattformen sind vorab kompiliert. Unter Linux kann der Start bei `vm.overcommit_memory=2`, bei manchen `ulimit -d`-Werten unter 7 GB oder als x64 unter Rosetta mit aktivem Cache scheitern.\n- Viele Fixes, u. a. zu Worktrees, Zeilenenden beim Edit, Einfügen und Tastatur.",
+  "arbeitsweise_de": "Wer Hooks einsetzt, die Tool-Eingaben im Auto Mode bearbeiten, sollte die neue Warnung lesen, bevor die eingebaute Sicherheitsprüfung endet. Das gilt für Sitzungen, die direkt oder über ein Gateway mit Anthropic verbunden sind; wer die serverseitige Prüfung bekommt, ist nicht betroffen. Wer Claude Code auf Linux ausrollt, prüft `vm.overcommit_memory`, `ulimit -d` und das Stack-Limit (mindestens 540 KB).",
+  "bereich": "claude-code",
+  "datum": "2026-12-07",
+  "wichtig": false
+}

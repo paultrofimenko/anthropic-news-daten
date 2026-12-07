@@ -1,0 +1,13 @@
+{
+  "id": "anthropic-in-kind-support-bedingungen",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/legal/in-kind-support",
+  "titel_original": "In-Kind Support Program Terms",
+  "titel_de": "Neue Bedingungen für Anthropics In-Kind-Support-Programm",
+  "kurz_de": "Anthropic veröffentlicht die Bedingungen für Sachleistungen an Partner (Claude-API-Credits, Claude for Enterprise), gültig ab 7. Dezember 2026. Die Haftung ist auf 100 US-Dollar begrenzt.",
+  "briefing_de": "Die Bedingungen gelten ab 7. Dezember 2026 zwischen Anthropic, PBC und dem Partner; Details legt jede schriftlich abgeschlossene Initiative fest.\n- Die Nutzung der Services richtet sich nach den Commercial Terms, die bei Widersprüchen vorgehen.\n- Anthropic kann eine Initiative nach eigenem Ermessen kündigen, ändern oder aussetzen; der Partner kann daraus keine Ansprüche ableiten.\n- Vertrauliche Informationen sind 5 Jahre ab Offenlegung geschützt, Geschäftsgeheimnisse so lange, wie sie als solche gelten.\n- Die Gesamthaftung jeder Partei ist auf 100 US-Dollar begrenzt; Verstöße gegen die Vertraulichkeit sind davon ausgenommen.\n- Es gilt kalifornisches Recht; Streitigkeiten entscheidet ein Einzelschiedsrichter in San Francisco nach den JAMS-Regeln. Der Partner verzichtet auf Geschworenenprozesse und Sammelklagen.\n- Partner dürfen ihren Sitz nicht in Belarus, China, Kuba, Iran, Myanmar, Nordkorea, Russland, Sudan, Syrien, auf der Krim oder in der „Donezker“ und „Luhansker Volksrepublik“ haben."
+  ,
+  "bereich": "richtlinien",
+  "datum": "2026-12-07",
+  "wichtig": false
+}

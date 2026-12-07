@@ -1,0 +1,12 @@
+{
+  "id": "coding-agents-sozialwissenschaften-studie",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/research/social-science-rct",
+  "titel_original": "Can coding agents accelerate social science?",
+  "titel_de": "Studie: Beschleunigen Coding Agents die Sozialwissenschaft?",
+  "kurz_de": "Zufallsstudie mit 960 Sozialwissenschaftlern: Gratis-Zugang zu Claude Code erhöhte die Nutzung und die Zahl begonnener Projekte, aber nach sechs Monaten nicht nachweisbar die Zahl eingereichter Arbeiten.",
+  "briefing_de": "Anthropic-Technical-Report vom 7. Dezember 2026 (Lyttelton, Massenkoff, Wilmers) zu quantitativen Sozialwissenschaftlern in den USA und Kanada.\n- Von 960 randomisierten Teilnehmenden bekamen 400 zwei Monate kostenlos Claude Max, 560 bildeten die Kontrollgruppe. Die 248 bereits aktiven Nutzer waren nicht randomisiert.\n- Regelmäßige Nutzung von Coding Agents stieg von 20 % (März) über 28 % (Juli) auf 40 % (Oktober). Nach der Gratisphase zahlten 31 % der Behandelten für Claude Max, in der Kontrollgruppe 14 %.\n- Die Behandelten begannen nach sechs Monaten 14 % mehr empirische Projekte. Bei eingereichten oder veröffentlichten Arbeiten (rund 4 %) und bei der LLM-bewerteten Qualität gab es keinen signifikanten Effekt. Bei den Early Adopters (Selbstselektion) waren es 24 % mehr Projekte und 27 % mehr Arbeiten.\n- Einschränkungen: nur sechs Monate, selbstberichtete Zahlen, Bewertung durch ein LLM, Interessenkonflikt (Anthropic stellte Konten und Tokens bereit, ein Autor ist bei Anthropic). Die Autoren sehen den vollen Nutzen eher in einem Umbau des ganzen Forschungsworkflows als in der Automatisierung einzelner Coding-Aufgaben.",
+  "bereich": "forschung",
+  "datum": "2026-12-07",
+  "wichtig": false
+}
