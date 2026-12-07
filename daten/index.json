@@ -1,8 +1,45 @@
 {
  "version": 1,
- "erzeugt": "2026-12-05T18:02:22.247Z",
- "anzahl": 200,
+ "erzeugt": "2026-12-07T22:56:03.486Z",
+ "anzahl": 203,
  "beitraege": [
+  {
+   "id": "anthropic-in-kind-support-bedingungen",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/legal/in-kind-support",
+   "titel_original": "In-Kind Support Program Terms",
+   "titel_de": "Neue Bedingungen für Anthropics In-Kind-Support-Programm",
+   "kurz_de": "Anthropic veröffentlicht die Bedingungen für Sachleistungen an Partner (Claude-API-Credits, Claude for Enterprise), gültig ab 7. Dezember 2026. Die Haftung ist auf 100 US-Dollar begrenzt.",
+   "briefing_de": "Die Bedingungen gelten ab 7. Dezember 2026 zwischen Anthropic, PBC und dem Partner; Details legt jede schriftlich abgeschlossene Initiative fest.\n- Die Nutzung der Services richtet sich nach den Commercial Terms, die bei Widersprüchen vorgehen.\n- Anthropic kann eine Initiative nach eigenem Ermessen kündigen, ändern oder aussetzen; der Partner kann daraus keine Ansprüche ableiten.\n- Vertrauliche Informationen sind 5 Jahre ab Offenlegung geschützt, Geschäftsgeheimnisse so lange, wie sie als solche gelten.\n- Die Gesamthaftung jeder Partei ist auf 100 US-Dollar begrenzt; Verstöße gegen die Vertraulichkeit sind davon ausgenommen.\n- Es gilt kalifornisches Recht; Streitigkeiten entscheidet ein Einzelschiedsrichter in San Francisco nach den JAMS-Regeln. Der Partner verzichtet auf Geschworenenprozesse und Sammelklagen.\n- Partner dürfen ihren Sitz nicht in Belarus, China, Kuba, Iran, Myanmar, Nordkorea, Russland, Sudan, Syrien, auf der Krim oder in der „Donezker“ und „Luhansker Volksrepublik“ haben.",
+   "bereich": "richtlinien",
+   "datum": "2026-12-07",
+   "wichtig": false
+  },
+  {
+   "id": "claude-code-2-1-339",
+   "quelle": "code-changelog",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel_original": "Claude Code 2.1.339",
+   "titel_de": "Claude Code 2.1.339: Haiku 5.5 auf Bedrock, Vertex und Foundry",
+   "kurz_de": "Fassung 2.1.339 nimmt Haiku 5.5 in /model auf Bedrock, Vertex und Foundry auf, warnt vor dem Ende der eingebauten Auto-Mode-Sicherheitsprüfung und bringt viele Fixes.",
+   "briefing_de": "Neu in Fassung 2.1.339:\n- Haiku 5.5 steht in `/model` auf Bedrock, Vertex und Foundry zur Wahl.\n- Auto Mode: Eine Warnung kündigt an, dass die eingebaute Sicherheitsprüfung endet – in Sitzungen, die direkt oder über ein Gateway mit Anthropic verbunden sind und die serverseitige Ersatzprüfung nicht bekommen. Eine zweite Warnung nennt, was sich dann für Hooks ändert, die Tool-Eingaben bearbeiten.\n- Remote Control, `/background` und `/fork` gibt es jetzt auch im Code Mode; laufende Befehle in Remote-Control-Sitzungen zeigen Live-Ausgabe.\n- Remote Control fragt im Terminal nach, bevor es standardmäßig startet; Admins können es weiter mit `remoteControlAtStartup` in MDM oder `managed-settings.json` einschalten. Wo es jetzt aus ist, hilft es, `disableRemoteControl: true` aus den Settings zu entfernen.\n- Neu: Prompt bei Fortsetzung eines Gesprächs mit anderem Konto oder anderer Organisation; `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` schaltet den Dialog ab.\n- Mods: `$.model.complete` und `$.model.stream` nehmen Nachrichten, Tools und die Option `from` entgegen.\n- Die Binaries aller Plattformen sind vorab kompiliert. Unter Linux kann der Start bei `vm.overcommit_memory=2`, bei manchen `ulimit -d`-Werten unter 7 GB oder als x64 unter Rosetta mit aktivem Cache scheitern.\n- Viele Fixes, u. a. zu Worktrees, Zeilenenden beim Edit, Einfügen und Tastatur.",
+   "arbeitsweise_de": "Wer Hooks einsetzt, die Tool-Eingaben im Auto Mode bearbeiten, sollte die neue Warnung lesen, bevor die eingebaute Sicherheitsprüfung endet. Das gilt für Sitzungen, die direkt oder über ein Gateway mit Anthropic verbunden sind; wer die serverseitige Prüfung bekommt, ist nicht betroffen. Wer Claude Code auf Linux ausrollt, prüft `vm.overcommit_memory`, `ulimit -d` und das Stack-Limit (mindestens 540 KB).",
+   "bereich": "claude-code",
+   "datum": "2026-12-07",
+   "wichtig": false
+  },
+  {
+   "id": "coding-agents-sozialwissenschaften-studie",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/research/social-science-rct",
+   "titel_original": "Can coding agents accelerate social science?",
+   "titel_de": "Studie: Beschleunigen Coding Agents die Sozialwissenschaft?",
+   "kurz_de": "Zufallsstudie mit 960 Sozialwissenschaftlern: Gratis-Zugang zu Claude Code erhöhte die Nutzung und die Zahl begonnener Projekte, aber nach sechs Monaten nicht nachweisbar die Zahl eingereichter Arbeiten.",
+   "briefing_de": "Anthropic-Technical-Report vom 7. Dezember 2026 (Lyttelton, Massenkoff, Wilmers) zu quantitativen Sozialwissenschaftlern in den USA und Kanada.\n- Von 960 randomisierten Teilnehmenden bekamen 400 zwei Monate kostenlos Claude Max, 560 bildeten die Kontrollgruppe. Die 248 bereits aktiven Nutzer waren nicht randomisiert.\n- Regelmäßige Nutzung von Coding Agents stieg von 20 % (März) über 28 % (Juli) auf 40 % (Oktober). Nach der Gratisphase zahlten 31 % der Behandelten für Claude Max, in der Kontrollgruppe 14 %.\n- Die Behandelten begannen nach sechs Monaten 14 % mehr empirische Projekte. Bei eingereichten oder veröffentlichten Arbeiten (rund 4 %) und bei der LLM-bewerteten Qualität gab es keinen signifikanten Effekt. Bei den Early Adopters (Selbstselektion) waren es 24 % mehr Projekte und 27 % mehr Arbeiten.\n- Einschränkungen: nur sechs Monate, selbstberichtete Zahlen, Bewertung durch ein LLM, Interessenkonflikt (Anthropic stellte Konten und Tokens bereit, ein Autor ist bei Anthropic). Die Autoren sehen den vollen Nutzen eher in einem Umbau des ganzen Forschungsworkflows als in der Automatisierung einzelner Coding-Aufgaben.",
+   "bereich": "forschung",
+   "datum": "2026-12-07",
+   "wichtig": false
+  },
   {
    "id": "gemeinsame-erklaerung-kryptografie",
    "quelle": "anthropic",
