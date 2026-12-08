@@ -1,0 +1,12 @@
+{
+  "id": "workload-authorization-grants-managed-agents",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants",
+  "titel_original": "Workload authorization grants",
+  "titel_de": "Workload Authorization Grants: Agenten greifen als sie selbst auf MCP-Server zu",
+  "kurz_de": "Neue Doku-Seite: Mit Workload Authorization Grants (Beta, auf Anfrage) ruft ein Managed Agent einen OAuth-geschützten MCP-Server mit eigener Identität auf – ohne Token oder Secret, das du speicherst.",
+  "briefing_de": "Workload Authorization Grants (WAG) sind Teil der Agent-Identität in Claude Managed Agents; Beta-Header `managed-agents-2026-04-01`, Zugang auf Anfrage.\n- Einsatz, wenn ein Agent für keinen einzelnen Nutzer handelt (z. B. Support-Tickets triagieren). Handelt er für einen bestimmten Nutzer, speicherst du stattdessen dessen Token in einem Vault.\n- Ablauf: `wag`-Credential in einem Vault anlegen, die Issuer-URL beim Autorisierungsserver des MCP-Servers registrieren; Anthropic signiert pro Aufruf einen kurzlebigen JWT und tauscht ihn gegen ein Access-Token.\n- Jeder Agent bekommt ein eigenes Access-Token; die `auth`-Felder des Credentials sind unveränderlich (zum Ändern ersetzen).\n- Nicht eligible für Zero Data Retention (außer selbst gehostete Managed Agents unter Legacy ZDR) und nicht für HIPAA. Admin-API-Keys werden zum Anlegen nicht unterstützt; der MCP-Server darf nicht auf einen MCP-Tunnel zeigen.",
+  "bereich": "api",
+  "datum": "2026-12-08",
+  "wichtig": false
+}

@@ -1,0 +1,12 @@
+{
+  "id": "prs-verdoppelt-code-review",
+  "quelle": "claude-dev-rss",
+  "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+  "titel_original": "Our PRs doubled every 45 days. Here's how code review kept up.",
+  "titel_de": "PRs verdoppeln sich alle 45 Tage: So hält Code Review mit",
+  "kurz_de": "Anthropic beschreibt, wie das Review-System bei sich verdoppelnden PRs mithielt: Claude Approvals, Code Review und PR Steward. Die Reverts pro 1.000 Merges sanken von 4,9 auf 1,6.",
+  "briefing_de": "Von Juni bis Oktober 2026 verdoppelten sich die PRs bei Claude Code CLI und den Claude-Apps etwa alle 45 Tage.\n- Claude Approvals (Beta) legt pro Änderung fest, wer freigeben muss; bei stark veränderter Intention oder Umfang ist eine erneute Freigabe nötig.\n- Code Review erkannte bis Ende September rund 80 % der realen Incidents im Evaluationsdatensatz; PR Steward (Beta) bringt freigegebene PRs zum Merge, gibt aber keine Freigaben und merged nicht selbst.\n- Reverts pro 1.000 Merges: Juni 4,9, September und Oktober je 1,6. Bis Anfang November gingen 96 % der Änderungen mit höchstens einem menschlichen Reviewer durch, etwa ein Drittel ganz ohne, sofern die Policy es erlaubt.\n- Hohes Risiko (Billing, Nutzerdaten, Sicherheit, Login, Credentials) braucht weiter zwei Menschen; ein Monitor läuft auch bei niedrigem Risiko.",
+  "bereich": "engineering",
+  "datum": "2026-12-08",
+  "wichtig": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "unhobbling-agent-harnesses",
+  "quelle": "claude-dev-rss",
+  "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+  "titel_original": "Unhobbling agent harnesses",
+  "titel_de": "Agent-Harnesses entschlacken: weniger Struktur für fähigere Modelle",
+  "kurz_de": "Lance Martin zeigt, welche Anweisungen und Strukturen in Agent-Harnesses fähigere Modelle bremsen – etwa Verifikationsrituale, Pflicht-Sub-Agents oder Booster-Wörter – und wie Audits helfen.",
+  "briefing_de": "Der Artikel (Playbooks, Autor Lance Martin) nennt typische Anti-Pattern und Effekte in einem Support-Desk-Benchmark, den der Autor als illustrativ bezeichnet:\n- Verifikationsrituale (Bestellung nach jeder Rückerstattung erneut abfragen): ca. 23 % höhere Kosten pro Ticket, keine bessere Leistung.\n- Ein Reviewer für jeden Tool-Call: ca. 89 % höhere Kosten ohne höhere Genauigkeit; Pflicht-Delegation an Sub-Agents: ca. 55 % höhere Kosten.\n- Booster-Wörter wie IMPORTANT, MUST oder CRITICAL: ca. 11 % höhere Kosten; der `effort`-Parameter ist das bessere Mittel.\n- Claude Code entfernte bei Opus 5 und Fable 5 über 80 % des System-Prompts ohne messbaren Qualitätsverlust bei Coding-Evaluierungen.\n- Audit-Befehle: `/doctor prompt-audit` (Claude Code), `/claude-api prompt-audit` und `/claude-api harness-audit`; im Benchmark sanken die Kosten pro Ticket um ca. 23 %, die Genauigkeit stieg von 99,1 % auf 99,9 %.",
+  "arbeitsweise_de": "Wer eigene Harnesses oder CLAUDE.md-Anweisungen pflegt, kann veraltete Verifikations-, Review- und Reasoning-Vorgaben prüfen und entfernen. Der Artikel betont, dass Ergebnisse je nach Harness abweichen können; er empfiehlt Evals vor und nach den Änderungen. Zu knappe Token-Budgets schaden: 6.000 Tokens für 12 Tickets lösten in den letzten fünf nur 41 %, 40.000 Tokens dagegen 100 %.",
+  "bereich": "entwickler",
+  "datum": "2026-12-08",
+  "wichtig": false
+}

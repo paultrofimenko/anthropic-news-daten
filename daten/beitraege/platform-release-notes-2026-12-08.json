@@ -1,0 +1,13 @@
+{
+  "id": "platform-release-notes-2026-12-08",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "titel_original": "December 8, 2026",
+  "titel_de": "Plattform: Centralized Management ohne Beta, mehr Compliance-Daten, WAG-Beta",
+  "kurz_de": "Centralized Management verlässt die Beta, Compliance-API-Keys einer Organisation lesen mehr vom Activity Feed, und Workload Authorization Grants starten in Beta für Claude Managed Agents.",
+  "briefing_de": "Release Notes vom 8. Dezember 2026:\n- Centralized Management ist aus der Beta: Ist die Elternorganisation eingeschrieben und enthält eine Claude-Enterprise-Organisation, lassen sich in der Claude-Administration Admin-API-Keys erstellen, die für alle ihre Organisationen gelten. Neue Admin-API-Keys aus claude.ai und der Claude Console gelten für eine Organisation; bestehende Keys behalten ihren Zugriff.\n- Compliance-API-Keys, die auf eine Organisation beschränkt sind, lesen mehr vom Activity Feed: Anmeldungen, Abmeldungen und Änderungen an den Sicherheitseinstellungen der Elternorganisation. Das erreicht Elternorganisationen schrittweise; Keys der Elternorganisation liefern dieselben Aktivitäten wie zuvor. Eine Seite kann weniger als `limit` Einträge enthalten – weiterblättern, bis `has_more` `false` ist.\n- Workload Authorization Grants sind in Beta für Claude Managed Agents auf der Claude API, Teil der Agent-Identität: Ein Agent ruft einen OAuth-geschützten MCP-Server als sich selbst auf, ohne dass du ein Secret speicherst. Zugang gibt es auf Anfrage.",
+  "arbeitsweise_de": "Wer Admin-API-Keys einsetzt, kann bei Centralized Management einen Key für mehrere Organisationen anlegen; bestehende Keys ändern sich nicht. Wer den Compliance-Activity-Feed abfragt, blättert bis `has_more` `false` ist, nicht nur bis eine Seite weniger als `limit` Einträge hat.",
+  "bereich": "api",
+  "datum": "2026-12-08",
+  "wichtig": false
+}

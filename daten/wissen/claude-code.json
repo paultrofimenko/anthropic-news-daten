@@ -3,7 +3,7 @@
   "titel_de": "Claude Code",
   "kurz_de": "Das Werkzeug, mit dem Claude selbst programmiert – und wie man gut damit arbeitet.",
   "einleitung_de": "Mit Claude Code programmiert Claude selbst: Es liest den Code eines Projekts, ändert Dateien und führt Befehle aus. Du beschreibst, was du willst – Claude erkundet, plant und baut, während du zusiehst oder umlenkst.",
-  "stand": "2026-10-16",
+  "stand": "2026-12-08",
   "grafik": {
     "art": "schritte",
     "titel_de": "Der empfohlene Ablauf",
@@ -98,5 +98,7 @@
       "quelle": "https://code.claude.com/docs/en/best-practices"
     }
   ],
-  "gesehen": []
+  "gesehen": [
+    "claude-code-2-1-340"
+  ]
 }

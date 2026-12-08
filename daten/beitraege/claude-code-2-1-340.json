@@ -1,0 +1,23 @@
+{
+  "id": "claude-code-2-1-340",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.340",
+  "titel_de": "Claude Code 2.1.340: lockedEffortLevel und Änderungen am Self-hosted Runner",
+  "kurz_de": "Fassung 2.1.340 bringt `lockedEffortLevel` für Admins, Google-Anmeldung für Vertex-AI-Organisationen und viele Fixes; der Self-hosted Runner ändert (breaking) die Quelle von Cloud-Anbieter und Anmeldung.",
+  "briefing_de": "Neu in Fassung 2.1.340:\n- Admins können mit `lockedEffortLevel` in den Managed Settings den Effort-Level für die Organisation festlegen.\n- `/login` bietet Google-Anmeldung für Organisationen, die Vertex AI nutzen und in Anthropics Enterprise Admin Console verwaltet werden; sie ersetzt eigene gcloud-Credentials.\n- Gateway: `managed.require_loaded_settings` verweigert Anfragen, wenn Claude Code die Organisationseinstellungen nicht geladen hat; Audit-Events enthalten Anmeldungen sowie IP-Adresse und User-Agent.\n- Geändert: Der Accept-edits-Modus fragt vor jedem `mv`; headless, im Hintergrund und in geplanten Läufen braucht er eine Allow-Regel wie `Bash(mv *)`. Auto Mode blockiert Browser- und Simulator-Aktionen von MCP-Servern, wenn die Sicherheitsprüfung sie markiert, auch bei Allow-Regel.\n- Self-hosted Runner (breaking): Sitzungen nutzen Cloud-Anbieter und Anmelde-Befehl aus `managed-settings.json`, abgerechnet über deine Cloud; vor dem Update nicht gewünschte Einträge dort löschen.\n- Windows: Bash-Befehle behandeln Backslashes wie Git Bash; Skills und Anweisungen mit zwei Backslashes hintereinander prüfen.\n- Außerdem viele Fixes, u. a. Absturz in Intel-x64-Linux-Containern auf Apple-silicon-Macs, hängendes git und Code Mode.",
+  "arbeitsweise_de": "Wer den Self-hosted Runner betreibt, räumt vor dem Update die `managed-settings.json` auf, weil dort gesetzte Cloud-Anbieter und Anmelde-Befehle jetzt gelten. Wer Accept-edits-Modus in headless, Hintergrund- oder geplanten Läufen nutzt, ergänzt eine Allow-Regel für `mv`. Gilt nicht für Nutzer ohne Self-hosted Runner bzw. ohne diese Modi.",
+  "bereich": "claude-code",
+  "datum": "2026-12-08",
+  "wichtig": true,
+  "lernkarten": [
+    {
+      "frage_de": "Was ändert sich beim Self-hosted Runner von Claude Code ab Fassung 2.1.340?",
+      "antwort_de": "Sitzungen nutzen den Cloud-Anbieter und Anmelde-Befehl aus `managed-settings.json`, abgerechnet über deine Cloud (breaking). Nicht gewünschte Einträge dort vor dem Update löschen."
+    },
+    {
+      "frage_de": "Wie lassen sich headless Läufe im Accept-edits-Modus von Claude Code 2.1.340 an `mv` weiterführen?",
+      "antwort_de": "Der Modus fragt jetzt vor jedem `mv`; headless, Hintergrund- und geplante Läufe brauchen eine Allow-Regel wie `Bash(mv *)`."
+    }
+  ]
+}

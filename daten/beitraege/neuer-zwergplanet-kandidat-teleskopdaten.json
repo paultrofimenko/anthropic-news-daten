@@ -1,0 +1,12 @@
+{
+  "id": "neuer-zwergplanet-kandidat-teleskopdaten",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+  "titel_original": "A new dwarf planet hidden in public data",
+  "titel_de": "Claude findet Zwergplanet-Kandidaten in öffentlichen Teleskopdaten",
+  "kurz_de": "Mit Claude geschriebener Shift-and-Stack-Software fand ein Autor in öffentlichen TESS-Daten einen Zwergplanet-Kandidaten von geschätzt 700–900 km Durchmesser; parallel fand ihn ein MIT-Team.",
+  "briefing_de": "Anthropic (Team Science) beschreibt einen neuen Kandidaten jenseits von Neptun:\n- Claude schrieb eigene Shift-and-Stack-Software und testete pro Himmelsfeld bis zu 25.000 mögliche Bahnen; die Suche dauerte knapp fünf Stunden.\n- Der Kandidat zeigt sich erstmals in TESS-Aufnahmen von Dezember 2019; geschätzter Durchmesser 700–900 km je nach Albedo.\n- Unabhängig fand ihn ein MIT-Team (Name: TESS TNO-2) und veröffentlichte am 16. November 2026 ein Paper; der Autor wurde Co-Autor, seine fünf Beobachtungen machten die Bahnbestimmung laut Artikel etwa viermal präziser.\n- Das MIT nutzte KI bei Analysecode und Abbildungen, ließ aber nicht die Suche von KI steuern. Gemeldet wurde der Fund an das Minor Planet Center der IAU.",
+  "bereich": "forschung",
+  "datum": "2026-12-08",
+  "wichtig": false
+}

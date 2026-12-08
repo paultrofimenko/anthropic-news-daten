@@ -1,0 +1,12 @@
+{
+  "id": "eligibility-lists-api",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/api/beta/user_profiles/eligibility_lists",
+  "titel_original": "Eligibility Lists",
+  "titel_de": "Neue Beta-API: Eligibility Lists für freigegebene Plattformen",
+  "kurz_de": "Neue API-Referenz: Eligibility Lists listen Versionen von Organisationen, die Anthropic nach einer Policy als berechtigt eingestuft hat. Nutzbar nur für von Anthropic freigegebene Plattformen.",
+  "briefing_de": "Neue Beta-Endpunkte unter `/v1/user_profiles/eligibility_lists`:\n- Versionen einer Liste auflisten (neueste zuerst; mit `limit=1` und Vergleich der `id` lässt sich eine Änderung erkennen), eine Version lesen und ihre Datei unter `.../content` herunterladen.\n- Jede Version ist vollständig, eine Datei und ändert sich nie; `sha256` und `size_bytes` dienen zur Prüfung der Kopie – bei Abweichung neu laden.\n- Nur Plattformen, die Anthropic dafür freigegeben hat, können die Endpunkte aufrufen. Anfragen brauchen den Beta-Header `platform-efs-attestation-2026-11-05`.\n- Fehler: `eligibility_list_not_found` (404), `eligibility_list_file_retired` (404, dann Versionen neu listen) und `authorization_check_unavailable` (503, erneut versuchen).",
+  "bereich": "api",
+  "datum": "2026-12-08",
+  "wichtig": false
+}

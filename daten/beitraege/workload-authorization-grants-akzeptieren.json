@@ -1,0 +1,12 @@
+{
+  "id": "workload-authorization-grants-akzeptieren",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/managed-agents/accept-workload-authorization-grants",
+  "titel_original": "Accept workload authorization grants",
+  "titel_de": "Workload Authorization Grants am eigenen MCP-Server akzeptieren",
+  "kurz_de": "Neue Doku-Seite für Teams mit eigenem MCP- und OAuth-Server: Wie ein Autorisierungsserver die kurzlebigen JWT-Grants von Managed Agents prüft und ein Access-Token ausstellt.",
+  "briefing_de": "Die Seite richtet sich an Teams, die einen MCP-Server und dessen Autorisierungsserver betreiben (nur Claude Managed Agents, nicht Claude Tag; Beta, auf Anfrage).\n- Voraussetzungen: MCP-Server mit MCP authorization, streamable HTTP und öffentlicher https-URL auf dem Standardport; Autorisierungsserver, der JWT-Bearer-Anfragen (RFC 7523) ohne Client-Authentifizierung akzeptiert.\n- In den Metadaten `urn:ietf:params:oauth:grant-type:jwt-bearer` unter `grant_types_supported` ergänzen.\n- Pro Grant prüfen: Issuer, Signatur (aktuell ES256; nie `none` oder HMAC), `typ` = `oauth-wag+jwt`, Audience, Zeitfenster, Resource, ggf. `aud_tenant`, Caller-Policy, Scope und Replay über `jti`.\n- Ein Grant läuft höchstens 45 Sekunden nach Ausstellung ab; kein Refresh-Token ausgeben, `expires_in` immer angeben. Nur den Issuer zu prüfen gibt jedem Agent der Kundenorganisation Zugriff – Zugriff lässt sich nach `workspace` oder `agent_id` einschränken, `nickname` taugt nicht zur Autorisierung.",
+  "bereich": "api",
+  "datum": "2026-12-08",
+  "wichtig": false
+}
