@@ -1,8 +1,117 @@
 {
  "version": 1,
- "erzeugt": "2026-12-07T22:56:03.486Z",
- "anzahl": 203,
+ "erzeugt": "2026-12-08T23:36:43.756Z",
+ "anzahl": 211,
  "beitraege": [
+  {
+   "id": "claude-code-2-1-340",
+   "quelle": "code-changelog",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel_original": "Claude Code 2.1.340",
+   "titel_de": "Claude Code 2.1.340: lockedEffortLevel und Änderungen am Self-hosted Runner",
+   "kurz_de": "Fassung 2.1.340 bringt `lockedEffortLevel` für Admins, Google-Anmeldung für Vertex-AI-Organisationen und viele Fixes; der Self-hosted Runner ändert (breaking) die Quelle von Cloud-Anbieter und Anmeldung.",
+   "briefing_de": "Neu in Fassung 2.1.340:\n- Admins können mit `lockedEffortLevel` in den Managed Settings den Effort-Level für die Organisation festlegen.\n- `/login` bietet Google-Anmeldung für Organisationen, die Vertex AI nutzen und in Anthropics Enterprise Admin Console verwaltet werden; sie ersetzt eigene gcloud-Credentials.\n- Gateway: `managed.require_loaded_settings` verweigert Anfragen, wenn Claude Code die Organisationseinstellungen nicht geladen hat; Audit-Events enthalten Anmeldungen sowie IP-Adresse und User-Agent.\n- Geändert: Der Accept-edits-Modus fragt vor jedem `mv`; headless, im Hintergrund und in geplanten Läufen braucht er eine Allow-Regel wie `Bash(mv *)`. Auto Mode blockiert Browser- und Simulator-Aktionen von MCP-Servern, wenn die Sicherheitsprüfung sie markiert, auch bei Allow-Regel.\n- Self-hosted Runner (breaking): Sitzungen nutzen Cloud-Anbieter und Anmelde-Befehl aus `managed-settings.json`, abgerechnet über deine Cloud; vor dem Update nicht gewünschte Einträge dort löschen.\n- Windows: Bash-Befehle behandeln Backslashes wie Git Bash; Skills und Anweisungen mit zwei Backslashes hintereinander prüfen.\n- Außerdem viele Fixes, u. a. Absturz in Intel-x64-Linux-Containern auf Apple-silicon-Macs, hängendes git und Code Mode.",
+   "arbeitsweise_de": "Wer den Self-hosted Runner betreibt, räumt vor dem Update die `managed-settings.json` auf, weil dort gesetzte Cloud-Anbieter und Anmelde-Befehle jetzt gelten. Wer Accept-edits-Modus in headless, Hintergrund- oder geplanten Läufen nutzt, ergänzt eine Allow-Regel für `mv`. Gilt nicht für Nutzer ohne Self-hosted Runner bzw. ohne diese Modi.",
+   "bereich": "claude-code",
+   "datum": "2026-12-08",
+   "wichtig": true,
+   "lernkarten": [
+    {
+     "frage_de": "Was ändert sich beim Self-hosted Runner von Claude Code ab Fassung 2.1.340?",
+     "antwort_de": "Sitzungen nutzen den Cloud-Anbieter und Anmelde-Befehl aus `managed-settings.json`, abgerechnet über deine Cloud (breaking). Nicht gewünschte Einträge dort vor dem Update löschen."
+    },
+    {
+     "frage_de": "Wie lassen sich headless Läufe im Accept-edits-Modus von Claude Code 2.1.340 an `mv` weiterführen?",
+     "antwort_de": "Der Modus fragt jetzt vor jedem `mv`; headless, Hintergrund- und geplante Läufe brauchen eine Allow-Regel wie `Bash(mv *)`."
+    }
+   ]
+  },
+  {
+   "id": "eligibility-lists-api",
+   "quelle": "platform-doku",
+   "url": "https://platform.claude.com/docs/en/api/beta/user_profiles/eligibility_lists",
+   "titel_original": "Eligibility Lists",
+   "titel_de": "Neue Beta-API: Eligibility Lists für freigegebene Plattformen",
+   "kurz_de": "Neue API-Referenz: Eligibility Lists listen Versionen von Organisationen, die Anthropic nach einer Policy als berechtigt eingestuft hat. Nutzbar nur für von Anthropic freigegebene Plattformen.",
+   "briefing_de": "Neue Beta-Endpunkte unter `/v1/user_profiles/eligibility_lists`:\n- Versionen einer Liste auflisten (neueste zuerst; mit `limit=1` und Vergleich der `id` lässt sich eine Änderung erkennen), eine Version lesen und ihre Datei unter `.../content` herunterladen.\n- Jede Version ist vollständig, eine Datei und ändert sich nie; `sha256` und `size_bytes` dienen zur Prüfung der Kopie – bei Abweichung neu laden.\n- Nur Plattformen, die Anthropic dafür freigegeben hat, können die Endpunkte aufrufen. Anfragen brauchen den Beta-Header `platform-efs-attestation-2026-11-05`.\n- Fehler: `eligibility_list_not_found` (404), `eligibility_list_file_retired` (404, dann Versionen neu listen) und `authorization_check_unavailable` (503, erneut versuchen).",
+   "bereich": "api",
+   "datum": "2026-12-08",
+   "wichtig": false
+  },
+  {
+   "id": "neuer-zwergplanet-kandidat-teleskopdaten",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+   "titel_original": "A new dwarf planet hidden in public data",
+   "titel_de": "Claude findet Zwergplanet-Kandidaten in öffentlichen Teleskopdaten",
+   "kurz_de": "Mit Claude geschriebener Shift-and-Stack-Software fand ein Autor in öffentlichen TESS-Daten einen Zwergplanet-Kandidaten von geschätzt 700–900 km Durchmesser; parallel fand ihn ein MIT-Team.",
+   "briefing_de": "Anthropic (Team Science) beschreibt einen neuen Kandidaten jenseits von Neptun:\n- Claude schrieb eigene Shift-and-Stack-Software und testete pro Himmelsfeld bis zu 25.000 mögliche Bahnen; die Suche dauerte knapp fünf Stunden.\n- Der Kandidat zeigt sich erstmals in TESS-Aufnahmen von Dezember 2019; geschätzter Durchmesser 700–900 km je nach Albedo.\n- Unabhängig fand ihn ein MIT-Team (Name: TESS TNO-2) und veröffentlichte am 16. November 2026 ein Paper; der Autor wurde Co-Autor, seine fünf Beobachtungen machten die Bahnbestimmung laut Artikel etwa viermal präziser.\n- Das MIT nutzte KI bei Analysecode und Abbildungen, ließ aber nicht die Suche von KI steuern. Gemeldet wurde der Fund an das Minor Planet Center der IAU.",
+   "bereich": "forschung",
+   "datum": "2026-12-08",
+   "wichtig": false
+  },
+  {
+   "id": "platform-release-notes-2026-12-08",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel_original": "December 8, 2026",
+   "titel_de": "Plattform: Centralized Management ohne Beta, mehr Compliance-Daten, WAG-Beta",
+   "kurz_de": "Centralized Management verlässt die Beta, Compliance-API-Keys einer Organisation lesen mehr vom Activity Feed, und Workload Authorization Grants starten in Beta für Claude Managed Agents.",
+   "briefing_de": "Release Notes vom 8. Dezember 2026:\n- Centralized Management ist aus der Beta: Ist die Elternorganisation eingeschrieben und enthält eine Claude-Enterprise-Organisation, lassen sich in der Claude-Administration Admin-API-Keys erstellen, die für alle ihre Organisationen gelten. Neue Admin-API-Keys aus claude.ai und der Claude Console gelten für eine Organisation; bestehende Keys behalten ihren Zugriff.\n- Compliance-API-Keys, die auf eine Organisation beschränkt sind, lesen mehr vom Activity Feed: Anmeldungen, Abmeldungen und Änderungen an den Sicherheitseinstellungen der Elternorganisation. Das erreicht Elternorganisationen schrittweise; Keys der Elternorganisation liefern dieselben Aktivitäten wie zuvor. Eine Seite kann weniger als `limit` Einträge enthalten – weiterblättern, bis `has_more` `false` ist.\n- Workload Authorization Grants sind in Beta für Claude Managed Agents auf der Claude API, Teil der Agent-Identität: Ein Agent ruft einen OAuth-geschützten MCP-Server als sich selbst auf, ohne dass du ein Secret speicherst. Zugang gibt es auf Anfrage.",
+   "arbeitsweise_de": "Wer Admin-API-Keys einsetzt, kann bei Centralized Management einen Key für mehrere Organisationen anlegen; bestehende Keys ändern sich nicht. Wer den Compliance-Activity-Feed abfragt, blättert bis `has_more` `false` ist, nicht nur bis eine Seite weniger als `limit` Einträge hat.",
+   "bereich": "api",
+   "datum": "2026-12-08",
+   "wichtig": false
+  },
+  {
+   "id": "prs-verdoppelt-code-review",
+   "quelle": "claude-dev-rss",
+   "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+   "titel_original": "Our PRs doubled every 45 days. Here's how code review kept up.",
+   "titel_de": "PRs verdoppeln sich alle 45 Tage: So hält Code Review mit",
+   "kurz_de": "Anthropic beschreibt, wie das Review-System bei sich verdoppelnden PRs mithielt: Claude Approvals, Code Review und PR Steward. Die Reverts pro 1.000 Merges sanken von 4,9 auf 1,6.",
+   "briefing_de": "Von Juni bis Oktober 2026 verdoppelten sich die PRs bei Claude Code CLI und den Claude-Apps etwa alle 45 Tage.\n- Claude Approvals (Beta) legt pro Änderung fest, wer freigeben muss; bei stark veränderter Intention oder Umfang ist eine erneute Freigabe nötig.\n- Code Review erkannte bis Ende September rund 80 % der realen Incidents im Evaluationsdatensatz; PR Steward (Beta) bringt freigegebene PRs zum Merge, gibt aber keine Freigaben und merged nicht selbst.\n- Reverts pro 1.000 Merges: Juni 4,9, September und Oktober je 1,6. Bis Anfang November gingen 96 % der Änderungen mit höchstens einem menschlichen Reviewer durch, etwa ein Drittel ganz ohne, sofern die Policy es erlaubt.\n- Hohes Risiko (Billing, Nutzerdaten, Sicherheit, Login, Credentials) braucht weiter zwei Menschen; ein Monitor läuft auch bei niedrigem Risiko.",
+   "bereich": "engineering",
+   "datum": "2026-12-08",
+   "wichtig": false
+  },
+  {
+   "id": "unhobbling-agent-harnesses",
+   "quelle": "claude-dev-rss",
+   "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+   "titel_original": "Unhobbling agent harnesses",
+   "titel_de": "Agent-Harnesses entschlacken: weniger Struktur für fähigere Modelle",
+   "kurz_de": "Lance Martin zeigt, welche Anweisungen und Strukturen in Agent-Harnesses fähigere Modelle bremsen – etwa Verifikationsrituale, Pflicht-Sub-Agents oder Booster-Wörter – und wie Audits helfen.",
+   "briefing_de": "Der Artikel (Playbooks, Autor Lance Martin) nennt typische Anti-Pattern und Effekte in einem Support-Desk-Benchmark, den der Autor als illustrativ bezeichnet:\n- Verifikationsrituale (Bestellung nach jeder Rückerstattung erneut abfragen): ca. 23 % höhere Kosten pro Ticket, keine bessere Leistung.\n- Ein Reviewer für jeden Tool-Call: ca. 89 % höhere Kosten ohne höhere Genauigkeit; Pflicht-Delegation an Sub-Agents: ca. 55 % höhere Kosten.\n- Booster-Wörter wie IMPORTANT, MUST oder CRITICAL: ca. 11 % höhere Kosten; der `effort`-Parameter ist das bessere Mittel.\n- Claude Code entfernte bei Opus 5 und Fable 5 über 80 % des System-Prompts ohne messbaren Qualitätsverlust bei Coding-Evaluierungen.\n- Audit-Befehle: `/doctor prompt-audit` (Claude Code), `/claude-api prompt-audit` und `/claude-api harness-audit`; im Benchmark sanken die Kosten pro Ticket um ca. 23 %, die Genauigkeit stieg von 99,1 % auf 99,9 %.",
+   "arbeitsweise_de": "Wer eigene Harnesses oder CLAUDE.md-Anweisungen pflegt, kann veraltete Verifikations-, Review- und Reasoning-Vorgaben prüfen und entfernen. Der Artikel betont, dass Ergebnisse je nach Harness abweichen können; er empfiehlt Evals vor und nach den Änderungen. Zu knappe Token-Budgets schaden: 6.000 Tokens für 12 Tickets lösten in den letzten fünf nur 41 %, 40.000 Tokens dagegen 100 %.",
+   "bereich": "entwickler",
+   "datum": "2026-12-08",
+   "wichtig": false
+  },
+  {
+   "id": "workload-authorization-grants-akzeptieren",
+   "quelle": "platform-doku",
+   "url": "https://platform.claude.com/docs/en/managed-agents/accept-workload-authorization-grants",
+   "titel_original": "Accept workload authorization grants",
+   "titel_de": "Workload Authorization Grants am eigenen MCP-Server akzeptieren",
+   "kurz_de": "Neue Doku-Seite für Teams mit eigenem MCP- und OAuth-Server: Wie ein Autorisierungsserver die kurzlebigen JWT-Grants von Managed Agents prüft und ein Access-Token ausstellt.",
+   "briefing_de": "Die Seite richtet sich an Teams, die einen MCP-Server und dessen Autorisierungsserver betreiben (nur Claude Managed Agents, nicht Claude Tag; Beta, auf Anfrage).\n- Voraussetzungen: MCP-Server mit MCP authorization, streamable HTTP und öffentlicher https-URL auf dem Standardport; Autorisierungsserver, der JWT-Bearer-Anfragen (RFC 7523) ohne Client-Authentifizierung akzeptiert.\n- In den Metadaten `urn:ietf:params:oauth:grant-type:jwt-bearer` unter `grant_types_supported` ergänzen.\n- Pro Grant prüfen: Issuer, Signatur (aktuell ES256; nie `none` oder HMAC), `typ` = `oauth-wag+jwt`, Audience, Zeitfenster, Resource, ggf. `aud_tenant`, Caller-Policy, Scope und Replay über `jti`.\n- Ein Grant läuft höchstens 45 Sekunden nach Ausstellung ab; kein Refresh-Token ausgeben, `expires_in` immer angeben. Nur den Issuer zu prüfen gibt jedem Agent der Kundenorganisation Zugriff – Zugriff lässt sich nach `workspace` oder `agent_id` einschränken, `nickname` taugt nicht zur Autorisierung.",
+   "bereich": "api",
+   "datum": "2026-12-08",
+   "wichtig": false
+  },
+  {
+   "id": "workload-authorization-grants-managed-agents",
+   "quelle": "platform-doku",
+   "url": "https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants",
+   "titel_original": "Workload authorization grants",
+   "titel_de": "Workload Authorization Grants: Agenten greifen als sie selbst auf MCP-Server zu",
+   "kurz_de": "Neue Doku-Seite: Mit Workload Authorization Grants (Beta, auf Anfrage) ruft ein Managed Agent einen OAuth-geschützten MCP-Server mit eigener Identität auf – ohne Token oder Secret, das du speicherst.",
+   "briefing_de": "Workload Authorization Grants (WAG) sind Teil der Agent-Identität in Claude Managed Agents; Beta-Header `managed-agents-2026-04-01`, Zugang auf Anfrage.\n- Einsatz, wenn ein Agent für keinen einzelnen Nutzer handelt (z. B. Support-Tickets triagieren). Handelt er für einen bestimmten Nutzer, speicherst du stattdessen dessen Token in einem Vault.\n- Ablauf: `wag`-Credential in einem Vault anlegen, die Issuer-URL beim Autorisierungsserver des MCP-Servers registrieren; Anthropic signiert pro Aufruf einen kurzlebigen JWT und tauscht ihn gegen ein Access-Token.\n- Jeder Agent bekommt ein eigenes Access-Token; die `auth`-Felder des Credentials sind unveränderlich (zum Ändern ersetzen).\n- Nicht eligible für Zero Data Retention (außer selbst gehostete Managed Agents unter Legacy ZDR) und nicht für HIPAA. Admin-API-Keys werden zum Anlegen nicht unterstützt; der MCP-Server darf nicht auf einen MCP-Tunnel zeigen.",
+   "bereich": "api",
+   "datum": "2026-12-08",
+   "wichtig": false
+  },
   {
    "id": "anthropic-in-kind-support-bedingungen",
    "quelle": "anthropic",
@@ -3291,7 +3400,7 @@
    "titel_de": "Claude Code",
    "kurz_de": "Das Werkzeug, mit dem Claude selbst programmiert – und wie man gut damit arbeitet.",
    "einleitung_de": "Mit Claude Code programmiert Claude selbst: Es liest den Code eines Projekts, ändert Dateien und führt Befehle aus. Du beschreibst, was du willst – Claude erkundet, plant und baut, während du zusiehst oder umlenkst.",
-   "stand": "2026-10-16",
+   "stand": "2026-12-08",
    "grafik": {
     "art": "schritte",
     "titel_de": "Der empfohlene Ablauf",
@@ -3390,7 +3499,9 @@
      "quelle": "https://code.claude.com/docs/en/best-practices"
     }
    ],
-   "gesehen": []
+   "gesehen": [
+    "claude-code-2-1-340"
+   ]
   },
   {
    "bereich": "entwickler",
