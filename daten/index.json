@@ -1,8 +1,46 @@
 {
  "version": 1,
- "erzeugt": "2026-12-08T23:36:43.756Z",
- "anzahl": 211,
+ "erzeugt": "2026-12-09T11:29:30.216Z",
+ "anzahl": 215,
  "beitraege": [
+  {
+   "id": "claude-tag-bundle-plugins-repositories",
+   "quelle": "platform-doku",
+   "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/plugins",
+   "titel_original": "Claude Tag Bundle Plugins and Repositories",
+   "titel_de": "Claude-Tag-Bundles: Plugins und Repositories per API",
+   "kurz_de": "Neue Beta-API-Doku: Plugins und GitHub-Repositories eines Claude-Tag-Bundles lassen sich per API lesen und ersetzen.",
+   "briefing_de": "Zwei neue Endpunktgruppen unter `/v1/organizations/claude_tag/bundles/{bundle_id}/…` (`bundle_id` beginnt mit `capp_`):\n- `plugins`: Lesen gibt die Plugin-Kennungen des Bundles zurück; `POST` ersetzt die ganze Liste (`plugin_ids`; `null` oder leere Liste leert sie, weglassen ändert nichts). Neu hinzugefügte Plugins müssen für die Organisation verfügbar sein.\n- `repositories`: `POST` ersetzt die GitHub-Repositories, auf die das Bundle Claude Lese- und Schreibzugriff gibt (gleiche Regeln für `null`, leer und weglassen). Fügst du `owner/*` hinzu, entfällt der Zugriff auf Repositories, die Claudes GitHub App in dieser GitHub-Organisation nicht mehr erreicht.\n- Bei beiden gewinnt das spätere von zwei Updates. In claude.ai verwaltete Bundles lehnen Updates mit `400` ab.\n- Beta: Header `anthropic-beta: experimental-claude-tag-2026-10-21` ist Pflicht.",
+   "bereich": "api",
+   "datum": "2026-12-09",
+   "wichtig": false
+  },
+  {
+   "id": "connectors-admin-api-beta",
+   "quelle": "platform-doku",
+   "url": "https://platform.claude.com/docs/en/api/beta/organization/connectors",
+   "titel_original": "Connectors, Connector Requests and Connector Request Blocks (Admin API)",
+   "titel_de": "Connectors-API: Connectors und Anfragen per Admin API steuern",
+   "kurz_de": "Neue Beta-API-Doku nur für Claude Enterprise: Connectors der Organisation auflisten, Mitglieder-Anfragen freigeben oder ablehnen und Anfragen sperren.",
+   "briefing_de": "Neu in der API-Referenz (`/v1/organizations/…`): Connectors, Connector Requests und Connector Request Blocks.\n- Ein Connector ist ein Remote-MCP-Server, den die Organisation für ihre Mitglieder hinzugefügt hat. Lesen geht über `GET /v1/organizations/connectors` (auch Details, RBAC-Rollen je Connector).\n- Connector Requests bündeln die Anfragen der Mitglieder aus dem Connector-Verzeichnis in claude.ai: Status `pending`, `approved` oder `denied`. Mit `approve` aktivierst du den Connector und gibst alle Wartenden frei; `deny` lehnt ab, mit `block` können Mitglieder ihn nicht mehr anfragen.\n- Connector Request Blocks lassen sich auflisten, setzen und löschen.\n- Beta: Header `anthropic-beta: ce-connectors-2026-09-16` ist Pflicht (ohne ihn kommt `404`). Nur für Claude-Enterprise-Organisationen, nicht für Claude-Platform-(Console-)Organisationen oder Organisationen mit aktivierter HIPAA-Readiness.\n- Lesen braucht einen Admin-API-Key mit Scope `read:connectors` oder `read:org_audit` (oder einen Compliance Access Key); Schreiben den Scope `write:connector_requests`.",
+   "arbeitsweise_de": "Nur relevant, wenn du eine Claude-Enterprise-Organisation verwaltest: Freigaben von Connectors lassen sich damit automatisieren. Beachte, dass `approve` den Connector ohne Managed Sign-in und ohne RBAC-Rollenzuweisung aktiviert; manche Connectors lassen sich nur in den claude.ai-Einstellungen aktivieren.",
+   "bereich": "api",
+   "datum": "2026-12-09",
+   "wichtig": false
+  },
+  {
+   "id": "zdr-eligibility-end-kunden-pruefen",
+   "quelle": "platform-doku",
+   "url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/check-eligibility",
+   "titel_original": "Check which end customers are eligible",
+   "titel_de": "ZDR für Endkunden: Berechtigung prüfen und markieren",
+   "kurz_de": "Neue Doku-Seite: So prüfst du, welche Endkunden für Zero Data Retention (ZDR) infrage kommen, markierst sie im User Profile und trennst ihren Traffic.",
+   "briefing_de": "Die Seite gilt für Plattformen, die ZDR an Endkunden anbieten, und betrifft bestimmte Modelle; dort musst du für nicht berechtigte Endkunden Standard-Aufbewahrung nutzen.\n- Prüfung: gegen schriftlich von Anthropic bestätigte Kriterien oder gegen die Berechtigungsliste (CSV mit `legal_name` und `domains`). Die Liste gibt es erst nach Annahme der passenden Bedingungen; sie ist vertraulich. Download per API mit Policy `efs_edc_20261119` und Beta `platform-efs-attestation-2026-11-05`, Versions-ID beginnt mit `elst_`.\n- Jede juristische Person einzeln prüfen, auch Töchter und Behörden; ein Treffer beim Mutterkonzern deckt sie nicht ohne schriftliche Bestätigung ab.\n- Traffic trennen: berechtigte Endkunden über einen Workspace mit ZDR, die übrigen über einen separaten Workspace mit 30-Tage-Aufbewahrung.\n- Markieren per `POST /v1/user_profiles/{id}` in `policy_attestations` (`{\"type\": \"list\", …}` oder `{\"type\": \"policy\"}`). Eine Markierung allein schaltet ZDR nicht ein und verschiebt keinen Traffic. Anthropic kann die Nachweise prüfen.",
+   "arbeitsweise_de": "Betrifft nur Plattformbetreiber, die ZDR an Endkunden weitergeben. Sag Endkunden erst, dass ZDR gilt, wenn Zugang aktiv, Berechtigung dokumentiert, Markierung gesetzt und Traffic verschoben ist.",
+   "bereich": "api",
+   "datum": "2026-12-09",
+   "wichtig": false
+  },
   {
    "id": "claude-code-2-1-340",
    "quelle": "code-changelog",
@@ -35,6 +73,18 @@
    "kurz_de": "Neue API-Referenz: Eligibility Lists listen Versionen von Organisationen, die Anthropic nach einer Policy als berechtigt eingestuft hat. Nutzbar nur für von Anthropic freigegebene Plattformen.",
    "briefing_de": "Neue Beta-Endpunkte unter `/v1/user_profiles/eligibility_lists`:\n- Versionen einer Liste auflisten (neueste zuerst; mit `limit=1` und Vergleich der `id` lässt sich eine Änderung erkennen), eine Version lesen und ihre Datei unter `.../content` herunterladen.\n- Jede Version ist vollständig, eine Datei und ändert sich nie; `sha256` und `size_bytes` dienen zur Prüfung der Kopie – bei Abweichung neu laden.\n- Nur Plattformen, die Anthropic dafür freigegeben hat, können die Endpunkte aufrufen. Anfragen brauchen den Beta-Header `platform-efs-attestation-2026-11-05`.\n- Fehler: `eligibility_list_not_found` (404), `eligibility_list_file_retired` (404, dann Versionen neu listen) und `authorization_check_unavailable` (503, erneut versuchen).",
    "bereich": "api",
+   "datum": "2026-12-08",
+   "wichtig": false
+  },
+  {
+   "id": "korea-einwilligungshinweis",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/legal/korea-consent-notice",
+   "titel_original": "Korea Consent Notice (한국 동의 고지문)",
+   "titel_de": "Neuer Einwilligungshinweis für Nutzer in Korea",
+   "kurz_de": "Anthropic veröffentlicht einen koreanischen Einwilligungshinweis zur Erhebung und Nutzung personenbezogener Daten, gültig ab 8. Dezember 2026.",
+   "briefing_de": "Neue Seite im Legal Center (Typ Policy, für alle Nutzer, gültig ab 2026-12-08), nur auf Koreanisch.\n- Beschreibt, welche personenbezogenen Daten erhoben werden: direkt angegebene (Identität und Kontakt, Zahlung, Ein- und Ausgaben, Feedback, Forschungsteilnahme, Kommunikation, Verifizierung) und automatisch erfasste (Geräte- und Verbindungsdaten, Nutzung, Logs, Cookies).\n- Nennt Zwecke wie Bereitstellung der Dienste, Kontoverwaltung, Zahlung, Missbrauchs- und Sicherheitsprüfung sowie Modelltraining und Forschung.\n- Zur Identitätsprüfung und Missbrauchsüberwachung werden zusätzlich Name, Geburtsdatum, Geschlecht, In-/Ausländer-Kennzeichen und Duplikat-Anmeldeinformation (DI) bis zur Kontolöschung gespeichert.\n- Die Einwilligung kann verweigert werden; dann ist die Anmeldung bei Claude nicht möglich.",
+   "bereich": "richtlinien",
    "datum": "2026-12-08",
    "wichtig": false
   },
