@@ -1,0 +1,13 @@
+{
+  "id": "zdr-eligibility-end-kunden-pruefen",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/check-eligibility",
+  "titel_original": "Check which end customers are eligible",
+  "titel_de": "ZDR für Endkunden: Berechtigung prüfen und markieren",
+  "kurz_de": "Neue Doku-Seite: So prüfst du, welche Endkunden für Zero Data Retention (ZDR) infrage kommen, markierst sie im User Profile und trennst ihren Traffic.",
+  "briefing_de": "Die Seite gilt für Plattformen, die ZDR an Endkunden anbieten, und betrifft bestimmte Modelle; dort musst du für nicht berechtigte Endkunden Standard-Aufbewahrung nutzen.\n- Prüfung: gegen schriftlich von Anthropic bestätigte Kriterien oder gegen die Berechtigungsliste (CSV mit `legal_name` und `domains`). Die Liste gibt es erst nach Annahme der passenden Bedingungen; sie ist vertraulich. Download per API mit Policy `efs_edc_20261119` und Beta `platform-efs-attestation-2026-11-05`, Versions-ID beginnt mit `elst_`.\n- Jede juristische Person einzeln prüfen, auch Töchter und Behörden; ein Treffer beim Mutterkonzern deckt sie nicht ohne schriftliche Bestätigung ab.\n- Traffic trennen: berechtigte Endkunden über einen Workspace mit ZDR, die übrigen über einen separaten Workspace mit 30-Tage-Aufbewahrung.\n- Markieren per `POST /v1/user_profiles/{id}` in `policy_attestations` (`{\"type\": \"list\", …}` oder `{\"type\": \"policy\"}`). Eine Markierung allein schaltet ZDR nicht ein und verschiebt keinen Traffic. Anthropic kann die Nachweise prüfen.",
+  "arbeitsweise_de": "Betrifft nur Plattformbetreiber, die ZDR an Endkunden weitergeben. Sag Endkunden erst, dass ZDR gilt, wenn Zugang aktiv, Berechtigung dokumentiert, Markierung gesetzt und Traffic verschoben ist.",
+  "bereich": "api",
+  "datum": "2026-12-09",
+  "wichtig": false
+}

@@ -1,0 +1,12 @@
+{
+  "id": "korea-einwilligungshinweis",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/legal/korea-consent-notice",
+  "titel_original": "Korea Consent Notice (한국 동의 고지문)",
+  "titel_de": "Neuer Einwilligungshinweis für Nutzer in Korea",
+  "kurz_de": "Anthropic veröffentlicht einen koreanischen Einwilligungshinweis zur Erhebung und Nutzung personenbezogener Daten, gültig ab 8. Dezember 2026.",
+  "briefing_de": "Neue Seite im Legal Center (Typ Policy, für alle Nutzer, gültig ab 2026-12-08), nur auf Koreanisch.\n- Beschreibt, welche personenbezogenen Daten erhoben werden: direkt angegebene (Identität und Kontakt, Zahlung, Ein- und Ausgaben, Feedback, Forschungsteilnahme, Kommunikation, Verifizierung) und automatisch erfasste (Geräte- und Verbindungsdaten, Nutzung, Logs, Cookies).\n- Nennt Zwecke wie Bereitstellung der Dienste, Kontoverwaltung, Zahlung, Missbrauchs- und Sicherheitsprüfung sowie Modelltraining und Forschung.\n- Zur Identitätsprüfung und Missbrauchsüberwachung werden zusätzlich Name, Geburtsdatum, Geschlecht, In-/Ausländer-Kennzeichen und Duplikat-Anmeldeinformation (DI) bis zur Kontolöschung gespeichert.\n- Die Einwilligung kann verweigert werden; dann ist die Anmeldung bei Claude nicht möglich.",
+  "bereich": "richtlinien",
+  "datum": "2026-12-08",
+  "wichtig": false
+}

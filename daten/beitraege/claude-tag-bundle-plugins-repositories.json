@@ -1,0 +1,12 @@
+{
+  "id": "claude-tag-bundle-plugins-repositories",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/plugins",
+  "titel_original": "Claude Tag Bundle Plugins and Repositories",
+  "titel_de": "Claude-Tag-Bundles: Plugins und Repositories per API",
+  "kurz_de": "Neue Beta-API-Doku: Plugins und GitHub-Repositories eines Claude-Tag-Bundles lassen sich per API lesen und ersetzen.",
+  "briefing_de": "Zwei neue Endpunktgruppen unter `/v1/organizations/claude_tag/bundles/{bundle_id}/…` (`bundle_id` beginnt mit `capp_`):\n- `plugins`: Lesen gibt die Plugin-Kennungen des Bundles zurück; `POST` ersetzt die ganze Liste (`plugin_ids`; `null` oder leere Liste leert sie, weglassen ändert nichts). Neu hinzugefügte Plugins müssen für die Organisation verfügbar sein.\n- `repositories`: `POST` ersetzt die GitHub-Repositories, auf die das Bundle Claude Lese- und Schreibzugriff gibt (gleiche Regeln für `null`, leer und weglassen). Fügst du `owner/*` hinzu, entfällt der Zugriff auf Repositories, die Claudes GitHub App in dieser GitHub-Organisation nicht mehr erreicht.\n- Bei beiden gewinnt das spätere von zwei Updates. In claude.ai verwaltete Bundles lehnen Updates mit `400` ab.\n- Beta: Header `anthropic-beta: experimental-claude-tag-2026-10-21` ist Pflicht.",
+  "bereich": "api",
+  "datum": "2026-12-09",
+  "wichtig": false
+}
