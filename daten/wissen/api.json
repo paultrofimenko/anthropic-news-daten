@@ -3,7 +3,7 @@
   "titel_de": "API und Plattform",
   "kurz_de": "Wie Programme Claude einbauen: Schnittstellen, Werkzeuge, Grenzen.",
   "einleitung_de": "Über die Claude-API (eine Schnittstelle, über die Programme mit Claude sprechen) bauen Entwickler Claude in eigene Anwendungen ein. Dafür gibt es zwei Wege: die Messages-API für volle Kontrolle und Claude Managed Agents für lange Aufgaben, die Anthropic betreibt.",
-  "stand": "2026-12-01",
+  "stand": "2026-12-10",
   "grafik": {
     "art": "schritte",
     "titel_de": "Der Weg für neue Entwickler",
@@ -92,6 +92,10 @@
         {
           "text_de": "Fable 5.2 und Mythos 5.2: Computer Use nur über computer_toolset_20260801 (das frühere computer_20251124 liefert außer auf Amazon Bedrock einen 400-Fehler); beim Berater-Tool akzeptiert ein Fable-5.2-Executor nur Fable 5.2 oder Mythos 5.2 als Berater",
           "quelle": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+          "text_de": "Async Tools auf der Messages API (seit 09.12.2026): Auf einen langsamen Tool-Aufruf antwortest du sofort mit einem tool_result-Block mit status \"running\", Claude arbeitet weiter, das Ergebnis schickst du später; ob ein Modell es kann, zeigt capabilities.async_tools.supported in der Models API",
+          "quelle": "https://platform.claude.com/docs/en/release-notes/overview"
         }
       ],
       "quelle": "https://platform.claude.com/docs/en/build-with-claude/overview"
@@ -129,6 +133,6 @@
     }
   ],
   "gesehen": [
-    "fast-mode-opus-4-8-entfernt"
+    "platform-release-notes-2026-12-09"
   ]
 }
