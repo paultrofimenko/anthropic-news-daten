@@ -1,7 +1,7 @@
 {
  "version": 1,
- "erzeugt": "2026-12-10T03:08:26.208Z",
- "anzahl": 221,
+ "erzeugt": "2026-12-10T18:18:10.187Z",
+ "anzahl": 222,
  "beitraege": [
   {
    "id": "claude-code-doku-vs-code-sammlung",
@@ -12,6 +12,18 @@
    "kurz_de": "Die Doku zur VS-Code-Erweiterung hat drei neue Seiten: Anleitung, Einstellungen und Kürzel sowie Fehlerbehebung. Dazu gehört die Einstellung „New Look“.",
    "briefing_de": "Neu in der Claude-Code-Doku:\n- „Use the VS Code extension“: Chat-Panel, Prompt-Box mit Modell- und Effort-Auswahl, Berechtigungsmodi, Plan und Edits prüfen, Checkpoints, Sitzungen fortsetzen, in Gruppen ordnen und filtern, dazu MCP, Plugins und Chrome.\n- „VS Code extension settings and shortcuts“: Einstellungen, Befehle, Kürzel, Screenreader und die Anbindung der CLI. Die Einstellung **New Look** ändert Chat-Panel und Sitzungsliste; sie ist standardmäßig an, wenn du die Erweiterung ab Version 2.1.339 erstmals in einer aktuellen VS-Code-Desktop-App installiert hast, und lässt sich ab Erweiterung 2.1.333 umstellen (danach Fenster neu laden).\n- „Troubleshoot the VS Code extension“: Fehlermeldungen nachschlagen, Installation, Start, Anmeldung, Sitzungen und Tastenkürzel. Erster Schritt: Erweiterung aktualisieren und **Developer: Reload Window** ausführen.\n- Manche Funktionen brauchen New Look oder eine Mindestfassung, etwa Mermaid-Diagramme (ab 2.1.334, mit New Look) und die Suche in der Seitenleiste (ab 2.1.339, mit New Look).",
    "bereich": "claude-code",
+   "datum": "2026-12-10",
+   "wichtig": false
+  },
+  {
+   "id": "platform-doku-security-posture-ip-allowlist-sammlung",
+   "quelle": "platform-doku",
+   "url": "https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/roles",
+   "titel_original": "78 new entries in the Claude Platform docs (Security posture, IP Allowlist, Bedrock)",
+   "titel_de": "Platform-Doku: 78 neue Seiten zu Security posture, IP-Allowlist und Bedrock",
+   "kurz_de": "Die Platform-Doku hat 78 neue Seiten, u. a. zur Security-posture-Seite (Rollen, abgelehnte Speicherungen), zur IP-Allowlist-API und zu Managed Agents auf Bedrock.",
+   "briefing_de": "Neu in der Platform-Doku sind u. a. diese Bereiche:\n- Security posture (Compliance): Seiten zu Rollen und zu abgelehnten Speicherungen („Refused saves“) der Security-posture-Seite in claude.ai.\n- Rollen: Mit der Zeile „Security posture“ kann eine benutzerdefinierte Rolle Zugriff auf die Seite geben (Can view: nur ansehen; Can manage: bestätigen und löschen, aber die Seite nicht aus- und einschalten; Owner access: alles). Die Zeile gibt es nicht in Organisationen mit einem HIPAA-ready-Enterprise-Plan.\n- API-Referenz: neue Seiten zur IP-Allowlist der Organisation (Beta) und zu Agents auf Bedrock.\n- Insgesamt 78 neue Einträge; hier sind nur die oben genannten Beispiele erfasst.",
+   "bereich": "api",
    "datum": "2026-12-10",
    "wichtig": false
   },
