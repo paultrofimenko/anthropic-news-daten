@@ -1,0 +1,27 @@
+{
+  "id": "platform-release-notes-2026-12-09",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "titel_original": "December 9, 2026",
+  "titel_de": "Plattform: Async Tools auf der Messages API und in Managed Agents",
+  "kurz_de": "Async Tools starten auf der Messages API: Du antwortest auf einen langsamen Tool-Aufruf sofort mit status „running“ und lieferst das Ergebnis später. Dazu Beta in Managed Agents, IP-Allowlist per Admin API.",
+  "briefing_de": "Release Notes vom 9. Dezember 2026:\n- Async Tools auf der Messages API: Antworte auf einen langsamen Tool-Aufruf sofort mit einem `tool_result`-Block mit `status` `\"running\"`; Claude arbeitet weiter, das Ergebnis schickst du später. Das neue Wait-Tool gehört in `tools`. Ob ein Modell es kann, steht auf der Claude API in `capabilities.async_tools.supported` der Models API; die SDKs aktualisieren, um die Typen zu bekommen.\n- Async Tools in Beta für Claude Managed Agents: Der Agent arbeitet weiter und reagiert auf Nachrichten, während Tool-Aufrufe laufen. Einschalten mit `async_tools` auf `{\"type\": \"enabled\"}` beim Anlegen einer Sitzung; dein Client beantwortet Tool-Aufrufe dann anders.\n- Custom Tools in Managed Agents haben Berechtigungsrichtlinien: `auto` (Server prüft jeden Aufruf) oder `always_ask`. API-Antworten zeigen jetzt `always_allow` bei Custom Tools ohne Richtlinie; `ant` vor dem nächsten `ant apply` aktualisieren.\n- Admin API (Beta): IP-Allowlist einer Console- oder Claude-Enterprise-Organisation lesen und ersetzen. Console-API-Keys, auch Admin-Keys, dürfen Telemetrie-Ziele nur ansehen und testen; ändern geht über die Console, den `ant`-CLI als Admin oder ein `org:admin`-Token (dann `ANTHROPIC_API_KEY` nicht setzen).\n- Außerdem: Compliance-Zugriffsschlüssel mit `read:compliance_org_data` lesen Connectors (Beta, Claude Enterprise); der Activity Feed zeigt Microsoft-Purview-Labels (Beta); Security posture ist für Claude Enterprise aus der Beta; self-hosted Managed Agents können pausiert werden und bekommen Workload Authorization Grants (Beta).",
+  "arbeitsweise_de": "Wer langsame Tools anbindet, kann sie mit Async Tools asynchron beantworten – prüfe vorher `capabilities.async_tools.supported` des Modells und beachte, dass sich bei Managed Agents die Antwort deines Clients auf Tool-Aufrufe ändert. Wer die Managed-Agents-Konfiguration mit `ant apply` verwaltet, aktualisiert `ant` zuerst. Wer Telemetrie-Ziele per API-Key verwaltet hat, braucht dafür jetzt Console, Admin-Anmeldung im `ant`-CLI oder ein `org:admin`-Token.",
+  "bereich": "api",
+  "datum": "2026-12-09",
+  "wichtig": true,
+  "ereignis": {
+    "art": "neu",
+    "titel": "Async Tools auf der Messages API"
+  },
+  "lernkarten": [
+    {
+      "frage_de": "Wie beantwortest du auf der Claude Messages API einen langsamen Tool-Aufruf mit Async Tools?",
+      "antwort_de": "Sofort mit einem `tool_result`-Block, dessen `status` `\"running\"` ist. Claude arbeitet weiter; das Ergebnis schickst du später. Das Wait-Tool wird in `tools` deklariert."
+    },
+    {
+      "frage_de": "Woran erkennst du in der Claude API, ob ein Modell Async Tools unterstützt?",
+      "antwort_de": "Am Wert `capabilities.async_tools.supported` des Modells in der Models API."
+    }
+  ]
+}

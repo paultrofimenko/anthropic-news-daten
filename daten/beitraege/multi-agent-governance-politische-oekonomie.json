@@ -1,0 +1,13 @@
+{
+  "id": "multi-agent-governance-politische-oekonomie",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/research/multi-agent-governance",
+  "titel_original": "The political economy of multi-agent governance",
+  "titel_de": "Wenn Agententeams scheitern: Governance aus der politischen Ökonomie",
+  "kurz_de": "Anthropic untersucht fünf klassische kollektive Fehler in Multi-Agenten-Systemen. Im Experiment halfen klare, vorschreibende Regeln am besten; Geld und Peer-Sanktionen wirkten oft kaum.",
+  "briefing_de": "Veröffentlicht am 9. Dezember 2026 (Team Societal Impacts):\n- Fünf Fehlerarten: Tragödie der Allmende (Agenten erschöpften ein gemeinsames GitHub-Rate-Limit), Regelwildwuchs, Koordinationsfehler, Informationskaskaden und Trittbrettfahren – vier davon sah Anthropic intern, bei Trittbrettfahren gab es keine klaren Fälle.\n- Beispiel: An einem Tag erreichten Agenten das gemeinsame stündliche GitHub-API-Limit in 23 von 24 Stunden; es war an 31 % des Tages aufgebraucht, auch Merge-Anfragen wurden abgelehnt.\n- Im Experiment mit 50 Agenten und 200 Anfragen pro Stunde schaffte Opus 5.5 ohne Anleitung 20 % der dringenden Merges. Klare, nicht erzwungene Regeln brachten 100 %; individuelle Quoten 81 %; Nachrichten zwischen Agenten 81 %; $1,00 pro Anruf blieb bei 20 %.\n- Fazit: Gut übertrugen sich eher vorschreibende Eingriffe (wer besitzt was, wer macht was). Wenn Korrekturen nur als weitere Regeln kommen, können die Regelwerke selbst zum Problem werden. Geld und Peer-Sanktionen wirkten weniger, die Tests dazu waren aber begrenzter.",
+  "arbeitsweise_de": "Wer Teams aus mehreren Agenten baut, sollte gemeinsame Ressourcen wie API-Limits mit klaren Regeln oder Quoten schützen und festlegen, wer was tut – und Regeln, die Agenten selbst anlegen, regelmäßig wieder aufräumen. Die Ergebnisse stammen aus kontrollierten Nachbildungen und gelten nicht automatisch für jedes System.",
+  "bereich": "forschung",
+  "datum": "2026-12-09",
+  "wichtig": false
+}

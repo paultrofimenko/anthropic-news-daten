@@ -1,0 +1,13 @@
+{
+  "id": "claude-code-2-1-341",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.341",
+  "titel_de": "Claude Code 2.1.341: customHeadersHelper und strengere Sandbox",
+  "kurz_de": "Fassung 2.1.341 bringt die Einstellung customHeadersHelper für Gateways, liest gespeicherte Logins in der Sandbox standardmäßig nicht mehr und behebt viele Fehler.",
+  "briefing_de": "Fassung vom 9. Dezember 2026:\n- Neu: `customHeadersHelper` – ein Befehl, der HTTP-Header zu Modellanfragen hinzufügt, für Gateways mit kurzlebigem Token.\n- Geändert: Befehle in der Sandbox lesen gespeicherte SSH-, Cloud- und ähnliche Logins standardmäßig nicht mehr. Einzelnes erlauben mit `sandbox.filesystem.allowRead`, alles mit `sandbox.credentials.preset` auf `\"none\"`. Für Claude-Desktop-Admins ist das Verstecken der Logins in Desktop pausiert, außer bei ausgeschalteter Telemetrie oder bei Drittanbietern, wo Claude Codes eigene Einstellungen die Sandbox einschalten.\n- Geändert: Bash unter Windows lehnt die meisten Befehle ab, deren Backslashes ein `PreToolUse`-Hook verdoppelt hat; seit 2.1.340 ist so ein Hook nicht mehr nötig.\n- Behoben u. a.: Sitzungen starteten im Auto-Modus trotz `\"defaultMode\": \"default\"`; Vertex-Anfragen wurden seit 2.1.340 abgelehnt, wenn die Credential-Datei einen eigenen Token-Dienst nennt (dann `CLAUDE_CODE_GOOGLE_CREDENTIAL_HOSTS` auf dessen Host setzen); geplante Aufgaben liefen teils in mehreren Sitzungen gleichzeitig.\n- Außerdem: `claude -p` stoppt vor dem Fortsetzen einer Sitzung eines anderen Kontos oder API-Keys (wird ausgerollt; `--allow-account-switch` oder `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` erlaubt es); Tastenhinweise in Dialogen sind klein geschrieben (`enter to confirm`).",
+  "arbeitsweise_de": "Wer Skripte hat, die Claude Codes Sandbox mit gespeicherten Logins nutzen, muss sie jetzt per `sandbox.filesystem.allowRead` oder `sandbox.credentials.preset` freigeben. Wer Hilfsskripte auf den alten Text der Tastenhinweise prüft, passt sie an. Windows-Nutzer mit einem `PreToolUse`-Hook, der Backslashes verdoppelt, entfernen ihn.",
+  "bereich": "claude-code",
+  "datum": "2026-12-09",
+  "wichtig": false
+}

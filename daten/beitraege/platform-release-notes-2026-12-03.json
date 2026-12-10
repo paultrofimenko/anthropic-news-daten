@@ -1,0 +1,13 @@
+{
+  "id": "platform-release-notes-2026-12-03",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "titel_original": "December 3, 2026",
+  "titel_de": "Plattform: Compliance-Sitzungen seit Zeitpunkt abfragen",
+  "kurz_de": "Die Liste der Remote-Sitzungen der Compliance API lässt sich auf Sitzungen mit neuer Aktivität seit einem Zeitpunkt eingrenzen.",
+  "briefing_de": "Nachtrag zu den Release Notes vom 3. Dezember 2026:\n- Die Remote-Sitzungsliste der Compliance API gibt auf Wunsch nur Sitzungen mit Aktivität seit einem Zeitpunkt zurück: `order_by=updated_at` zusammen mit `updated_at.gte` oder `updated_at.gt`.",
+  "arbeitsweise_de": "Wer Sitzungen per Compliance API regelmäßig abfragt, kann nur neue Aktivität holen statt jedes Mal die ganze Liste.",
+  "bereich": "api",
+  "datum": "2026-12-03",
+  "wichtig": false
+}
