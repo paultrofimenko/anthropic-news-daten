@@ -1,0 +1,12 @@
+{
+  "id": "platform-doku-security-posture-ip-allowlist-sammlung",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/roles",
+  "titel_original": "78 new entries in the Claude Platform docs (Security posture, IP Allowlist, Bedrock)",
+  "titel_de": "Platform-Doku: 78 neue Seiten zu Security posture, IP-Allowlist und Bedrock",
+  "kurz_de": "Die Platform-Doku hat 78 neue Seiten, u. a. zur Security-posture-Seite (Rollen, abgelehnte Speicherungen), zur IP-Allowlist-API und zu Managed Agents auf Bedrock.",
+  "briefing_de": "Neu in der Platform-Doku sind u. a. diese Bereiche:\n- Security posture (Compliance): Seiten zu Rollen und zu abgelehnten Speicherungen („Refused saves“) der Security-posture-Seite in claude.ai.\n- Rollen: Mit der Zeile „Security posture“ kann eine benutzerdefinierte Rolle Zugriff auf die Seite geben (Can view: nur ansehen; Can manage: bestätigen und löschen, aber die Seite nicht aus- und einschalten; Owner access: alles). Die Zeile gibt es nicht in Organisationen mit einem HIPAA-ready-Enterprise-Plan.\n- API-Referenz: neue Seiten zur IP-Allowlist der Organisation (Beta) und zu Agents auf Bedrock.\n- Insgesamt 78 neue Einträge; hier sind nur die oben genannten Beispiele erfasst.",
+  "bereich": "api",
+  "datum": "2026-12-10",
+  "wichtig": false
+}
