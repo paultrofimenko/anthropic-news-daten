@@ -1,8 +1,33 @@
 {
  "version": 1,
- "erzeugt": "2026-12-09T11:29:30.216Z",
- "anzahl": 215,
+ "erzeugt": "2026-12-10T03:08:13.239Z",
+ "anzahl": 221,
  "beitraege": [
+  {
+   "id": "claude-code-doku-vs-code-sammlung",
+   "quelle": "code-doku",
+   "url": "https://code.claude.com/docs/en/vs-code-guide",
+   "titel_original": "3 new entries in the Claude Code docs (VS Code extension)",
+   "titel_de": "Claude-Code-Doku: VS-Code-Erweiterung auf drei Seiten",
+   "kurz_de": "Die Doku zur VS-Code-Erweiterung hat drei neue Seiten: Anleitung, Einstellungen und Kürzel sowie Fehlerbehebung. Dazu gehört die Einstellung „New Look“.",
+   "briefing_de": "Neu in der Claude-Code-Doku:\n- „Use the VS Code extension“: Chat-Panel, Prompt-Box mit Modell- und Effort-Auswahl, Berechtigungsmodi, Plan und Edits prüfen, Checkpoints, Sitzungen fortsetzen, in Gruppen ordnen und filtern, dazu MCP, Plugins und Chrome.\n- „VS Code extension settings and shortcuts“: Einstellungen, Befehle, Kürzel, Screenreader und die Anbindung der CLI. Die Einstellung **New Look** ändert Chat-Panel und Sitzungsliste; sie ist standardmäßig an, wenn du die Erweiterung ab Version 2.1.339 erstmals in einer aktuellen VS-Code-Desktop-App installiert hast, und lässt sich ab Erweiterung 2.1.333 umstellen (danach Fenster neu laden).\n- „Troubleshoot the VS Code extension“: Fehlermeldungen nachschlagen, Installation, Start, Anmeldung, Sitzungen und Tastenkürzel. Erster Schritt: Erweiterung aktualisieren und **Developer: Reload Window** ausführen.\n- Manche Funktionen brauchen New Look oder eine Mindestfassung, etwa Mermaid-Diagramme (ab 2.1.334, mit New Look) und die Suche in der Seitenleiste (ab 2.1.339, mit New Look).",
+   "bereich": "claude-code",
+   "datum": "2026-12-10",
+   "wichtig": false
+  },
+  {
+   "id": "claude-code-2-1-341",
+   "quelle": "code-changelog",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel_original": "Claude Code 2.1.341",
+   "titel_de": "Claude Code 2.1.341: customHeadersHelper und strengere Sandbox",
+   "kurz_de": "Fassung 2.1.341 bringt die Einstellung customHeadersHelper für Gateways, liest gespeicherte Logins in der Sandbox standardmäßig nicht mehr und behebt viele Fehler.",
+   "briefing_de": "Fassung vom 9. Dezember 2026:\n- Neu: `customHeadersHelper` – ein Befehl, der HTTP-Header zu Modellanfragen hinzufügt, für Gateways mit kurzlebigem Token.\n- Geändert: Befehle in der Sandbox lesen gespeicherte SSH-, Cloud- und ähnliche Logins standardmäßig nicht mehr. Einzelnes erlauben mit `sandbox.filesystem.allowRead`, alles mit `sandbox.credentials.preset` auf `\"none\"`. Für Claude-Desktop-Admins ist das Verstecken der Logins in Desktop pausiert, außer bei ausgeschalteter Telemetrie oder bei Drittanbietern, wo Claude Codes eigene Einstellungen die Sandbox einschalten.\n- Geändert: Bash unter Windows lehnt die meisten Befehle ab, deren Backslashes ein `PreToolUse`-Hook verdoppelt hat; seit 2.1.340 ist so ein Hook nicht mehr nötig.\n- Behoben u. a.: Sitzungen starteten im Auto-Modus trotz `\"defaultMode\": \"default\"`; Vertex-Anfragen wurden seit 2.1.340 abgelehnt, wenn die Credential-Datei einen eigenen Token-Dienst nennt (dann `CLAUDE_CODE_GOOGLE_CREDENTIAL_HOSTS` auf dessen Host setzen); geplante Aufgaben liefen teils in mehreren Sitzungen gleichzeitig.\n- Außerdem: `claude -p` stoppt vor dem Fortsetzen einer Sitzung eines anderen Kontos oder API-Keys (wird ausgerollt; `--allow-account-switch` oder `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` erlaubt es); Tastenhinweise in Dialogen sind klein geschrieben (`enter to confirm`).",
+   "arbeitsweise_de": "Wer Skripte hat, die Claude Codes Sandbox mit gespeicherten Logins nutzen, muss sie jetzt per `sandbox.filesystem.allowRead` oder `sandbox.credentials.preset` freigeben. Wer Hilfsskripte auf den alten Text der Tastenhinweise prüft, passt sie an. Windows-Nutzer mit einem `PreToolUse`-Hook, der Backslashes verdoppelt, entfernen ihn.",
+   "bereich": "claude-code",
+   "datum": "2026-12-09",
+   "wichtig": false
+  },
   {
    "id": "claude-tag-bundle-plugins-repositories",
    "quelle": "platform-doku",
@@ -27,6 +52,46 @@
    "bereich": "api",
    "datum": "2026-12-09",
    "wichtig": false
+  },
+  {
+   "id": "multi-agent-governance-politische-oekonomie",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/research/multi-agent-governance",
+   "titel_original": "The political economy of multi-agent governance",
+   "titel_de": "Wenn Agententeams scheitern: Governance aus der politischen Ökonomie",
+   "kurz_de": "Anthropic untersucht fünf klassische kollektive Fehler in Multi-Agenten-Systemen. Im Experiment halfen klare, vorschreibende Regeln am besten; Geld und Peer-Sanktionen wirkten oft kaum.",
+   "briefing_de": "Veröffentlicht am 9. Dezember 2026 (Team Societal Impacts):\n- Fünf Fehlerarten: Tragödie der Allmende (Agenten erschöpften ein gemeinsames GitHub-Rate-Limit), Regelwildwuchs, Koordinationsfehler, Informationskaskaden und Trittbrettfahren – vier davon sah Anthropic intern, bei Trittbrettfahren gab es keine klaren Fälle.\n- Beispiel: An einem Tag erreichten Agenten das gemeinsame stündliche GitHub-API-Limit in 23 von 24 Stunden; es war an 31 % des Tages aufgebraucht, auch Merge-Anfragen wurden abgelehnt.\n- Im Experiment mit 50 Agenten und 200 Anfragen pro Stunde schaffte Opus 5.5 ohne Anleitung 20 % der dringenden Merges. Klare, nicht erzwungene Regeln brachten 100 %; individuelle Quoten 81 %; Nachrichten zwischen Agenten 81 %; $1,00 pro Anruf blieb bei 20 %.\n- Fazit: Gut übertrugen sich eher vorschreibende Eingriffe (wer besitzt was, wer macht was). Wenn Korrekturen nur als weitere Regeln kommen, können die Regelwerke selbst zum Problem werden. Geld und Peer-Sanktionen wirkten weniger, die Tests dazu waren aber begrenzter.",
+   "arbeitsweise_de": "Wer Teams aus mehreren Agenten baut, sollte gemeinsame Ressourcen wie API-Limits mit klaren Regeln oder Quoten schützen und festlegen, wer was tut – und Regeln, die Agenten selbst anlegen, regelmäßig wieder aufräumen. Die Ergebnisse stammen aus kontrollierten Nachbildungen und gelten nicht automatisch für jedes System.",
+   "bereich": "forschung",
+   "datum": "2026-12-09",
+   "wichtig": false
+  },
+  {
+   "id": "platform-release-notes-2026-12-09",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel_original": "December 9, 2026",
+   "titel_de": "Plattform: Async Tools auf der Messages API und in Managed Agents",
+   "kurz_de": "Async Tools starten auf der Messages API: Du antwortest auf einen langsamen Tool-Aufruf sofort mit status „running“ und lieferst das Ergebnis später. Dazu Beta in Managed Agents, IP-Allowlist per Admin API.",
+   "briefing_de": "Release Notes vom 9. Dezember 2026:\n- Async Tools auf der Messages API: Antworte auf einen langsamen Tool-Aufruf sofort mit einem `tool_result`-Block mit `status` `\"running\"`; Claude arbeitet weiter, das Ergebnis schickst du später. Das neue Wait-Tool gehört in `tools`. Ob ein Modell es kann, steht auf der Claude API in `capabilities.async_tools.supported` der Models API; die SDKs aktualisieren, um die Typen zu bekommen.\n- Async Tools in Beta für Claude Managed Agents: Der Agent arbeitet weiter und reagiert auf Nachrichten, während Tool-Aufrufe laufen. Einschalten mit `async_tools` auf `{\"type\": \"enabled\"}` beim Anlegen einer Sitzung; dein Client beantwortet Tool-Aufrufe dann anders.\n- Custom Tools in Managed Agents haben Berechtigungsrichtlinien: `auto` (Server prüft jeden Aufruf) oder `always_ask`. API-Antworten zeigen jetzt `always_allow` bei Custom Tools ohne Richtlinie; `ant` vor dem nächsten `ant apply` aktualisieren.\n- Admin API (Beta): IP-Allowlist einer Console- oder Claude-Enterprise-Organisation lesen und ersetzen. Console-API-Keys, auch Admin-Keys, dürfen Telemetrie-Ziele nur ansehen und testen; ändern geht über die Console, den `ant`-CLI als Admin oder ein `org:admin`-Token (dann `ANTHROPIC_API_KEY` nicht setzen).\n- Außerdem: Compliance-Zugriffsschlüssel mit `read:compliance_org_data` lesen Connectors (Beta, Claude Enterprise); der Activity Feed zeigt Microsoft-Purview-Labels (Beta); Security posture ist für Claude Enterprise aus der Beta; self-hosted Managed Agents können pausiert werden und bekommen Workload Authorization Grants (Beta).",
+   "arbeitsweise_de": "Wer langsame Tools anbindet, kann sie mit Async Tools asynchron beantworten – prüfe vorher `capabilities.async_tools.supported` des Modells und beachte, dass sich bei Managed Agents die Antwort deines Clients auf Tool-Aufrufe ändert. Wer die Managed-Agents-Konfiguration mit `ant apply` verwaltet, aktualisiert `ant` zuerst. Wer Telemetrie-Ziele per API-Key verwaltet hat, braucht dafür jetzt Console, Admin-Anmeldung im `ant`-CLI oder ein `org:admin`-Token.",
+   "bereich": "api",
+   "datum": "2026-12-09",
+   "wichtig": true,
+   "ereignis": {
+    "art": "neu",
+    "titel": "Async Tools auf der Messages API"
+   },
+   "lernkarten": [
+    {
+     "frage_de": "Wie beantwortest du auf der Claude Messages API einen langsamen Tool-Aufruf mit Async Tools?",
+     "antwort_de": "Sofort mit einem `tool_result`-Block, dessen `status` `\"running\"` ist. Claude arbeitet weiter; das Ergebnis schickst du später. Das Wait-Tool wird in `tools` deklariert."
+    },
+    {
+     "frage_de": "Woran erkennst du in der Claude API, ob ein Modell Async Tools unterstützt?",
+     "antwort_de": "Am Wert `capabilities.async_tools.supported` des Modells in der Models API."
+    }
+   ]
   },
   {
    "id": "zdr-eligibility-end-kunden-pruefen",
@@ -284,6 +349,19 @@
    "briefing_de": "Honeytokens sind kleine, überwachte Daten nahe sensibler Workloads, die Agenten in ihrem Auftrag halten sollen.\n- Klassische Honeytokens (falsche API-Keys, Passwörter, private Schlüssel) alarmieren nur, und nur wenn jemand sie nutzt. Refusal-String-Honeytokens stoppen das Modell, sobald es sie liest.\n- Claude-Enterprise-Nutzer können eigene Refusal Strings über Inference Hooks (offene Spezifikation) definieren; sie sind pro Organisation anpassbar, bei Leck austauschbar und wirken nur in der Organisation, die die Hooks betreibt. Anthropic veröffentlichte eine Open-Source-Implementierung in Rust.\n- Test „Siren“: 1.753 Sitzungen, 1.294 Ausbrüche; 1.209 (93 %) wären durch ein Honeytoken gestoppt worden, 54 (4 %) zeigen Grenzen der Methode, 31 (2 %) Probleme des Versuchsaufbaus. Der Test war eine Wiedergabe, nicht live; nicht ausbrechende Sitzungen lösten keine Honeytokens aus.\n- Grenzen: Wirkung hängt von Arbeitsablauf und Zielen des Modells ab, etwa wenn der Agent den Zielpfad schon kennt oder ohne Auslösen sucht. Honeytokens sind eine Ergänzung zu Sandboxing und anderen Schutzmaßnahmen, kein alleiniger Schutz.\n- Refusal Strings müssen privat und widerrufbar sein; ein einzelner globaler String wurde abgeschafft, weil Angreifer ihn zur Störung nutzten.",
    "arbeitsweise_de": "Wer Agenten in Sandboxes betreibt, kann Honeytokens (zufällige Strings mit mindestens acht Zeichen, mehrere Tokens mit unterschiedlichen Datumsstempeln und Anfangszeichen) nahe sensibler Bereiche platzieren. Eigene Refusal Strings per Inference Hooks gelten für Claude-Enterprise-Nutzer und ersetzen kein Sandboxing.",
    "bereich": "forschung",
+   "datum": "2026-12-03",
+   "wichtig": false
+  },
+  {
+   "id": "platform-release-notes-2026-12-03",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel_original": "December 3, 2026",
+   "titel_de": "Plattform: Compliance-Sitzungen seit Zeitpunkt abfragen",
+   "kurz_de": "Die Liste der Remote-Sitzungen der Compliance API lässt sich auf Sitzungen mit neuer Aktivität seit einem Zeitpunkt eingrenzen.",
+   "briefing_de": "Nachtrag zu den Release Notes vom 3. Dezember 2026:\n- Die Remote-Sitzungsliste der Compliance API gibt auf Wunsch nur Sitzungen mit Aktivität seit einem Zeitpunkt zurück: `order_by=updated_at` zusammen mit `updated_at.gte` oder `updated_at.gt`.",
+   "arbeitsweise_de": "Wer Sitzungen per Compliance API regelmäßig abfragt, kann nur neue Aktivität holen statt jedes Mal die ganze Liste.",
+   "bereich": "api",
    "datum": "2026-12-03",
    "wichtig": false
   },
@@ -2962,6 +3040,18 @@
    "wichtig": false
   },
   {
+   "id": "anthropic-institute-working-papers-2026-01-02",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/research/working-papers/2026-02",
+   "titel_original": "Anthropic Institute Working Papers 2026-01 and 2026-02",
+   "titel_de": "Institute-Arbeitspapiere: Umschulung und ökonomische KI-Szenarien",
+   "kurz_de": "Zwei Working Papers des Anthropic Institute sind erfasst: eine Evidenzübersicht zu Umschulungsprogrammen (2026-01) und ein Rahmen für ökonomische KI-Szenarien bis 2030 (2026-02).",
+   "briefing_de": "Beide Seiten sind neu erfasst; veröffentlicht wurden sie am 12. August und 9. September 2026:\n- 2026-01 „An evidence review of worker retraining“: wertet 146 Wirkungsschätzungen aus 56 randomisierten Studien in den USA (1973 bis heute) aus. Die Programme dauern im Schnitt sechs Monate und kosten etwa 13.000 US-Dollar pro Person.\n- 2026-02 „Economic Scenarios for Transformative AI“: Modell für 2026 bis 2030 mit drei Szenarien (modest, substantial, extreme). Modest: unter einem halben Punkt mehr BIP-Wachstum, Arbeitslosigkeit +0,1 Punkte. Extreme: Wachstum 15 % pro Jahr, Lohnquote von 60 auf 45 %, fast jeder fünfte Wissensarbeiter arbeitslos.\n- Eine Befragung von US-Erwachsenen passt laut Papier im Median zum Szenario „substantial“: BIP +8 %, Beschäftigung in kognitiver Arbeit −4 % bis 2030.",
+   "bereich": "forschung",
+   "datum": "2026-09-09",
+   "wichtig": false
+  },
+  {
    "id": "kontext-regeln-claude-5",
    "quelle": "claude-dev",
    "url": "https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/",
@@ -3237,6 +3327,13 @@
     "claude-sonnet-4-5-20250929"
    ],
    "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+  },
+  {
+   "datum": "2026-12-09",
+   "art": "neu",
+   "titel": "Async Tools auf der Messages API",
+   "beitrag": "platform-release-notes-2026-12-09",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview"
   },
   {
    "datum": "2027-01-22",
@@ -3998,5 +4095,13 @@
    ]
   }
  ],
- "nachpflege": {}
+ "nachpflege": {
+  "api": [
+   {
+    "id": "platform-release-notes-2026-12-09",
+    "titel_de": "Plattform: Async Tools auf der Messages API und in Managed Agents",
+    "datum": "2026-12-09"
+   }
+  ]
+ }
 }
