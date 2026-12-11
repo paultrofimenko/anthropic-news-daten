@@ -1,8 +1,33 @@
 {
  "version": 1,
- "erzeugt": "2026-12-10T18:18:10.187Z",
- "anzahl": 222,
+ "erzeugt": "2026-12-11T10:56:14.647Z",
+ "anzahl": 227,
  "beitraege": [
+  {
+   "id": "claude-code-2-1-345",
+   "quelle": "code-changelog",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel_original": "Claude Code 2.1.345",
+   "titel_de": "Claude Code 2.1.345: Workflows fortsetzen, neue Managed-Einstellungen",
+   "kurz_de": "Fassung 2.1.345: gescheiterte oder gestoppte Workflows lassen sich mit `p` in `/workflows` fortsetzen, Modellwechsel bei Kryptoanalyse-Anfragen, neue Managed-Einstellungen und viele Fixes.",
+   "briefing_de": "Neu in Fassung 2.1.345:\n- Workflows fortsetzen: In `/workflows` mit `p` einen gescheiterten oder gestoppten Workflow wieder aufnehmen; bereits fertige Agents laufen nicht erneut.\n- Automatischer Modellwechsel bei Nachrichten, die Safeguards als Kryptoanalyse markieren: Fable 5.2 wechselt zu Fable 5.1, Opus 5.5 zu Opus 5.\n- Managed Settings: `permissions.webFetchAllowRulesSkipAsk` (erlaubte Seiten werden ohne Nachfrage abgerufen, auch wenn eine Regel sonst für alle anderen fragt) und `sandbox.allowManagedExcludedCommandsOnly` (nur Admins dürfen Befehle von der Sandbox ausnehmen).\n- `/login` kennt Workforce Identity (Vertex AI) und Microsoft Entra ID (Foundry) für Organisationen, die in Anthropics Enterprise Admin Console verwaltet werden; das ersetzt gcloud oder az. Hooks bekommen `model` und `context_window.context_window_size`; OpenTelemetry kennt `canonical_model`, Kosten und Kontextgröße je Anfrage.\n- Viele Fixes, u. a. zu MCP-Servern, Plugins, `/model` auf Bedrock, Vertex und Foundry, Subagents und Worktrees; Änderungen an Plan-Modus, Fragen von Claude und Auto-Memory.",
+   "arbeitsweise_de": "Wer Claude Code über Managed Settings für ein Team verwaltet, kann die beiden neuen Einstellungen nutzen. Wer Hooks oder OpenTelemetry auswertet, hat neue Felder zur Verfügung. Wer sich bisher über gcloud oder az anmeldet und in einer Enterprise Admin Console verwaltet wird, kann stattdessen `/login` nutzen.",
+   "bereich": "claude-code",
+   "datum": "2026-12-11",
+   "wichtig": false
+  },
+  {
+   "id": "beschleunigung-ki-faehigkeiten-working-paper",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+   "titel_original": "Understanding the acceleration in AI capabilities",
+   "titel_de": "Working Paper: Beschleunigt sich der KI-Fortschritt durch Selbstverbesserung?",
+   "kurz_de": "Ein Working Paper des Anthropic Institute (2026-04) modelliert rekursive Selbstverbesserung: Ohne bremsende Maßnahmen liegt der AECI bis Ende 2028 in 69 % der Szenarien über 300 (heute rund 186).",
+   "briefing_de": "Veröffentlicht am 10. Dezember 2026 (Working Paper 2026-04, Jones, Hermle, Jones, Korinek, Tonetti, McCrory); die Ansichten sind die der Autoren, nicht die von Anthropic oder dem Institute:\n- Das Modell hat vier Kanäle: Forschungsinputs (Personal, Compute), „Ideen werden schwerer zu finden“, Automatisierung und „Weak Links“ (schwächste Forschungsaufgabe, z. B. „research taste“).\n- Maß ist der Anthropic Epoch Capabilities Index (AECI), heute rund 186. Neueste Schätzungen: KI könnte Anthropics Fähigkeitsfortschritt schon verdoppeln.\n- Ohne Maßnahmen zur Bremsung liegt der AECI Ende 2028 in 69 % der betrachteten Fälle über 300; in der Mehrheit der 219 Szenarien beschleunigt sich der Fortschritt gegenüber 2026.\n- Grenzen laut Autoren: AECI mischt Benchmarks, Fortschritt bei Coding und Mathe muss sich nicht übertragen, und Intelligenz ist nicht BIP – Experimente und Zulassungen bleiben Engpässe.\n- Ihre subjektive Einschätzung: Ohne weitere Bremsmaßnahmen sei es besser als 50:50, dass KI Ende 2028 bei den meisten kognitiven Aufgaben weit besser als die besten Menschen ist.",
+   "bereich": "forschung",
+   "datum": "2026-12-10",
+   "wichtig": false
+  },
   {
    "id": "claude-code-doku-vs-code-sammlung",
    "quelle": "code-doku",
@@ -16,6 +41,19 @@
    "wichtig": false
   },
   {
+   "id": "platform-doku-projekt-tags-sammlung",
+   "quelle": "platform-doku",
+   "url": "https://platform.claude.com/docs/en/manage-claude/project-tags",
+   "titel_original": "Classify Claude Enterprise usage and cost with project tags",
+   "titel_de": "Plattform-Doku: Projekt-Tags für Nutzung und Kosten (Admin API)",
+   "kurz_de": "Neue Doku-Seiten erklären Projekt-Tags: Mit der Admin API (Beta) setzt du Kostenstellen-Codes auf claude.ai-Projekte, und Berichte gruppieren Nutzung und Kosten danach.",
+   "briefing_de": "Neu in der Platform-Doku (Beta, für berechtigte Claude-Enterprise-Organisationen), samt API-Referenz zu Tag-Keys, Werten und Projekt-Tags:\n- Ein Projekt-Tag besteht aus Tag-Key (z. B. `cost_code`) und Wert (z. B. `CC-4410`). Nutzung zählt für den Wert, den das Projekt zum Zeitpunkt hatte. Ein Tag zählt erst ab dem Setzen. Nicht für Claude-Console-Organisationen: dort gibt es die Usage and Cost Analytics API.\n- Voraussetzungen: ein Tag-Key (legt ein Organisations-Owner in claude.ai an), ein Enterprise-Admin-API-Key mit Scopes `read:project_tags`/`write:project_tags` (Scopes lassen sich nachträglich nicht ergänzen) und der Beta-Header `ce-project-tags-2026-10-09`.\n- Limits: 64 aktive Tag-Keys, 16 Tags je Projekt, 64 Tag-Keys je Anfrage, 250.000 aktive Werte je Liste; Werte haben 1–256 Zeichen. Ein Tag entfernst du, indem du seinen Tag-Key auf `null` setzt.\n- Tag-Keys anlegen, archivieren, auf „Any value“ umstellen oder als Pflicht markieren geht nur in claude.ai. Änderungen erreichen Berichte nach einigen Stunden, meist korrigiert sich der Stand binnen 1–2 Tagen. Eine Seite zur Fehlersuche und eine zu Projekt-IDs gehören dazu.\n- Ein Admin-API-Key ist weiter gefasst als eine Person: Er setzt auch Tags auf private Projekte (ausgenommen z. B. per Trusted Devices geschützte Projekte, die einen `404` liefern).",
+   "arbeitsweise_de": "Wer Spend per Kostenstelle auswerten will, legt zuerst Tag-Keys in claude.ai an und setzt die Tags per Admin API, bevor in einem Projekt gearbeitet wird. Den Admin-API-Key mit Projekt-Tag-Scopes trennst du vom Compliance-Scope `read:compliance_user_data`. Gilt nur für Claude-Enterprise-Organisationen.",
+   "bereich": "api",
+   "datum": "2026-12-10",
+   "wichtig": false
+  },
+  {
    "id": "platform-doku-security-posture-ip-allowlist-sammlung",
    "quelle": "platform-doku",
    "url": "https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/roles",
@@ -24,6 +62,31 @@
    "kurz_de": "Die Platform-Doku hat 78 neue Seiten, u. a. zur Security-posture-Seite (Rollen, abgelehnte Speicherungen), zur IP-Allowlist-API und zu Managed Agents auf Bedrock.",
    "briefing_de": "Neu in der Platform-Doku sind u. a. diese Bereiche:\n- Security posture (Compliance): Seiten zu Rollen und zu abgelehnten Speicherungen („Refused saves“) der Security-posture-Seite in claude.ai.\n- Rollen: Mit der Zeile „Security posture“ kann eine benutzerdefinierte Rolle Zugriff auf die Seite geben (Can view: nur ansehen; Can manage: bestätigen und löschen, aber die Seite nicht aus- und einschalten; Owner access: alles). Die Zeile gibt es nicht in Organisationen mit einem HIPAA-ready-Enterprise-Plan.\n- API-Referenz: neue Seiten zur IP-Allowlist der Organisation (Beta) und zu Agents auf Bedrock.\n- Insgesamt 78 neue Einträge; hier sind nur die oben genannten Beispiele erfasst.",
    "bereich": "api",
+   "datum": "2026-12-10",
+   "wichtig": false
+  },
+  {
+   "id": "platform-release-notes-2026-12-10",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel_original": "December 10, 2026",
+   "titel_de": "Plattform: Admin API für Projekt-Tags, Spans für Message Batches",
+   "kurz_de": "Mit der Admin API (Beta) verwaltest du Projekt-Tags, die Nutzung und Kosten deiner Claude-Enterprise-Organisation klassifizieren. Die API sendet nun auch Spans für Message Batches.",
+   "briefing_de": "Release Notes vom 10. Dezember 2026:\n- Admin API für Projekt-Tags (Beta): Tag-Keys auflisten, Werte zur Liste eines Tag-Keys hinzufügen und die Tags von claude.ai-Projekten aus eigenen Systemen setzen. Die Tags klassifizieren Nutzung und Kosten deiner Claude-Enterprise-Organisation.\n- Für die Requests in einem Message Batch sendet die API beim Verarbeiten `anthropic.messages.create`-Spans. Ein großer Batch kann viele Spans senden; mit „Full content“ enthalten sie Prompts und Antworten der Requests.\n- Abschalten für einen Batch: die Create-Anfrage mit einem `traceparent`-Header senden, dessen Sampled-Flag aus ist.",
+   "arbeitsweise_de": "Wer OpenTelemetry mit Full content nutzt und Message Batches verarbeitet, sollte wissen, dass dabei viele Spans mit Prompts und Antworten anfallen können; für einzelne Batches lässt sich das per `traceparent`-Header mit ausgeschaltetem Sampled-Flag abstellen. Die Projekt-Tags betreffen nur Claude-Enterprise-Organisationen.",
+   "bereich": "api",
+   "datum": "2026-12-10",
+   "wichtig": false
+  },
+  {
+   "id": "risk-report-update-dezember-2026",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "titel_original": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "titel_de": "Risk-Report-Update: Alignment-Risiko „low“, KI-F&E-Risiko „uncertain“",
+   "kurz_de": "Anthropic aktualisiert den Risk Report vom August: Das Misalignment-Risiko stuft es weiter als „low“ ein, aber höher als im August; das Risiko durch automatisierte KI-F&E gilt nun als „uncertain“.",
+   "briefing_de": "Veröffentlicht am 10. Dezember 2026:\n- Alignment: Das katastrophale Risiko durch Misalignment ist „low“, aber gestiegen. Im August war die Evidenz „very low“, vorsorglich wurde „low“ vergeben. Grund ist kein interner Vorfall, sondern dass das beste aktuelle Modell („Model 7“) deutlich fähiger ist als die Modelle des Augustberichts, was Einschätzungen schwerer macht.\n- Automatisierte KI-F&E: statt „low“ nun „uncertain“ – man kann nicht mehr sicher sagen, dass das Risiko niedrig ist; „medium“ oder „high“ wäre aber übertrieben. Zentraler Grund ist Sicherheit: Kein Entwickler von Frontier-Modellen habe starke genug Maßnahmen gegen die raffiniertesten Angreifer.\n- Modelle bauen ihre Nachfolger noch nicht vollständig von Grund auf, aber teils schon Verbesserungen, die direkt in Produktion gehen.\n- Maßnahmen: Das Pretraining des nächsten Frontier-Modells ist bis Januar verschoben (länger, falls der Fortschritt nicht reicht); kleinere F&E, Experimente und Post-Training laufen weiter. Getestet wird eine 14-tägige Wartezeit, bevor neue Frontier-Modelle für Fähigkeitsforschung genutzt werden. Dazu Risikobewertungen vor RL und interner Nutzung von Model 7, stark abgesicherte Rechencluster für Modellgewichte und Aufräumen der RL-Umgebungen.\n- Der nächste vollständige Risk Report soll in den kommenden Monaten erscheinen.",
+   "bereich": "richtlinien",
    "datum": "2026-12-10",
    "wichtig": false
   },
