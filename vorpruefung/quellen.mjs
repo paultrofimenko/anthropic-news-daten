@@ -8,6 +8,8 @@ export const QUELLEN = [
   { id: 'claude-dev-rss', art: 'rss', url: 'https://claude.dev/rss.xml', name: 'claude.dev', gruppe: 'claude-dev' },
   { id: 'claude-dev', art: 'sitemap', url: 'https://claude.dev/sitemap.xml', name: 'claude.dev', gruppe: 'claude-dev' },
   { id: 'code-changelog', art: 'changelog', url: 'https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md', name: 'Claude Code Changelog', seite: 'https://code.claude.com/docs/en/changelog' },
+  // Änderungsprotokoll der Claude-Apps (Duet, Artefakte, Tag, Admin), seit 11.12.2026. Einzelseiten nur HTML.
+  { id: 'claude-changelog', art: 'rss', url: 'https://claude.com/changelog/rss.xml', name: 'Claude-Changelog (claude.com)' },
   { id: 'platform-release-notes', art: 'tage', url: 'https://platform.claude.com/docs/en/release-notes/overview.md', name: 'Claude Platform Release Notes', seite: 'https://platform.claude.com/docs/en/release-notes/overview' },
   // muss: Text, der in der echten Seite steht – sonst ist es eine Wartungs- oder Fehlerseite.
   { id: 'modelle', art: 'inhalt', url: 'https://platform.claude.com/docs/en/about-claude/models/overview.md', name: 'Modellübersicht', seite: 'https://platform.claude.com/docs/en/models/overview', wichtig: true, muss: 'Models overview' },

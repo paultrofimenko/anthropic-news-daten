@@ -22,6 +22,11 @@ Die GitHub Action „Vorprüfung“ hat Neues gefunden und dich gestartet.
 ## 2. Je Art der Meldung
 - `art: "neu"` mit Adresse (anthropic.com, claude.dev, Doku): **die Seite selbst lesen**. Bei Doku-Seiten
   gibt es fast immer eine Markdown-Fassung: an die Adresse `.md` anhängen.
+- `quelle: "claude-changelog"` (Änderungsprotokoll der Claude-Apps auf claude.com/changelog): die Seite unter `url`
+  selbst lesen (nur HTML, keine `.md`-Fassung). Viele Einträge dort melden dasselbe wie der Claude-Code-Changelog oder
+  die Platform Release Notes. Darum erst in `daten/beitraege/` nachsehen (Beiträge der letzten 14 Tage): Gibt es schon
+  einen Beitrag zur selben Neuigkeit, keinen zweiten schreiben – nur, wenn die claude.com-Seite Wichtiges ergänzt, den
+  bestehenden Beitrag erweitern (gleiche id, `url` bleibt). Bereich meist `produkte`, bei Claude Code `claude-code`.
 - `art: "neu"` mit `zeilen` (neue Claude-Code-Fassung, neuer Release-Notes-Tag): die Zeilen sind der
   Inhalt. Verlinkte Seiten nur lesen, wenn eine Zeile sonst unverständlich bleibt.
 - `art: "ergaenzt"`: Nachtrag unter einem bekannten Tag oder einer Fassung. Gibt es schon einen Beitrag
@@ -56,7 +61,7 @@ Die GitHub Action „Vorprüfung“ hat Neues gefunden und dich gestartet.
 ```
 - `id`: klein, a–z, 0–9, Bindestrich; sprechend und stabil (gleicher Inhalt → gleiche id).
 - `quelle`: die `quelle` aus der Meldung (`anthropic`, `claude-dev`, `claude-dev-rss`, `code-changelog`,
-  `platform-release-notes`, `modelle`, `abschaltungen`, `code-doku`, `platform-doku`).
+  `platform-release-notes`, `claude-changelog`, `modelle`, `abschaltungen`, `code-doku`, `platform-doku`).
 - `url`: nur offizielle Seiten (anthropic.com samt Unterseiten, claude.dev, claude.com, claude.ai,
   platform.claude.com, code.claude.com, docs.claude.com, support.claude.com, github.com/anthropics).
   Auch Links im Text nur dorthin.

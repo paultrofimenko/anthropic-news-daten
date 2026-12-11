@@ -1,0 +1,248 @@
+{
+ "zeit": "2026-12-11T13:13:22.211Z",
+ "neu": [
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files",
+   "titel": "Inference hooks can now check uploaded files",
+   "datum": "Fri, 04 Dec 2026 16:27:00 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/manage-claude-platform-with-terraform",
+   "titel": "Manage the Claude Platform with Terraform",
+   "datum": "Sat, 05 Dec 2026 02:30:04 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/claude-tag-read-only-github-access",
+   "titel": "Claude Tag now supports read-only GitHub access",
+   "datum": "Tue, 08 Dec 2026 00:40:41 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "titel": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+   "datum": "Tue, 08 Dec 2026 16:41:49 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/intuit-quickbooks-in-claude",
+   "titel": "Intuit QuickBooks in Claude is now available",
+   "datum": "Tue, 08 Dec 2026 17:10:21 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available",
+   "titel": "Claude Tag in Slack is now generally available",
+   "datum": "Tue, 08 Dec 2026 18:11:42 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/plugins-page-on-enterprise-plans",
+   "titel": "The Plugins page is now available on Enterprise plans",
+   "datum": "Tue, 08 Dec 2026 18:26:42 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/security-center-is-generally-available",
+   "titel": "Security Center is now generally available",
+   "datum": "Wed, 09 Dec 2026 12:00:00 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
+   "titel": "Microsoft 365 connector write tools turning on by default",
+   "datum": "Wed, 09 Dec 2026 12:00:00 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/unified-claude-works-with-cmek",
+   "titel": "Unified Claude now works with your own encryption keys",
+   "datum": "Wed, 09 Dec 2026 12:00:00 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/async-tools-keep-claude-working",
+   "titel": "Async tools let Claude keep working while tools run",
+   "datum": "Wed, 09 Dec 2026 12:00:00 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/centralized-management-is-generally-available",
+   "titel": "Centralized management is now generally available",
+   "datum": "Wed, 09 Dec 2026 15:57:08 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/explore-is-now-in-beta",
+   "titel": "Explore is now in beta",
+   "datum": "Wed, 09 Dec 2026 18:01:03 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/ip-allowlist-api-beta",
+   "titel": "IP Allowlist API is now available in beta",
+   "datum": "Wed, 09 Dec 2026 20:11:58 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/admins-can-now-audit-connectors",
+   "titel": "Manage connector requests through the APIs",
+   "datum": "Thu, 10 Dec 2026 05:25:25 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/workload-authorization-grant-beta",
+   "titel": "Workload Authorization Grant is now available in beta",
+   "datum": "Thu, 10 Dec 2026 12:43:19 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/add-connectors-from-your-terminal",
+   "titel": "Add connectors from your terminal",
+   "datum": "Thu, 10 Dec 2026 15:10:35 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/compliance-api-sensitivity-labels-beta",
+   "titel": "Compliance API now shows Microsoft Purview sensitivity labels in beta",
+   "datum": "Thu, 10 Dec 2026 15:39:11 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta",
+   "titel": "Cowork usage tags are now in beta on third-party clouds",
+   "datum": "Thu, 10 Dec 2026 15:41:55 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/vs-code-new-look",
+   "titel": "New Look is now available in Claude Code for VS Code",
+   "datum": "Thu, 10 Dec 2026 15:48:49 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/ask-claude-inside-artifacts-beta",
+   "titel": "Ask Claude from inside an artifact, now in beta",
+   "datum": "Thu, 10 Dec 2026 16:08:45 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/local-folders-in-cloud-sessions",
+   "titel": "Local tools are now available in Claude Code cloud sessions",
+   "datum": "Thu, 10 Dec 2026 17:09:39 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/github-org-link-limits",
+   "titel": "Owners can now limit linked GitHub accounts in Claude Code on the web",
+   "datum": "Thu, 10 Dec 2026 17:12:24 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/lock-effort-level",
+   "titel": "Admins can now lock effort level in Claude Code",
+   "datum": "Thu, 10 Dec 2026 17:12:32 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/code-review-follows-review-md",
+   "titel": "Local code reviews in Claude Code now follow REVIEW.md",
+   "datum": "Thu, 10 Dec 2026 17:18:55 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud",
+   "titel": "Claude Mythos 5.2 is now available in AWS GovCloud (US)",
+   "datum": "Thu, 10 Dec 2026 17:25:42 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+   "titel": "Claude Duet is out of research preview",
+   "datum": "Thu, 10 Dec 2026 18:47:29 GMT"
+  }
+ ]
+}
