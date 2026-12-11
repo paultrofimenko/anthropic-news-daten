@@ -1,0 +1,12 @@
+{
+  "id": "beschleunigung-ki-faehigkeiten-working-paper",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+  "titel_original": "Understanding the acceleration in AI capabilities",
+  "titel_de": "Working Paper: Beschleunigt sich der KI-Fortschritt durch Selbstverbesserung?",
+  "kurz_de": "Ein Working Paper des Anthropic Institute (2026-04) modelliert rekursive Selbstverbesserung: Ohne bremsende Maßnahmen liegt der AECI bis Ende 2028 in 69 % der Szenarien über 300 (heute rund 186).",
+  "briefing_de": "Veröffentlicht am 10. Dezember 2026 (Working Paper 2026-04, Jones, Hermle, Jones, Korinek, Tonetti, McCrory); die Ansichten sind die der Autoren, nicht die von Anthropic oder dem Institute:\n- Das Modell hat vier Kanäle: Forschungsinputs (Personal, Compute), „Ideen werden schwerer zu finden“, Automatisierung und „Weak Links“ (schwächste Forschungsaufgabe, z. B. „research taste“).\n- Maß ist der Anthropic Epoch Capabilities Index (AECI), heute rund 186. Neueste Schätzungen: KI könnte Anthropics Fähigkeitsfortschritt schon verdoppeln.\n- Ohne Maßnahmen zur Bremsung liegt der AECI Ende 2028 in 69 % der betrachteten Fälle über 300; in der Mehrheit der 219 Szenarien beschleunigt sich der Fortschritt gegenüber 2026.\n- Grenzen laut Autoren: AECI mischt Benchmarks, Fortschritt bei Coding und Mathe muss sich nicht übertragen, und Intelligenz ist nicht BIP – Experimente und Zulassungen bleiben Engpässe.\n- Ihre subjektive Einschätzung: Ohne weitere Bremsmaßnahmen sei es besser als 50:50, dass KI Ende 2028 bei den meisten kognitiven Aufgaben weit besser als die besten Menschen ist.",
+  "bereich": "forschung",
+  "datum": "2026-12-10",
+  "wichtig": false
+}

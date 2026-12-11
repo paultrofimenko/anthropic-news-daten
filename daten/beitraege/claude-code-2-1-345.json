@@ -1,0 +1,13 @@
+{
+  "id": "claude-code-2-1-345",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.345",
+  "titel_de": "Claude Code 2.1.345: Workflows fortsetzen, neue Managed-Einstellungen",
+  "kurz_de": "Fassung 2.1.345: gescheiterte oder gestoppte Workflows lassen sich mit `p` in `/workflows` fortsetzen, Modellwechsel bei Kryptoanalyse-Anfragen, neue Managed-Einstellungen und viele Fixes.",
+  "briefing_de": "Neu in Fassung 2.1.345:\n- Workflows fortsetzen: In `/workflows` mit `p` einen gescheiterten oder gestoppten Workflow wieder aufnehmen; bereits fertige Agents laufen nicht erneut.\n- Automatischer Modellwechsel bei Nachrichten, die Safeguards als Kryptoanalyse markieren: Fable 5.2 wechselt zu Fable 5.1, Opus 5.5 zu Opus 5.\n- Managed Settings: `permissions.webFetchAllowRulesSkipAsk` (erlaubte Seiten werden ohne Nachfrage abgerufen, auch wenn eine Regel sonst für alle anderen fragt) und `sandbox.allowManagedExcludedCommandsOnly` (nur Admins dürfen Befehle von der Sandbox ausnehmen).\n- `/login` kennt Workforce Identity (Vertex AI) und Microsoft Entra ID (Foundry) für Organisationen, die in Anthropics Enterprise Admin Console verwaltet werden; das ersetzt gcloud oder az. Hooks bekommen `model` und `context_window.context_window_size`; OpenTelemetry kennt `canonical_model`, Kosten und Kontextgröße je Anfrage.\n- Viele Fixes, u. a. zu MCP-Servern, Plugins, `/model` auf Bedrock, Vertex und Foundry, Subagents und Worktrees; Änderungen an Plan-Modus, Fragen von Claude und Auto-Memory.",
+  "arbeitsweise_de": "Wer Claude Code über Managed Settings für ein Team verwaltet, kann die beiden neuen Einstellungen nutzen. Wer Hooks oder OpenTelemetry auswertet, hat neue Felder zur Verfügung. Wer sich bisher über gcloud oder az anmeldet und in einer Enterprise Admin Console verwaltet wird, kann stattdessen `/login` nutzen.",
+  "bereich": "claude-code",
+  "datum": "2026-12-11",
+  "wichtig": false
+}

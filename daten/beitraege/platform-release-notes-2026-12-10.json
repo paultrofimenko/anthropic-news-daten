@@ -1,0 +1,13 @@
+{
+  "id": "platform-release-notes-2026-12-10",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "titel_original": "December 10, 2026",
+  "titel_de": "Plattform: Admin API für Projekt-Tags, Spans für Message Batches",
+  "kurz_de": "Mit der Admin API (Beta) verwaltest du Projekt-Tags, die Nutzung und Kosten deiner Claude-Enterprise-Organisation klassifizieren. Die API sendet nun auch Spans für Message Batches.",
+  "briefing_de": "Release Notes vom 10. Dezember 2026:\n- Admin API für Projekt-Tags (Beta): Tag-Keys auflisten, Werte zur Liste eines Tag-Keys hinzufügen und die Tags von claude.ai-Projekten aus eigenen Systemen setzen. Die Tags klassifizieren Nutzung und Kosten deiner Claude-Enterprise-Organisation.\n- Für die Requests in einem Message Batch sendet die API beim Verarbeiten `anthropic.messages.create`-Spans. Ein großer Batch kann viele Spans senden; mit „Full content“ enthalten sie Prompts und Antworten der Requests.\n- Abschalten für einen Batch: die Create-Anfrage mit einem `traceparent`-Header senden, dessen Sampled-Flag aus ist.",
+  "arbeitsweise_de": "Wer OpenTelemetry mit Full content nutzt und Message Batches verarbeitet, sollte wissen, dass dabei viele Spans mit Prompts und Antworten anfallen können; für einzelne Batches lässt sich das per `traceparent`-Header mit ausgeschaltetem Sampled-Flag abstellen. Die Projekt-Tags betreffen nur Claude-Enterprise-Organisationen.",
+  "bereich": "api",
+  "datum": "2026-12-10",
+  "wichtig": false
+}

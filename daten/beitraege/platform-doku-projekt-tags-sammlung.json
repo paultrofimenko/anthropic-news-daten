@@ -1,0 +1,13 @@
+{
+  "id": "platform-doku-projekt-tags-sammlung",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/manage-claude/project-tags",
+  "titel_original": "Classify Claude Enterprise usage and cost with project tags",
+  "titel_de": "Plattform-Doku: Projekt-Tags für Nutzung und Kosten (Admin API)",
+  "kurz_de": "Neue Doku-Seiten erklären Projekt-Tags: Mit der Admin API (Beta) setzt du Kostenstellen-Codes auf claude.ai-Projekte, und Berichte gruppieren Nutzung und Kosten danach.",
+  "briefing_de": "Neu in der Platform-Doku (Beta, für berechtigte Claude-Enterprise-Organisationen), samt API-Referenz zu Tag-Keys, Werten und Projekt-Tags:\n- Ein Projekt-Tag besteht aus Tag-Key (z. B. `cost_code`) und Wert (z. B. `CC-4410`). Nutzung zählt für den Wert, den das Projekt zum Zeitpunkt hatte. Ein Tag zählt erst ab dem Setzen. Nicht für Claude-Console-Organisationen: dort gibt es die Usage and Cost Analytics API.\n- Voraussetzungen: ein Tag-Key (legt ein Organisations-Owner in claude.ai an), ein Enterprise-Admin-API-Key mit Scopes `read:project_tags`/`write:project_tags` (Scopes lassen sich nachträglich nicht ergänzen) und der Beta-Header `ce-project-tags-2026-10-09`.\n- Limits: 64 aktive Tag-Keys, 16 Tags je Projekt, 64 Tag-Keys je Anfrage, 250.000 aktive Werte je Liste; Werte haben 1–256 Zeichen. Ein Tag entfernst du, indem du seinen Tag-Key auf `null` setzt.\n- Tag-Keys anlegen, archivieren, auf „Any value“ umstellen oder als Pflicht markieren geht nur in claude.ai. Änderungen erreichen Berichte nach einigen Stunden, meist korrigiert sich der Stand binnen 1–2 Tagen. Eine Seite zur Fehlersuche und eine zu Projekt-IDs gehören dazu.\n- Ein Admin-API-Key ist weiter gefasst als eine Person: Er setzt auch Tags auf private Projekte (ausgenommen z. B. per Trusted Devices geschützte Projekte, die einen `404` liefern).",
+  "arbeitsweise_de": "Wer Spend per Kostenstelle auswerten will, legt zuerst Tag-Keys in claude.ai an und setzt die Tags per Admin API, bevor in einem Projekt gearbeitet wird. Den Admin-API-Key mit Projekt-Tag-Scopes trennst du vom Compliance-Scope `read:compliance_user_data`. Gilt nur für Claude-Enterprise-Organisationen.",
+  "bereich": "api",
+  "datum": "2026-12-10",
+  "wichtig": false
+}

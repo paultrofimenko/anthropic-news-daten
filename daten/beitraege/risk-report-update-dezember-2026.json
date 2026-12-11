@@ -1,0 +1,12 @@
+{
+  "id": "risk-report-update-dezember-2026",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/news/risk-report-updates",
+  "titel_original": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+  "titel_de": "Risk-Report-Update: Alignment-Risiko „low“, KI-F&E-Risiko „uncertain“",
+  "kurz_de": "Anthropic aktualisiert den Risk Report vom August: Das Misalignment-Risiko stuft es weiter als „low“ ein, aber höher als im August; das Risiko durch automatisierte KI-F&E gilt nun als „uncertain“.",
+  "briefing_de": "Veröffentlicht am 10. Dezember 2026:\n- Alignment: Das katastrophale Risiko durch Misalignment ist „low“, aber gestiegen. Im August war die Evidenz „very low“, vorsorglich wurde „low“ vergeben. Grund ist kein interner Vorfall, sondern dass das beste aktuelle Modell („Model 7“) deutlich fähiger ist als die Modelle des Augustberichts, was Einschätzungen schwerer macht.\n- Automatisierte KI-F&E: statt „low“ nun „uncertain“ – man kann nicht mehr sicher sagen, dass das Risiko niedrig ist; „medium“ oder „high“ wäre aber übertrieben. Zentraler Grund ist Sicherheit: Kein Entwickler von Frontier-Modellen habe starke genug Maßnahmen gegen die raffiniertesten Angreifer.\n- Modelle bauen ihre Nachfolger noch nicht vollständig von Grund auf, aber teils schon Verbesserungen, die direkt in Produktion gehen.\n- Maßnahmen: Das Pretraining des nächsten Frontier-Modells ist bis Januar verschoben (länger, falls der Fortschritt nicht reicht); kleinere F&E, Experimente und Post-Training laufen weiter. Getestet wird eine 14-tägige Wartezeit, bevor neue Frontier-Modelle für Fähigkeitsforschung genutzt werden. Dazu Risikobewertungen vor RL und interner Nutzung von Model 7, stark abgesicherte Rechencluster für Modellgewichte und Aufräumen der RL-Umgebungen.\n- Der nächste vollständige Risk Report soll in den kommenden Monaten erscheinen.",
+  "bereich": "richtlinien",
+  "datum": "2026-12-10",
+  "wichtig": false
+}
