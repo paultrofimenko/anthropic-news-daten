@@ -1,0 +1,14 @@
+{
+ "zeit": "2026-12-12T22:14:46.355Z",
+ "neu": [
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/dispatch-is-now-retired",
+   "titel": "Dispatch in Claude Cowork is now retired",
+   "datum": "Fri, 11 Dec 2026 12:00:00 GMT"
+  }
+ ]
+}
