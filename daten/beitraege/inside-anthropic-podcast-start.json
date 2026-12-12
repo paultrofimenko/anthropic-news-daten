@@ -1,0 +1,16 @@
+{
+  "id": "inside-anthropic-podcast-start",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/podcast",
+  "titel_original": "Inside Anthropic",
+  "titel_de": "Neuer Podcast „Inside Anthropic“ mit zwei ersten Folgen",
+  "kurz_de": "Anthropic startet den Podcast „Inside Anthropic“. Folge 1 zeigt den Onboarding-Vortrag von Mitgründer Jack Clark, Folge 2 fragt, ob KI ein Jahrhundert Wissenschaft in ein Jahrzehnt pressen kann.",
+  "briefing_de": "Der Podcast stellt Menschen vor, die bei Anthropic KI erforschen und bauen, und teilt Entdeckungen und Debatten.\n- Leitfragen laut Seite: Wie kann KI unser Leben verbessern, wie könnte sie schiefgehen, und wie baut man sie sicher?\n- Folge 1 („Welcome to Anthropic“): Neue Mitarbeitende hören im Onboarding von Mitgründer Jack Clark, „Anthropic is not a normal company“.\n- Folge 2 („What could AI help us discover?“): Wissenschaftler, die ein Jahrhundert Fortschritt in ein Jahrzehnt verdichten wollen, und die Geschichte hinter einem ihrer ersten Funde.",
+  "bereich": "news",
+  "datum": "2026-12-11",
+  "wichtig": false,
+  "ereignis": {
+    "art": "neu",
+    "titel": "Podcast „Inside Anthropic“ startet"
+  }
+}

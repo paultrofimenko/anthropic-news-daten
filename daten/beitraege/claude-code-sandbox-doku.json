@@ -1,0 +1,12 @@
+{
+  "id": "claude-code-sandbox-doku",
+  "quelle": "code-doku",
+  "url": "https://code.claude.com/docs/en/sandbox-setup",
+  "titel_original": "Bash sandboxing: setup, reference, admin config, troubleshooting",
+  "titel_de": "Claude Code: Bash-Sandboxing bekommt vier eigene Doku-Seiten",
+  "kurz_de": "Neue Doku-Seiten zum Bash-Sandboxing in Claude Code: Einrichtung, Referenz, Admin-Konfiguration per Managed Settings und Fehlersuche.",
+  "briefing_de": "Vier neue Seiten, jeweils unter code.claude.com/docs/en/:\n- sandbox-setup: Sandbox-Modus wählen („regular permissions“ oder „auto-allow“), einschalten, testen, erreichbare Ordner, Hosts und Zugangsdaten ändern. Linux und WSL2 brauchen bubblewrap und socat; macOS braucht nichts; unter Windows läuft es über WSL2.\n- sandbox-reference: Standardzugriff (Netzwerk nur auf der anfangs leeren Allowlist), was außerhalb des Sandbox läuft (Read, Edit, Write, WebFetch, WebSearch, Hooks, lokale MCP-Server, Plugin-LSP-Server, ausgeschlossene und unsandboxed wiederholte Befehle) und Settings-Dateien.\n- sandbox-admin-config: Sandboxing per Managed Settings verlangen und festlegen, was Entwickler ändern dürfen.\n- sandbox-troubleshooting: Fehler bei blockierten Hosts, Git und Programmen sowie Start- und /sandbox-Fehler.\n- Laut Doku ist Bash-Sandboxing keine Sicherheitsgrenze.",
+  "bereich": "claude-code",
+  "datum": "2026-12-11",
+  "wichtig": false
+}

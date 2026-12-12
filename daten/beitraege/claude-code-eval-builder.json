@@ -1,0 +1,12 @@
+{
+  "id": "claude-code-eval-builder",
+  "quelle": "code-doku",
+  "url": "https://code.claude.com/docs/en/eval-builder",
+  "titel_original": "Test and tune code review with /eval-builder",
+  "titel_de": "/eval-builder testet, welche alten Bugs /code-review findet",
+  "kurz_de": "Neuer Befehl /eval-builder (öffentliche Beta, ab Claude Code v2.1.346): prüft, welche früheren Bugs eines Repos /code-review übersieht, und hilft, REVIEW.md-Regeln zu schreiben. Testet auch Claude-Approvals-Klassifikatoren.",
+  "briefing_de": "/eval-builder baut aus der Git-Historie einen Test für /code-review.\n- Ablauf: Claude findet Pull Requests, die einen später behobenen Bug einführten; /code-review prüft jeden im damaligen Stand; für verpasste Bugs ergänzt du eine Regel in REVIEW.md und testest erneut.\n- Nutzen: /code-review auf eigenem Code bewerten, herausfinden, warum ein Bug durchrutschte, und eine Änderung an der REVIEW.md im Repo-Stamm vor dem Merge prüfen.\n- Voraussetzungen: Claude-Abo (API-Schlüssel nicht unterstützt, ANTHROPIC_API_KEY vorher entfernen), Claude Code v2.1.346 oder neuer, Telemetrie an, vollständiger Git-Klon mit Bugfixes oder Reverts, bei Code-Review-Evals ein anderes Session-Modell als Claude Opus 5 (z. B. Claude Opus 5.5), unter Windows Git Bash.\n- Nicht verfügbar im Abo für Organisationen mit aktiviertem HIPAA.\n- Der Befehl kann außerdem einen eigenen Klassifikator für Claude Approvals testen.",
+  "bereich": "claude-code",
+  "datum": "2026-12-11",
+  "wichtig": false
+}

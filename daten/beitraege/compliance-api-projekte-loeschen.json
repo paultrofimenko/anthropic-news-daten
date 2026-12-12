@@ -1,0 +1,13 @@
+{
+  "id": "compliance-api-projekte-loeschen",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "titel_original": "Compliance API can delete projects in the new projects experience",
+  "titel_de": "Compliance API kann Projekte der neuen Projects-Oberfläche löschen",
+  "kurz_de": "Die Compliance API löscht jetzt Projekte der neuen Projects-Oberfläche samt Dateien. Dabei werden auch deren Remote-Sessions gelöscht, was Chats betreffen kann, die dort weiterlaufen.",
+  "briefing_de": "Platform Release Notes vom 11. Dezember 2026:\n- Die Compliance API kann Projekte in der neuen Projects-Oberfläche und ihre Dateien löschen.\n- Mit dem Projekt werden auch seine Remote-Sessions gelöscht; das kann Chats betreffen, die darin weiterlaufen.\n- Die Doku rät, vorher zu exportieren, was du behalten musst.",
+  "arbeitsweise_de": "Wer die Compliance API zum Löschen nutzt, exportiert vorher, was erhalten bleiben muss. Das gilt nur für Projekte der neuen Projects-Oberfläche.",
+  "bereich": "api",
+  "datum": "2026-12-11",
+  "wichtig": false
+}

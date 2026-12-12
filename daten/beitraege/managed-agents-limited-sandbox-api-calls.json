@@ -1,0 +1,23 @@
+{
+  "id": "managed-agents-limited-sandbox-api-calls",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/managed-agents/limited-sandbox-api-calls",
+  "titel_original": "Claude API restrictions in limited sandboxes",
+  "titel_de": "Managed Agents: Claude-API-Aufrufe aus limited-Sandboxes vor dem 14. Dezember verlegen",
+  "kurz_de": "Die Claude API lehnt manche Aufrufe aus Cloud-Sandboxes mit limited-Netzwerk ab. Vor dem 14. Dezember 2026 nimmt sie viele noch an – wer sie nutzt, sollte sie vorher aus der Sandbox verlegen.",
+  "briefing_de": "Neue Doku-Seiten zu Einschränkungen der Claude API (Managed Agents, Beta):\n- Betroffen: Cloud-Sandboxes mit limited-Netzwerk, in denen allowed_hosts api.anthropic.com erlaubt und Code die Claude API aufruft – z. B. mit Schlüssel einer anderen Claude-Organisation, beim Anlegen oder Ändern von Agents, Sessions, Environments oder Deployments, bei Vault-Credentials, Memory Stores, Fallback Credits oder in einem Self-hosted-Worker.\n- Fehler: 400, 403 oder 404, z. B. 403 mit „Access restricted by network policy. Contact IT Administrator.“ Ob ein Aufruf scheitert, hängt von der Art des Aufrufs und der Organisation des Schlüssels ab.\n- Zeitplan: Vor dem 14. Dezember 2026 gelten nur die als „already fails“ markierten Fehler (z. B. Memory-Store-Änderungen, mcp_oauth-Credentials mit refresh-Block). Die übrigen kommen ab diesem Datum schrittweise.\n- Nicht betroffen: gemountete Memory Stores funktionieren weiter.\n- Hinweis der Doku: Schlüssel einer anderen Organisation nicht durch einen Schlüssel der Session-Organisation ersetzen. Die Migrationsseite nennt die Schritte, die Fehlerseite ordnet Meldungen den Aufrufen zu.",
+  "arbeitsweise_de": "Wer Managed Agents mit limited-Netzwerk nutzt und im Sandbox-Code die Claude API aufruft, sucht dort nach ANTHROPIC_API_KEY, sk-ant-, ANTHROPIC_AUTH_TOKEN und Worker-Credentials und verlegt die Aufrufe vor dem 14. Dezember 2026 aus der Sandbox. Wer keine Aufrufe an api.anthropic.com aus der Sandbox macht, ist nicht betroffen.",
+  "bereich": "api",
+  "datum": "2026-12-11",
+  "wichtig": true,
+  "lernkarten": [
+    {
+      "frage_de": "Bis wann sollten Claude-API-Aufrufe aus limited-Sandboxes in Managed Agents verlegt werden?",
+      "antwort_de": "Vor dem 14. Dezember 2026: Davor nimmt die Claude API viele Aufrufe noch an, danach kommen die weiteren Fehler (400, 403, 404) schrittweise."
+    },
+    {
+      "frage_de": "Welche Aufrufe aus Managed-Agents-Sandboxes mit limited-Netzwerk scheitern schon vor dem 14. Dezember 2026?",
+      "antwort_de": "Die in der Doku als „already fails“ markierten, z. B. Änderungen an Memory Stores und mcp_oauth-Vault-Credentials mit refresh-Block (403)."
+    }
+  ]
+}

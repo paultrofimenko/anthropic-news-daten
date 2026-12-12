@@ -1,0 +1,13 @@
+{
+  "id": "claude-code-2-1-346",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.346",
+  "titel_de": "Claude Code 2.1.346: sandbox.allowNewRepositories und OTel-Erweiterungen",
+  "kurz_de": "Neu: sandbox.allowNewRepositories (macOS), OTEL_LOG_SYSTEM_PROMPTS und mehr Felder in OpenTelemetry-Spans. Geändert: Claude Code liegt in der Sandbox schreibgeschützt, claude mcp get blendet Secrets aus.",
+  "briefing_de": "Neu in Fassung 2.1.346:\n- sandbox.allowNewRepositories (macOS): Mit der Einstellung dürfen Befehle in der Sandbox Git-Repositories im Projekt klonen oder anlegen.\n- OpenTelemetry: OTEL_LOG_SYSTEM_PROMPTS legt eigene und angehängte System-Prompts auf Trace-Spans (Terminal und SDK, standardmäßig aus). Spans bekommen error.type, Anfrage-Einstellungen und Tool-Namen; fehlgeschlagene Turns haben den Status error – Dashboards und Alarme, die ihn zählen, prüfen.\n- Anfragen über ein LLM-Gateway tragen cc_entrypoint in metadata.user_id; CLAUDE_CODE_ATTRIBUTION_HEADER=0 lässt es weg.\n- Geändert: Die Sandbox (macOS und Linux) hält das Claude-Code-Programm schreibgeschützt – wer Claude Code oder das Agent SDK im Projekt installiert, führt npm ci oder das Update außerhalb der Sandbox aus. claude mcp get zeigt geheime Header- und Umgebungswerte als [REDACTED]. Ergebnisse von Hintergrund-MCP-Tools über 50.000 Zeichen landen in einer Datei (anpassbar mit anthropic/maxResultSizeChars). claude -p mit Text- oder JSON-Ausgabe endet mit Status 1, wenn ein Skill oder Befehl seinen Prompt nicht bauen kann.\n- Dazu viele Fixes, u. a. zu /rewind, Subagents mit Monitor, Timeouts über 10 Minuten in claude -p, AGENTS.md nach /cd und Sandbox-Fehlern unter Linux und macOS.",
+  "arbeitsweise_de": "Wer OpenTelemetry-Alarme auf fehlgeschlagene Turns hat, sollte sie nach dem Update prüfen. Wer Skripte hat, die Secrets aus claude mcp get lesen, bekommt jetzt [REDACTED]. Wer Claude Code in der Sandbox aus dem Projekt heraus installiert, macht das außerhalb der Sandbox.",
+  "bereich": "claude-code",
+  "datum": "2026-12-12",
+  "wichtig": false
+}
