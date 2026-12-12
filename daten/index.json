@@ -1,8 +1,21 @@
 {
  "version": 1,
- "erzeugt": "2026-12-11T10:56:14.647Z",
- "anzahl": 227,
+ "erzeugt": "2026-12-12T05:55:27.734Z",
+ "anzahl": 233,
  "beitraege": [
+  {
+   "id": "claude-code-2-1-346",
+   "quelle": "code-changelog",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel_original": "Claude Code 2.1.346",
+   "titel_de": "Claude Code 2.1.346: sandbox.allowNewRepositories und OTel-Erweiterungen",
+   "kurz_de": "Neu: sandbox.allowNewRepositories (macOS), OTEL_LOG_SYSTEM_PROMPTS und mehr Felder in OpenTelemetry-Spans. Geändert: Claude Code liegt in der Sandbox schreibgeschützt, claude mcp get blendet Secrets aus.",
+   "briefing_de": "Neu in Fassung 2.1.346:\n- sandbox.allowNewRepositories (macOS): Mit der Einstellung dürfen Befehle in der Sandbox Git-Repositories im Projekt klonen oder anlegen.\n- OpenTelemetry: OTEL_LOG_SYSTEM_PROMPTS legt eigene und angehängte System-Prompts auf Trace-Spans (Terminal und SDK, standardmäßig aus). Spans bekommen error.type, Anfrage-Einstellungen und Tool-Namen; fehlgeschlagene Turns haben den Status error – Dashboards und Alarme, die ihn zählen, prüfen.\n- Anfragen über ein LLM-Gateway tragen cc_entrypoint in metadata.user_id; CLAUDE_CODE_ATTRIBUTION_HEADER=0 lässt es weg.\n- Geändert: Die Sandbox (macOS und Linux) hält das Claude-Code-Programm schreibgeschützt – wer Claude Code oder das Agent SDK im Projekt installiert, führt npm ci oder das Update außerhalb der Sandbox aus. claude mcp get zeigt geheime Header- und Umgebungswerte als [REDACTED]. Ergebnisse von Hintergrund-MCP-Tools über 50.000 Zeichen landen in einer Datei (anpassbar mit anthropic/maxResultSizeChars). claude -p mit Text- oder JSON-Ausgabe endet mit Status 1, wenn ein Skill oder Befehl seinen Prompt nicht bauen kann.\n- Dazu viele Fixes, u. a. zu /rewind, Subagents mit Monitor, Timeouts über 10 Minuten in claude -p, AGENTS.md nach /cd und Sandbox-Fehlern unter Linux und macOS.",
+   "arbeitsweise_de": "Wer OpenTelemetry-Alarme auf fehlgeschlagene Turns hat, sollte sie nach dem Update prüfen. Wer Skripte hat, die Secrets aus claude mcp get lesen, bekommt jetzt [REDACTED]. Wer Claude Code in der Sandbox aus dem Projekt heraus installiert, macht das außerhalb der Sandbox.",
+   "bereich": "claude-code",
+   "datum": "2026-12-12",
+   "wichtig": false
+  },
   {
    "id": "claude-code-2-1-345",
    "quelle": "code-changelog",
@@ -15,6 +28,82 @@
    "bereich": "claude-code",
    "datum": "2026-12-11",
    "wichtig": false
+  },
+  {
+   "id": "claude-code-eval-builder",
+   "quelle": "code-doku",
+   "url": "https://code.claude.com/docs/en/eval-builder",
+   "titel_original": "Test and tune code review with /eval-builder",
+   "titel_de": "/eval-builder testet, welche alten Bugs /code-review findet",
+   "kurz_de": "Neuer Befehl /eval-builder (öffentliche Beta, ab Claude Code v2.1.346): prüft, welche früheren Bugs eines Repos /code-review übersieht, und hilft, REVIEW.md-Regeln zu schreiben. Testet auch Claude-Approvals-Klassifikatoren.",
+   "briefing_de": "/eval-builder baut aus der Git-Historie einen Test für /code-review.\n- Ablauf: Claude findet Pull Requests, die einen später behobenen Bug einführten; /code-review prüft jeden im damaligen Stand; für verpasste Bugs ergänzt du eine Regel in REVIEW.md und testest erneut.\n- Nutzen: /code-review auf eigenem Code bewerten, herausfinden, warum ein Bug durchrutschte, und eine Änderung an der REVIEW.md im Repo-Stamm vor dem Merge prüfen.\n- Voraussetzungen: Claude-Abo (API-Schlüssel nicht unterstützt, ANTHROPIC_API_KEY vorher entfernen), Claude Code v2.1.346 oder neuer, Telemetrie an, vollständiger Git-Klon mit Bugfixes oder Reverts, bei Code-Review-Evals ein anderes Session-Modell als Claude Opus 5 (z. B. Claude Opus 5.5), unter Windows Git Bash.\n- Nicht verfügbar im Abo für Organisationen mit aktiviertem HIPAA.\n- Der Befehl kann außerdem einen eigenen Klassifikator für Claude Approvals testen.",
+   "bereich": "claude-code",
+   "datum": "2026-12-11",
+   "wichtig": false
+  },
+  {
+   "id": "claude-code-sandbox-doku",
+   "quelle": "code-doku",
+   "url": "https://code.claude.com/docs/en/sandbox-setup",
+   "titel_original": "Bash sandboxing: setup, reference, admin config, troubleshooting",
+   "titel_de": "Claude Code: Bash-Sandboxing bekommt vier eigene Doku-Seiten",
+   "kurz_de": "Neue Doku-Seiten zum Bash-Sandboxing in Claude Code: Einrichtung, Referenz, Admin-Konfiguration per Managed Settings und Fehlersuche.",
+   "briefing_de": "Vier neue Seiten, jeweils unter code.claude.com/docs/en/:\n- sandbox-setup: Sandbox-Modus wählen („regular permissions“ oder „auto-allow“), einschalten, testen, erreichbare Ordner, Hosts und Zugangsdaten ändern. Linux und WSL2 brauchen bubblewrap und socat; macOS braucht nichts; unter Windows läuft es über WSL2.\n- sandbox-reference: Standardzugriff (Netzwerk nur auf der anfangs leeren Allowlist), was außerhalb des Sandbox läuft (Read, Edit, Write, WebFetch, WebSearch, Hooks, lokale MCP-Server, Plugin-LSP-Server, ausgeschlossene und unsandboxed wiederholte Befehle) und Settings-Dateien.\n- sandbox-admin-config: Sandboxing per Managed Settings verlangen und festlegen, was Entwickler ändern dürfen.\n- sandbox-troubleshooting: Fehler bei blockierten Hosts, Git und Programmen sowie Start- und /sandbox-Fehler.\n- Laut Doku ist Bash-Sandboxing keine Sicherheitsgrenze.",
+   "bereich": "claude-code",
+   "datum": "2026-12-11",
+   "wichtig": false
+  },
+  {
+   "id": "compliance-api-projekte-loeschen",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel_original": "Compliance API can delete projects in the new projects experience",
+   "titel_de": "Compliance API kann Projekte der neuen Projects-Oberfläche löschen",
+   "kurz_de": "Die Compliance API löscht jetzt Projekte der neuen Projects-Oberfläche samt Dateien. Dabei werden auch deren Remote-Sessions gelöscht, was Chats betreffen kann, die dort weiterlaufen.",
+   "briefing_de": "Platform Release Notes vom 11. Dezember 2026:\n- Die Compliance API kann Projekte in der neuen Projects-Oberfläche und ihre Dateien löschen.\n- Mit dem Projekt werden auch seine Remote-Sessions gelöscht; das kann Chats betreffen, die darin weiterlaufen.\n- Die Doku rät, vorher zu exportieren, was du behalten musst.",
+   "arbeitsweise_de": "Wer die Compliance API zum Löschen nutzt, exportiert vorher, was erhalten bleiben muss. Das gilt nur für Projekte der neuen Projects-Oberfläche.",
+   "bereich": "api",
+   "datum": "2026-12-11",
+   "wichtig": false
+  },
+  {
+   "id": "inside-anthropic-podcast-start",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/podcast",
+   "titel_original": "Inside Anthropic",
+   "titel_de": "Neuer Podcast „Inside Anthropic“ mit zwei ersten Folgen",
+   "kurz_de": "Anthropic startet den Podcast „Inside Anthropic“. Folge 1 zeigt den Onboarding-Vortrag von Mitgründer Jack Clark, Folge 2 fragt, ob KI ein Jahrhundert Wissenschaft in ein Jahrzehnt pressen kann.",
+   "briefing_de": "Der Podcast stellt Menschen vor, die bei Anthropic KI erforschen und bauen, und teilt Entdeckungen und Debatten.\n- Leitfragen laut Seite: Wie kann KI unser Leben verbessern, wie könnte sie schiefgehen, und wie baut man sie sicher?\n- Folge 1 („Welcome to Anthropic“): Neue Mitarbeitende hören im Onboarding von Mitgründer Jack Clark, „Anthropic is not a normal company“.\n- Folge 2 („What could AI help us discover?“): Wissenschaftler, die ein Jahrhundert Fortschritt in ein Jahrzehnt verdichten wollen, und die Geschichte hinter einem ihrer ersten Funde.",
+   "bereich": "news",
+   "datum": "2026-12-11",
+   "wichtig": false,
+   "ereignis": {
+    "art": "neu",
+    "titel": "Podcast „Inside Anthropic“ startet"
+   }
+  },
+  {
+   "id": "managed-agents-limited-sandbox-api-calls",
+   "quelle": "platform-doku",
+   "url": "https://platform.claude.com/docs/en/managed-agents/limited-sandbox-api-calls",
+   "titel_original": "Claude API restrictions in limited sandboxes",
+   "titel_de": "Managed Agents: Claude-API-Aufrufe aus limited-Sandboxes vor dem 14. Dezember verlegen",
+   "kurz_de": "Die Claude API lehnt manche Aufrufe aus Cloud-Sandboxes mit limited-Netzwerk ab. Vor dem 14. Dezember 2026 nimmt sie viele noch an – wer sie nutzt, sollte sie vorher aus der Sandbox verlegen.",
+   "briefing_de": "Neue Doku-Seiten zu Einschränkungen der Claude API (Managed Agents, Beta):\n- Betroffen: Cloud-Sandboxes mit limited-Netzwerk, in denen allowed_hosts api.anthropic.com erlaubt und Code die Claude API aufruft – z. B. mit Schlüssel einer anderen Claude-Organisation, beim Anlegen oder Ändern von Agents, Sessions, Environments oder Deployments, bei Vault-Credentials, Memory Stores, Fallback Credits oder in einem Self-hosted-Worker.\n- Fehler: 400, 403 oder 404, z. B. 403 mit „Access restricted by network policy. Contact IT Administrator.“ Ob ein Aufruf scheitert, hängt von der Art des Aufrufs und der Organisation des Schlüssels ab.\n- Zeitplan: Vor dem 14. Dezember 2026 gelten nur die als „already fails“ markierten Fehler (z. B. Memory-Store-Änderungen, mcp_oauth-Credentials mit refresh-Block). Die übrigen kommen ab diesem Datum schrittweise.\n- Nicht betroffen: gemountete Memory Stores funktionieren weiter.\n- Hinweis der Doku: Schlüssel einer anderen Organisation nicht durch einen Schlüssel der Session-Organisation ersetzen. Die Migrationsseite nennt die Schritte, die Fehlerseite ordnet Meldungen den Aufrufen zu.",
+   "arbeitsweise_de": "Wer Managed Agents mit limited-Netzwerk nutzt und im Sandbox-Code die Claude API aufruft, sucht dort nach ANTHROPIC_API_KEY, sk-ant-, ANTHROPIC_AUTH_TOKEN und Worker-Credentials und verlegt die Aufrufe vor dem 14. Dezember 2026 aus der Sandbox. Wer keine Aufrufe an api.anthropic.com aus der Sandbox macht, ist nicht betroffen.",
+   "bereich": "api",
+   "datum": "2026-12-11",
+   "wichtig": true,
+   "lernkarten": [
+    {
+     "frage_de": "Bis wann sollten Claude-API-Aufrufe aus limited-Sandboxes in Managed Agents verlegt werden?",
+     "antwort_de": "Vor dem 14. Dezember 2026: Davor nimmt die Claude API viele Aufrufe noch an, danach kommen die weiteren Fehler (400, 403, 404) schrittweise."
+    },
+    {
+     "frage_de": "Welche Aufrufe aus Managed-Agents-Sandboxes mit limited-Netzwerk scheitern schon vor dem 14. Dezember 2026?",
+     "antwort_de": "Die in der Doku als „already fails“ markierten, z. B. Änderungen an Memory Stores und mcp_oauth-Vault-Credentials mit refresh-Block (403)."
+    }
+   ]
   },
   {
    "id": "beschleunigung-ki-faehigkeiten-working-paper",
@@ -3411,6 +3500,13 @@
    "url": "https://platform.claude.com/docs/en/release-notes/overview"
   },
   {
+   "datum": "2026-12-11",
+   "art": "neu",
+   "titel": "Podcast „Inside Anthropic“ startet",
+   "beitrag": "inside-anthropic-podcast-start",
+   "url": "https://www.anthropic.com/podcast"
+  },
+  {
    "datum": "2027-01-22",
    "art": "ende",
    "titel": "Abschaltung von Opus 4.5",
@@ -3826,7 +3922,7 @@
    "titel_de": "API und Plattform",
    "kurz_de": "Wie Programme Claude einbauen: Schnittstellen, Werkzeuge, Grenzen.",
    "einleitung_de": "Über die Claude-API (eine Schnittstelle, über die Programme mit Claude sprechen) bauen Entwickler Claude in eigene Anwendungen ein. Dafür gibt es zwei Wege: die Messages-API für volle Kontrolle und Claude Managed Agents für lange Aufgaben, die Anthropic betreibt.",
-   "stand": "2026-12-10",
+   "stand": "2026-12-12",
    "grafik": {
     "art": "schritte",
     "titel_de": "Der Weg für neue Entwickler",
@@ -3885,13 +3981,17 @@
       {
        "text_de": "Self-hosted Claude Managed Agents (seit 12.11.2026): Du betreibst den ganzen Managed-Agents-Dienst samt Sandboxes auf eigener Infrastruktur, das Modell läuft bei Anthropic oder einem Anbieter deiner Wahl; Zugang über das Anthropic-Account-Team",
        "quelle": "https://platform.claude.com/docs/en/managed-agents/self-hosted"
+      },
+      {
+       "text_de": "Managed Agents (Beta): Die Claude API lehnt manche Aufrufe aus Cloud-Sandboxes mit limited-Netzwerk ab (Fehler 400, 403 oder 404, z. B. bei Schlüsseln einer anderen Claude-Organisation). Vor dem 14.12.2026 nimmt sie viele noch an – solche Aufrufe vorher aus der Sandbox verlegen",
+       "quelle": "https://platform.claude.com/docs/en/managed-agents/limited-sandbox-api-calls"
       }
      ],
      "quelle": "https://platform.claude.com/docs/en/api/overview",
      "geaendert": {
-      "am": "2026-11-12",
+      "am": "2026-12-12",
       "durch": [
-       "managed-agents-self-hosted"
+       "managed-agents-limited-sandbox-api-calls"
       ]
      }
     },
@@ -3980,7 +4080,8 @@
     }
    ],
    "gesehen": [
-    "platform-release-notes-2026-12-09"
+    "platform-release-notes-2026-12-09",
+    "managed-agents-limited-sandbox-api-calls"
    ]
   },
   {
