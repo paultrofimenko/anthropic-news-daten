@@ -1,0 +1,13 @@
+{
+  "id": "claude-code-2-1-348",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.348",
+  "titel_de": "Claude Code 2.1.348: Anhänge in Hooks, Textauswahl, viele Fixes",
+  "kurz_de": "Neu: `UserPromptSubmit`-Hooks bekommen die mitgesendeten Bilder und Dokumente als `attachments`, im Vollbildmodus lässt sich Text per Tastatur auswählen. Dazu viele Fixes, u. a. zum Auto-Modus.",
+  "briefing_de": "Neu in Fassung 2.1.348:\n- `UserPromptSubmit`-Hooks erhalten `attachments`: die mit dem Prompt gesendeten Bilder und Dokumente, bei Bildern mit Dateipfad.\n- Im Vollbildmodus zeigt `Shift+Left` bei leerem Prompt einen Cursor zum Auswählen, `Ctrl+]` öffnet den Link unter dem Cursor.\n- `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: Ist die Variable gesetzt, stellt `claude -p` eine beschädigte `~/.claude.json` aus dem neuesten guten Backup wieder her, statt abzubrechen.\n- Windows: Ein `rm` auf deinen Home-Ordner, direkt in einem Git-Bash-Befehl getippt, wird verweigert – nicht aber in einem Skript, `bash -c` oder PowerShell.\n- Fixes u. a.: Auto-Modus blockierte Schritte eines gerade freigegebenen Plans, verweigerte die erste Änderung an Dateien wie `package.json` (Regression in 2.1.346) und einige Bash-Befehle, die nichts löschen; Regressionen aus 2.1.347 hinter Gateways; Rewind nach `/compact`; Plugin-Updates, die eigene unveröffentlichte Änderungen im Marketplace-Ordner löschten (landen jetzt für eine Weile in `~/.claude/plugins/.trash`).",
+  "arbeitsweise_de": "Wer Hooks auf `UserPromptSubmit` nutzt, kann nun auch Bilder und Dokumente des Prompts auswerten. Wer Claude Code hinter einem Gateway oder Cloud-Proxy betreibt, sollte laut Changelog auf 2.1.348 aktualisieren, wenn 2.1.347 dort Nachrichten scheitern ließ.",
+  "bereich": "claude-code",
+  "datum": "2026-12-15",
+  "wichtig": false
+}

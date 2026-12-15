@@ -1,0 +1,12 @@
+{
+  "id": "economic-index-daten-monatlich",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+  "titel_original": "Anthropic Economic Index data release: December 2026",
+  "titel_de": "Economic Index: Daten künftig monatlich",
+  "kurz_de": "Anthropic veröffentlicht die Economic-Index-Daten ab jetzt monatlich, etwa 45 Tage nach Monatsende. Die Freigabe deckt Daten bis Oktober 2026 für Chat und Cowork, die First-Party-API und Claude Code ab.",
+  "briefing_de": "Dezember-2026-Datenfreigabe des Economic Index:\n- Daten erscheinen monatlich, etwa 45 Tage nach Monatsende; Download bei Hugging Face oder auf der Economic-Index-Website. Vergangene Daten können korrigiert werden, jede Fassung bekommt ein Changelog.\n- Umfang: Daten bis Oktober 2026, standardisiert für Chat und Cowork, die First-Party-API und Claude Code. Chat-Zeitreihe ab April 2024, 1P-API und Claude Code ab April 2026.\n- Neue Pipelines: festes Sample je Stunde und Produkt statt einer Woche, Klassifizierung aller Monate mit Sonnet 4.6, neuere O*NET- und SOC-Fassungen, einheitliche Filterregeln. Die Daten sind ein neuer Ausgangspunkt – Trends nur innerhalb dieser Reihe vergleichen, nicht mit früheren Berichten.\n- Befund: Die Nutzung verteilt sich auf mehr Aufgaben; die häufigsten 1 % der Aufgaben machten im Oktober 2024 etwa 32 % der Gespräche aus, zwei Jahre später 26 %.",
+  "bereich": "forschung",
+  "datum": "2026-12-15",
+  "wichtig": false
+}

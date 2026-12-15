@@ -1,0 +1,12 @@
+{
+  "id": "desktop-ssh-sitzungen",
+  "quelle": "code-doku",
+  "url": "https://code.claude.com/docs/en/desktop-ssh",
+  "titel_original": "SSH sessions in Claude Desktop",
+  "titel_de": "Claude Desktop: SSH-Sitzungen auf entfernten Rechnern",
+  "kurz_de": "Neue Doku-Seiten beschreiben SSH-Sitzungen: Claude Code läuft auf einem entfernten Rechner, du arbeitest in Claude Desktop. Dazu je eine Seite für Admins und zur Fehlersuche.",
+  "briefing_de": "Drei neue Doku-Seiten zu SSH-Sitzungen in Claude Desktop:\n- Einrichten: Im Code-Tab unter „Other machines“ → „Add SSH connection“ Host eintragen (Name aus `~/.ssh/config` oder `user@hostname`). Der Rechner braucht Linux, macOS oder Windows (x86_64/arm64), SFTP, etwa 1 GB freien Platz im Home-Ordner (nicht `noexec`), da Claude Code aus `~/.claude/remote/` läuft. Ohne SFTP auf Linux/macOS fehlen u. a. Vorschau, Anhänge und Diff-Ansicht.\n- Admins: Mit Managed Settings lässt sich begrenzen, wo Sitzungen laufen (`sshHostAllowlist`, `disableDesktopLocalSessions`); `sshConfigs` stellt gespeicherte Verbindungen bereit. Bei Drittanbietern (z. B. Bedrock) sind SSH-Sitzungen standardmäßig aus und eine eigene Anleitung gilt.\n- Fehlersuche: Meldungen von Desktop nachschlagen, u. a. zu Proxy oder CA-Zertifikat auf Linux-Rechnern.\n- Sicherheitshinweis der Doku: nur Rechner verbinden, denen du vertraust; im Auto- oder Bypass-Modus kann ein übernommener Rechner einige Tools auf deinem Computer nutzen.",
+  "bereich": "claude-code",
+  "datum": "2026-12-15",
+  "wichtig": false
+}

@@ -1,0 +1,12 @@
+{
+  "id": "platform-doku-plugins-api-projekte-efs",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/manage-claude/plugins-api/troubleshooting",
+  "titel_original": "31 neue Einträge (Platform-Doku)",
+  "titel_de": "Platform-Doku: 31 neue Seiten zu Plugins API, Projekt-Berichten und mehr",
+  "kurz_de": "Die Platform-Doku hat 31 neue Seiten, u. a. Fehlersuche zur Plugins API, Berichte nach Projekt und Projekt-Tag in der Usage-and-Cost-Analytics-API (Beta) und das Cyber Verification Program mit Enterprise Frontier Safeguards.",
+  "briefing_de": "Neu in der Platform-Doku:\n- Plugins API: Seite zur Fehlersuche (Scan blockiert eine Version, Scan endet mit `errored`, Upload schlägt fehl, `registration_pending`) und Referenzseiten zu Organization-Plugins (create, retrieve, update).\n- Usage and Cost Analytics API (Beta, Header `analytics-usage-cost-2026-08-24`): Nutzung und Kosten nach claude.ai-Projekt und Projekt-Tag, etwa für Kostenstellen; mit Seiten zu Regeln, Limits und Fehlersuche.\n- Enterprise Frontier Safeguards (Beta): Das Cyber Verification Program funktioniert mit EFS auf Claude Platform, Claude Platform on AWS und Claude Models on Google Cloud (Anthropic managed bzw. Google managed nach Opt-in); EFS meldet dich nicht automatisch an, die Bewerbung läuft separat.\n- Außerdem eine Referenzseite zum Löschen von API-Keys in der Organisations-API.",
+  "bereich": "api",
+  "datum": "2026-12-15",
+  "wichtig": false
+}

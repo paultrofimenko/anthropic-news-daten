@@ -1,0 +1,13 @@
+{
+  "id": "platform-release-notes-2026-12-16",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "titel_original": "December 16, 2026",
+  "titel_de": "Plattform: Tracing für Advisor-Tool und Compactions",
+  "kurz_de": "API-Tracing deckt jetzt die Aufrufe des Advisor-Tools an sein Modell und Compactions in Managed-Agents-Sitzungen ab. Bei Compactions liegen Modell und Token-Nutzung nun auf den Spans der Modell-Anfragen.",
+  "briefing_de": "Release Notes vom 16. Dezember 2026:\n- Das API-Tracing erfasst die Aufrufe des Advisor-Tools an sein Modell: Jeder Aufruf hat einen `anthropic.model_request`-Span mit dem Modell des Advisors und der Token-Nutzung.\n- Das API-Tracing erfasst Compactions in Managed-Agents-Sitzungen. Modell und Token-Nutzung einer Compaction stehen jetzt auf den Spans ihrer Modell-Anfragen.",
+  "arbeitsweise_de": "Wer Abfragen hat, die Modell und Token-Nutzung von Compactions vom `anthropic.compaction`-Span lesen, muss sie laut Release Notes anpassen.",
+  "bereich": "api",
+  "datum": "2026-12-16",
+  "wichtig": false
+}

@@ -1,0 +1,12 @@
+{
+  "id": "economic-index-undercurrents",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+  "titel_original": "Anthropic Economic Index report: Undercurrents",
+  "titel_de": "Economic Index „Undercurrents“: KI und Arbeitsmarkt",
+  "kurz_de": "Der Bericht sieht in den USA schnelleres Produktivitätswachstum in KI-exponierten Branchen, aber keinen sichtbaren Effekt auf Arbeitslosigkeit oder Löhne. Nutzer berichten steigenden Nutzen von KI.",
+  "briefing_de": "Wichtigste Befunde des Berichts (nur US-Arbeitsmarkt, soweit nicht anders genannt):\n- In den am stärksten KI-exponierten Branchen (oberes Viertel) beschleunigte sich das jährliche Produktivitätswachstum seit 2025 um 6 Prozentpunkte mehr als in anderen; KI sei „wahrscheinlich nicht die einzige Ursache“.\n- Arbeitslosigkeit und Löhne: Unterschiede zwischen mehr und weniger KI-exponierten Jobs sind seit Ende der Pandemie stabil.\n- Befragte Claude-Nutzer in stärker exponierten Jobs, die „a lot“ oder „enormously“ mehr Produktivität nannten: von 73 % (April) auf 84 % (Oktober). Über alle Jobs hinweg könne KI laut Befragten 44 % der Aufgaben allein erledigen (April: 36 %).\n- Einschreibungen in Informatik-Studiengängen an US-Hochschulen sind seit 2024 um fast 20 % gesunken; Firmen beschreiben breitere Rollen für Beschäftigte, die KI nutzen.",
+  "bereich": "forschung",
+  "datum": "2026-12-15",
+  "wichtig": false
+}

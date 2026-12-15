@@ -1,0 +1,12 @@
+{
+  "id": "anthropic-openai-meta-taeuschende-rekrutierung",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "titel_original": "Disrupting a deceptive recruitment operation",
+  "titel_de": "Täuschende Anwerbung für Russlands Krieg unterbunden",
+  "kurz_de": "Anthropic, OpenAI und Meta haben 2026 Aktivitäten unterbunden, mit denen Ausländer täuschend für Russlands Krieg gegen die Ukraine angeworben wurden. Claude diente dem „Back Office“ der Operation.",
+  "briefing_de": "Bericht von Anthropic (mit Beitrag von Meta; OpenAI hat einen eigenen Bericht):\n- Im September 2026 sperrte Anthropic ein Konto; die Untersuchung fand mindestens 12 Konten einer Operation von mindestens 52 Personen einer Moskauer Softwarefirma, die als Fassade diente. Ziel waren wirtschaftlich schwache Arbeitssuchende in Ländern wie Simbabwe, der Demokratischen Republik Kongo und Ecuador.\n- Angeboten wurde Arbeit ohne Kampfeinsatz (Fahrer, Klempner, Techniker) mit etwa 15.000 US-Dollar einmalig und etwa 2.500 US-Dollar Monatsgehalt. Laut Bericht war das täuschend: Die Einmalzahlung war nicht in voller Höhe vorgesehen, die Rekruten sollten als Frontsoldaten eingezogen werden.\n- Claude wurde für Software zur Nachverfolgung der Rekruten, Anwerbeskripte, Reiserouten, Gehaltslisten und Berichte sowie für eine App genutzt, die Standort, Anruflisten und Textnachrichten der Rekruten auslas.\n- Reaktion: Konten gesperrt, Indikatoren an andere Plattformen geteilt, neue Erkennungsmethoden und ein eigener Policy-, Erkennungs- und Prüfprozess für täuschende Anwerbung. Es gibt Hinweise, dass mindestens 15 Betroffene nach Russland reisten.",
+  "bereich": "richtlinien",
+  "datum": "2026-12-15",
+  "wichtig": false
+}

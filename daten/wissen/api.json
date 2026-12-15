@@ -3,7 +3,7 @@
   "titel_de": "API und Plattform",
   "kurz_de": "Wie Programme Claude einbauen: Schnittstellen, Werkzeuge, Grenzen.",
   "einleitung_de": "Über die Claude-API (eine Schnittstelle, über die Programme mit Claude sprechen) bauen Entwickler Claude in eigene Anwendungen ein. Dafür gibt es zwei Wege: die Messages-API für volle Kontrolle und Claude Managed Agents für lange Aufgaben, die Anthropic betreibt.",
-  "stand": "2026-12-12",
+  "stand": "2026-12-15",
   "grafik": {
     "art": "schritte",
     "titel_de": "Der Weg für neue Entwickler",
@@ -66,6 +66,10 @@
         {
           "text_de": "Managed Agents (Beta): Die Claude API lehnt manche Aufrufe aus Cloud-Sandboxes mit limited-Netzwerk ab (Fehler 400, 403 oder 404, z. B. bei Schlüsseln einer anderen Claude-Organisation). Vor dem 14.12.2026 nimmt sie viele noch an – solche Aufrufe vorher aus der Sandbox verlegen",
           "quelle": "https://platform.claude.com/docs/en/managed-agents/limited-sandbox-api-calls"
+        },
+        {
+          "text_de": "Terraform-Provider 0.2.0 (15.12.2026): Einstellungen, die Strings waren (z. B. effort = \"high\"), sind jetzt Objekte (effort = { high = {} }). Bis zur Anpassung bricht terraform plan ab; ein nicht angepasster Vergleich mit einem String gibt keinen Fehler und kann Ressourcen zerstören – den ersten Plan vor dem Apply lesen",
+          "quelle": "https://platform.claude.com/docs/en/release-notes/overview"
         }
       ],
       "quelle": "https://platform.claude.com/docs/en/api/overview"
@@ -138,6 +142,7 @@
   ],
   "gesehen": [
     "platform-release-notes-2026-12-09",
-    "managed-agents-limited-sandbox-api-calls"
+    "managed-agents-limited-sandbox-api-calls",
+    "platform-release-notes-2026-12-15"
   ]
 }

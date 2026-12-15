@@ -1,0 +1,12 @@
+{
+  "id": "physical-ai-mhs-fallstudien",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/physical-ai",
+  "titel_original": "Physical AI: Model Hardware Standard case studies",
+  "titel_de": "Physical AI: Fallstudien zum Model Hardware Standard",
+  "kurz_de": "Neue Seite mit sieben Beiträgen zum Model Hardware Standard (MHS), einer Spezifikation, mit der KI-Agenten physische Geräte sicher bedienen: Fallstudien von Genentech, QuEra, HHMI Janelia, Carnegie Mellon u. a.",
+  "briefing_de": "Die Seite „Physical AI“ sammelt Fallstudien aus der Forschungsvorschau des Model Hardware Standard (MHS), datiert 27. August 2026:\n- Genentech: Test der Automatisierung eines Standard-Protein-Assays.\n- QuEra Computing: Laser-Stabilisierung in den eigenen Quantencomputern.\n- HHMI Janelia: Ein Mikroskopie-Aufbau, der auf sieben Herstellerprogrammen beruhte, wurde vereinheitlicht.\n- Carnegie Mellon University: Dosis-Wirkungs-Experimente etwa dreimal schneller.\n- University of Washington: Geräte aus der Ferne überwacht, agentengesteuerte qPCR; Tetsuwan Scientific: qPCRs zur Profilierung der Verschmutzung eines kalifornischen Bachs.",
+  "bereich": "forschung",
+  "datum": "2026-08-27",
+  "wichtig": false
+}

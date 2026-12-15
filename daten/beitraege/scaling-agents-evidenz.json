@@ -1,0 +1,13 @@
+{
+  "id": "scaling-agents-evidenz",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/institute/scaling-agents",
+  "titel_original": "Evidence from scaling agents at Anthropic",
+  "titel_de": "Agententeams bei Anthropic: Belege aus dem eigenen Betrieb",
+  "kurz_de": "Der Anthropic Institute berichtet: Im Oktober 2026 liefen auf der meistgenutzten internen Plattform rund 43.000 Agenten gleichzeitig, bei etwa 5.300 Beschäftigten. Größere Agententeams erreichen Ziele deutlich schneller.",
+  "briefing_de": "Veröffentlicht am 15. Dezember 2026 vom Anthropic Institute:\n- Agenten übertreffen die Beschäftigten: Im Oktober 2026 liefen auf der meistgenutzten internen Plattform etwa 43.000 Agenten gleichzeitig (August: etwa 30.000), bei etwa 5.300 Beschäftigten. Rund drei Viertel der Agenten arbeiten in Teams von 10 oder mehr.\n- Der Anteil der Agenten-Ausgabe, der für einen Menschen mindestens eine Arbeitswoche dauern würde, stieg von etwa 4 % im März auf etwa 70 % im Oktober; offene Aufgaben ohne klare Vorgabe von 5 % auf 41 % der erfolgreichen Sitzungen mit Menschen.\n- „Team scaling factor“: misst, wie viel schneller ein größeres Team ein Leistungsniveau erreicht. In 14 internen Tests lag er je nach Aufgabe zwischen 0,38 und 0,91. Ein 100-Agenten-Team erreichte 50 % des Endergebnisses etwa viermal, 95 % etwa zehnmal schneller als ein 10-Agenten-Team (nach Token: etwa 2,5-fach bzw. 1,14-fach).\n- Frühe Hinweise auch außerhalb der KI-Forschung: In einem Test zu Antikörper-Design erreichte ein 100-Agenten-Team die Qualität eines 10-Agenten-Teams in etwa der halben Zeit.\n- Der Beitrag warnt selbst: Nachrichten- und Code-Menge überzeichnen die Produktivität wahrscheinlich, und Zeitschätzungen sind ein unvollkommenes Maß.",
+  "arbeitsweise_de": "Für alle, die mit mehreren Agenten bauen: Laut Beitrag hängt der Nutzen zusätzlicher Agenten davon ab, wie gut sich eine Aufgabe in unabhängige Teile zerlegen lässt; bei anderen Aufgaben können Agenten Arbeit doppeln oder mehr Zeit mit Abstimmung verbringen. Bessere Modelle machen dasselbe Team wirksamer.",
+  "bereich": "forschung",
+  "datum": "2026-12-15",
+  "wichtig": false
+}

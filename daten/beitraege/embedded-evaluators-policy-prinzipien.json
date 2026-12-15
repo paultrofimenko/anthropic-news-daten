@@ -1,0 +1,12 @@
+{
+  "id": "embedded-evaluators-policy-prinzipien",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+  "titel_original": "Policy principles for embedding independent evaluators in frontier AI companies",
+  "titel_de": "Sieben Prinzipien für eingebettete unabhängige Prüfer",
+  "kurz_de": "Anthropic fordert, dass Gesetze Entwickler von Spitzenmodellen zu eingebetteter Bewertung durch unabhängige Prüfer (IVOs) verpflichten, und nennt sieben Prinzipien. Politik solle solche Gesetze 2027 verabschieden.",
+  "briefing_de": "Anthropic legt sieben Prinzipien für ein Gesetz zu eingebetteter Bewertung vor; eine Teamstelle von METR ist bereits bei Anthropic eingebettet:\n- Fokus auf katastrophale Risiken: Kontrollverlust, automatisierte KI-Forschung und -Entwicklung, biologische Waffen, offensive Cyberoperationen, Sicherheit von Modellgewichten; zuerst Kontrollverlust und automatisierte KI-F&E.\n- IVOs prüfen Sicherheitspraxis und bilden ein eigenes Risikourteil; Regierungen sollen auf Befunde reagieren können (Empfehlungen nicht für sich bindend).\n- Zugang ähnlich dem interner Sicherheitsteams, mit Schutz sensibler Daten; Berichte öffentlich, neutral, belegt; IVOs unabhängig von den geprüften Entwicklern; Politik soll die Zahl qualifizierter IVOs erhöhen.\n- Gelten soll das für Entwickler über Schwellen bei KI-Umsatz oder KI-Ausgaben und für Modelle mit mehr als 10²⁵ FLOPs; Anthropic nennt das selbst ein unvollkommenes Maß. Die Prinzipien sind ein Zwischenstand.",
+  "bereich": "richtlinien",
+  "datum": "2026-12-15",
+  "wichtig": false
+}

@@ -1,0 +1,23 @@
+{
+  "id": "platform-release-notes-2026-12-15",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "titel_original": "December 15, 2026",
+  "titel_de": "Plattform: Terraform-Provider mit Breaking Changes, mehr API-Tracing",
+  "kurz_de": "Der neueste Terraform-Provider enthält Breaking Changes: Einige Argumente und Attribute sind jetzt Objekte. Außerdem lehnt die Claude API mehr Aufrufe aus Managed-Agents-Sandboxes mit `limited` Netzwerk ab; API-Tracing deckt mehr ab.",
+  "briefing_de": "Release Notes vom 15. Dezember 2026:\n- Terraform-Provider: Die neueste Fassung enthält Breaking Changes, einige Argumente und Attribute sind nun Objekte. Als String gesetzt, bricht `terraform plan` ab. Ein Vergleich mit einem String gibt keinen Fehler und kann dazu führen, dass Terraform Ressourcen ändert, zerstört oder anlegt. Details im Changelog des Providers.\n- Die Claude API lehnt mehr Aufrufe aus Claude-Managed-Agents-Cloud-Sandboxes mit `limited` Netzwerkzugriff ab, etwa Aufrufe mit dem API-Key oder Token einer anderen Organisation. Die Fehler erreichen die Sandboxes stufenweise; die Doku „Claude API restrictions in limited sandboxes“ nennt die Aufrufe und den Umzug.\n- API-Tracing ist jetzt auf Claude Models on Google Cloud (Anthropic managed) verfügbar: Mit der Rolle `roles/claude.admin` ein OpenTelemetry-Ziel in der Console oder per Admin API anlegen.\n- API-Tracing deckt jetzt auch den OpenAI-kompatiblen Endpunkt `POST /v1/chat/completions` ab (Span `anthropic.chat.completions.create`; bei „Full content“ samt Prompts und Antworten) sowie die Anfragen der API an deine MCP-Server (`initialize`, `tools/list`, `tools/call`) mit eigenem MCP-Client-Span.",
+  "arbeitsweise_de": "Wer Claude-Ressourcen mit Terraform verwaltet, sollte vor dem Update des Providers dessen Changelog lesen und `terraform plan` prüfen, weil ein Vergleich mit einem String ohne Fehler Änderungen auslösen kann. Wer Managed Agents mit `limited` Netzwerk nutzt und aus der Sandbox heraus Claude-API-Aufrufe macht, sollte diese laut Doku aus der Sandbox verlagern.",
+  "bereich": "api",
+  "datum": "2026-12-15",
+  "wichtig": true,
+  "lernkarten": [
+    {
+      "frage_de": "Was bricht beim neuesten Terraform-Provider für Claude, wenn ein Argument als String gesetzt wird?",
+      "antwort_de": "Einige Argumente und Attribute sind jetzt Objekte. Als String gesetzt, bricht `terraform plan` ab; ein Vergleich mit einem String gibt keinen Fehler und kann Ressourcen ändern, zerstören oder anlegen."
+    },
+    {
+      "frage_de": "Welche Aufrufe lehnt die Claude API aus Managed-Agents-Sandboxes mit `limited` Netzwerk jetzt vermehrt ab?",
+      "antwort_de": "Zum Beispiel Aufrufe mit dem API-Key oder Token einer anderen Organisation. Die Fehler kommen stufenweise; die Doku „Claude API restrictions in limited sandboxes“ zeigt den Umzug."
+    }
+  ]
+}
