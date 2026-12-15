@@ -1,8 +1,46 @@
 {
  "version": 1,
- "erzeugt": "2026-12-12T05:55:27.734Z",
- "anzahl": 233,
+ "erzeugt": "2026-12-15T01:52:25.140Z",
+ "anzahl": 236,
  "beitraege": [
+  {
+   "id": "claude-code-2-1-347",
+   "quelle": "code-changelog",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel_original": "Claude Code 2.1.347",
+   "titel_de": "Claude Code 2.1.347: /eval-builder, Schutz vor rm und Firmen-Login",
+   "kurz_de": "Neu: /eval-builder testet /code-review an deinen alten Pull Requests, eine Sperre gegen rm auf Home-Ordner oder Systemordner und Firmen-Login über Geräteverwaltung. Dazu viele Fixes.",
+   "briefing_de": "Neu in Fassung 2.1.347:\n- /eval-builder (Beta auf bezahlten Claude-Plänen) testet /code-review an deinen früheren Pull Requests und zeigt, ob eine Änderung an REVIEW.md hilft.\n- Auf macOS, Linux und WSL verweigert eine Prüfung `rm` auf deinen Home-Ordner, die ganze Festplatte oder einen Systemordner der obersten Ebene, auch in einem Skript; nicht auf Self-hosted Runnern und nicht mit temporärem Config-Ordner.\n- Blockiert der Auto-Modus eine Aktion, erscheint beim Stopp eine Rückfrage, sie zu erlauben; im Terminal erlaubt `ctrl+x y` sie dauerhaft, `ctrl+x o` einmalig.\n- Firmen-Login über Geräteverwaltung: `inferenceIdpOidc` und `ANTHROPIC_BASE_URL` in den Managed Settings setzen, dann melden sich Leute über den Identity Provider an, ohne `apiKeyHelper`-Skript.\n- Außerdem: `/desktop` und `claude --desktop` für Anmeldung mit API-Key oder Console-Konto, Skills aus MCP-Servern (Beta) auf Bedrock, Vertex und Foundry (nicht in `claude -p`, nur wenn ein Admin `disableDirectMcpSkills` auf `false` setzt), MCP-Tasks in Forks und Subagents sowie viele Fixes.",
+   "arbeitsweise_de": "Wer `$20` oder ähnliche Preise in Skills und Commands schreibt, profitiert vom Fix: `$N` ist jetzt eine einzelne Ziffer, für spätere Argumente `$ARGUMENTS[10]` verwenden. Admins mit Gerätemanagement können den Login über den eigenen Identity Provider prüfen.",
+   "bereich": "claude-code",
+   "datum": "2026-12-14",
+   "wichtig": false
+  },
+  {
+   "id": "linked-identity-beta-terms",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/legal/linked-identity-terms",
+   "titel_original": "Linked Identity Beta Terms",
+   "titel_de": "Neue Bedingungen für „Linked Identity“ (Anmeldung mit Claude-Konto)",
+   "kurz_de": "Anthropic veröffentlicht die Linked Identity Beta Terms (gültig ab 14. Dezember 2026): Mit Linked Identity melden sich Leute per Claude-Konto in Apps von Kunden an – nur als Anmeldeverfahren.",
+   "briefing_de": "Die Bedingungen gelten ab 14. Dezember 2026 für Kunden, die Linked Identity nutzen:\n- Linked Identity lässt Personen ihr Claude-Konto nutzen, um sich in einer Anwendung des Kunden anzumelden, die bei Anthropic registriert ist. Es ist nur ein Anmeldeverfahren und gibt für sich keinen Zugriff auf Konto, Inhalte oder Plan; es entstehen keine Gebühren, Nutzungszuordnung, Credits oder Umsatzbeteiligung.\n- Kunden dürfen keine Claude-Passwörter oder Session-Zugangsdaten abfragen oder speichern und müssen Zugangsdaten und Tokens angemessen schützen.\n- Sign-In-Daten (Kennung, Name, E-Mail) dürfen nur für Anmeldung und Kontoführung dienen; der Kunde braucht eine Datenschutzerklärung und muss die Daten binnen 30 Tagen nach Kontoschließung oder auf Wunsch löschen, außer das Gesetz verlangt Aufbewahrung.\n- Eine E-Mail gilt nur als verifiziert, wenn Anthropics Autorisierung sie so markiert. Anthropic kann Linked Identity für eine App aus Sicherheits-, Missbrauchs- oder Vertragsgründen aussetzen.",
+   "bereich": "richtlinien",
+   "datum": "2026-12-14",
+   "wichtig": false
+  },
+  {
+   "id": "platform-release-notes-2026-12-14",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel_original": "December 14, 2026",
+   "titel_de": "Plattform: Plugins API verlässt die Beta",
+   "kurz_de": "Die Plugins API ist aus der Beta und braucht den Beta-Header ce-plugins-2026-09-01 nicht mehr. Die content_scan.reason-Werte nutzen nun Unterstriche statt Bindestriche.",
+   "briefing_de": "Release Notes vom 14. Dezember 2026:\n- Die Plugins API ist aus der Beta und braucht den Beta-Header `ce-plugins-2026-09-01` nicht mehr.\n- Eine Anfrage ohne den Header muss einen gültigen `anthropic-version`-Header enthalten.\n- In der Antwort haben die `content_scan.reason`-Werte Unterstriche statt Bindestriche, etwa `credential_exposure` statt `credential-exposure`. SDK- und `ant`-CLI-Releases, die den Header senden, bekommen weiter Bindestriche.\n- Claude-Enterprise-Organisationen können mit der API ihre Plugins inventarisieren, neue Versionen aus eigenen Pipelines veröffentlichen und steuern, wer welches Plugin nutzen darf.",
+   "arbeitsweise_de": "Wer `content_scan.reason` im Code vergleicht, sollte das vor dem Umstieg prüfen: ohne Beta-Header kommen Unterstriche, mit Header (SDK, `ant` CLI) weiter Bindestriche. Die API gilt für Claude-Enterprise-Organisationen.",
+   "bereich": "api",
+   "datum": "2026-12-14",
+   "wichtig": false
+  },
   {
    "id": "claude-code-2-1-346",
    "quelle": "code-changelog",
