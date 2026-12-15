@@ -1,0 +1,12 @@
+{
+  "id": "linked-identity-beta-terms",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/legal/linked-identity-terms",
+  "titel_original": "Linked Identity Beta Terms",
+  "titel_de": "Neue Bedingungen für „Linked Identity“ (Anmeldung mit Claude-Konto)",
+  "kurz_de": "Anthropic veröffentlicht die Linked Identity Beta Terms (gültig ab 14. Dezember 2026): Mit Linked Identity melden sich Leute per Claude-Konto in Apps von Kunden an – nur als Anmeldeverfahren.",
+  "briefing_de": "Die Bedingungen gelten ab 14. Dezember 2026 für Kunden, die Linked Identity nutzen:\n- Linked Identity lässt Personen ihr Claude-Konto nutzen, um sich in einer Anwendung des Kunden anzumelden, die bei Anthropic registriert ist. Es ist nur ein Anmeldeverfahren und gibt für sich keinen Zugriff auf Konto, Inhalte oder Plan; es entstehen keine Gebühren, Nutzungszuordnung, Credits oder Umsatzbeteiligung.\n- Kunden dürfen keine Claude-Passwörter oder Session-Zugangsdaten abfragen oder speichern und müssen Zugangsdaten und Tokens angemessen schützen.\n- Sign-In-Daten (Kennung, Name, E-Mail) dürfen nur für Anmeldung und Kontoführung dienen; der Kunde braucht eine Datenschutzerklärung und muss die Daten binnen 30 Tagen nach Kontoschließung oder auf Wunsch löschen, außer das Gesetz verlangt Aufbewahrung.\n- Eine E-Mail gilt nur als verifiziert, wenn Anthropics Autorisierung sie so markiert. Anthropic kann Linked Identity für eine App aus Sicherheits-, Missbrauchs- oder Vertragsgründen aussetzen.",
+  "bereich": "richtlinien",
+  "datum": "2026-12-14",
+  "wichtig": false
+}

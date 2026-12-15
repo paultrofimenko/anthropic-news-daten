@@ -1,0 +1,13 @@
+{
+  "id": "platform-release-notes-2026-12-14",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "titel_original": "December 14, 2026",
+  "titel_de": "Plattform: Plugins API verlässt die Beta",
+  "kurz_de": "Die Plugins API ist aus der Beta und braucht den Beta-Header ce-plugins-2026-09-01 nicht mehr. Die content_scan.reason-Werte nutzen nun Unterstriche statt Bindestriche.",
+  "briefing_de": "Release Notes vom 14. Dezember 2026:\n- Die Plugins API ist aus der Beta und braucht den Beta-Header `ce-plugins-2026-09-01` nicht mehr.\n- Eine Anfrage ohne den Header muss einen gültigen `anthropic-version`-Header enthalten.\n- In der Antwort haben die `content_scan.reason`-Werte Unterstriche statt Bindestriche, etwa `credential_exposure` statt `credential-exposure`. SDK- und `ant`-CLI-Releases, die den Header senden, bekommen weiter Bindestriche.\n- Claude-Enterprise-Organisationen können mit der API ihre Plugins inventarisieren, neue Versionen aus eigenen Pipelines veröffentlichen und steuern, wer welches Plugin nutzen darf.",
+  "arbeitsweise_de": "Wer `content_scan.reason` im Code vergleicht, sollte das vor dem Umstieg prüfen: ohne Beta-Header kommen Unterstriche, mit Header (SDK, `ant` CLI) weiter Bindestriche. Die API gilt für Claude-Enterprise-Organisationen.",
+  "bereich": "api",
+  "datum": "2026-12-14",
+  "wichtig": false
+}

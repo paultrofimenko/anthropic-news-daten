@@ -1,0 +1,13 @@
+{
+  "id": "claude-code-2-1-347",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.347",
+  "titel_de": "Claude Code 2.1.347: /eval-builder, Schutz vor rm und Firmen-Login",
+  "kurz_de": "Neu: /eval-builder testet /code-review an deinen alten Pull Requests, eine Sperre gegen rm auf Home-Ordner oder Systemordner und Firmen-Login über Geräteverwaltung. Dazu viele Fixes.",
+  "briefing_de": "Neu in Fassung 2.1.347:\n- /eval-builder (Beta auf bezahlten Claude-Plänen) testet /code-review an deinen früheren Pull Requests und zeigt, ob eine Änderung an REVIEW.md hilft.\n- Auf macOS, Linux und WSL verweigert eine Prüfung `rm` auf deinen Home-Ordner, die ganze Festplatte oder einen Systemordner der obersten Ebene, auch in einem Skript; nicht auf Self-hosted Runnern und nicht mit temporärem Config-Ordner.\n- Blockiert der Auto-Modus eine Aktion, erscheint beim Stopp eine Rückfrage, sie zu erlauben; im Terminal erlaubt `ctrl+x y` sie dauerhaft, `ctrl+x o` einmalig.\n- Firmen-Login über Geräteverwaltung: `inferenceIdpOidc` und `ANTHROPIC_BASE_URL` in den Managed Settings setzen, dann melden sich Leute über den Identity Provider an, ohne `apiKeyHelper`-Skript.\n- Außerdem: `/desktop` und `claude --desktop` für Anmeldung mit API-Key oder Console-Konto, Skills aus MCP-Servern (Beta) auf Bedrock, Vertex und Foundry (nicht in `claude -p`, nur wenn ein Admin `disableDirectMcpSkills` auf `false` setzt), MCP-Tasks in Forks und Subagents sowie viele Fixes.",
+  "arbeitsweise_de": "Wer `$20` oder ähnliche Preise in Skills und Commands schreibt, profitiert vom Fix: `$N` ist jetzt eine einzelne Ziffer, für spätere Argumente `$ARGUMENTS[10]` verwenden. Admins mit Gerätemanagement können den Login über den eigenen Identity Provider prüfen.",
+  "bereich": "claude-code",
+  "datum": "2026-12-14",
+  "wichtig": false
+}
