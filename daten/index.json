@@ -1,8 +1,142 @@
 {
  "version": 1,
- "erzeugt": "2026-12-15T01:52:25.140Z",
- "anzahl": 236,
+ "erzeugt": "2026-12-15T23:14:34.841Z",
+ "anzahl": 247,
  "beitraege": [
+  {
+   "id": "platform-release-notes-2026-12-16",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel_original": "December 16, 2026",
+   "titel_de": "Plattform: Tracing für Advisor-Tool und Compactions",
+   "kurz_de": "API-Tracing deckt jetzt die Aufrufe des Advisor-Tools an sein Modell und Compactions in Managed-Agents-Sitzungen ab. Bei Compactions liegen Modell und Token-Nutzung nun auf den Spans der Modell-Anfragen.",
+   "briefing_de": "Release Notes vom 16. Dezember 2026:\n- Das API-Tracing erfasst die Aufrufe des Advisor-Tools an sein Modell: Jeder Aufruf hat einen `anthropic.model_request`-Span mit dem Modell des Advisors und der Token-Nutzung.\n- Das API-Tracing erfasst Compactions in Managed-Agents-Sitzungen. Modell und Token-Nutzung einer Compaction stehen jetzt auf den Spans ihrer Modell-Anfragen.",
+   "arbeitsweise_de": "Wer Abfragen hat, die Modell und Token-Nutzung von Compactions vom `anthropic.compaction`-Span lesen, muss sie laut Release Notes anpassen.",
+   "bereich": "api",
+   "datum": "2026-12-16",
+   "wichtig": false
+  },
+  {
+   "id": "anthropic-openai-meta-taeuschende-rekrutierung",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "titel_original": "Disrupting a deceptive recruitment operation",
+   "titel_de": "Täuschende Anwerbung für Russlands Krieg unterbunden",
+   "kurz_de": "Anthropic, OpenAI und Meta haben 2026 Aktivitäten unterbunden, mit denen Ausländer täuschend für Russlands Krieg gegen die Ukraine angeworben wurden. Claude diente dem „Back Office“ der Operation.",
+   "briefing_de": "Bericht von Anthropic (mit Beitrag von Meta; OpenAI hat einen eigenen Bericht):\n- Im September 2026 sperrte Anthropic ein Konto; die Untersuchung fand mindestens 12 Konten einer Operation von mindestens 52 Personen einer Moskauer Softwarefirma, die als Fassade diente. Ziel waren wirtschaftlich schwache Arbeitssuchende in Ländern wie Simbabwe, der Demokratischen Republik Kongo und Ecuador.\n- Angeboten wurde Arbeit ohne Kampfeinsatz (Fahrer, Klempner, Techniker) mit etwa 15.000 US-Dollar einmalig und etwa 2.500 US-Dollar Monatsgehalt. Laut Bericht war das täuschend: Die Einmalzahlung war nicht in voller Höhe vorgesehen, die Rekruten sollten als Frontsoldaten eingezogen werden.\n- Claude wurde für Software zur Nachverfolgung der Rekruten, Anwerbeskripte, Reiserouten, Gehaltslisten und Berichte sowie für eine App genutzt, die Standort, Anruflisten und Textnachrichten der Rekruten auslas.\n- Reaktion: Konten gesperrt, Indikatoren an andere Plattformen geteilt, neue Erkennungsmethoden und ein eigener Policy-, Erkennungs- und Prüfprozess für täuschende Anwerbung. Es gibt Hinweise, dass mindestens 15 Betroffene nach Russland reisten.",
+   "bereich": "richtlinien",
+   "datum": "2026-12-15",
+   "wichtig": false
+  },
+  {
+   "id": "claude-code-2-1-348",
+   "quelle": "code-changelog",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel_original": "Claude Code 2.1.348",
+   "titel_de": "Claude Code 2.1.348: Anhänge in Hooks, Textauswahl, viele Fixes",
+   "kurz_de": "Neu: `UserPromptSubmit`-Hooks bekommen die mitgesendeten Bilder und Dokumente als `attachments`, im Vollbildmodus lässt sich Text per Tastatur auswählen. Dazu viele Fixes, u. a. zum Auto-Modus.",
+   "briefing_de": "Neu in Fassung 2.1.348:\n- `UserPromptSubmit`-Hooks erhalten `attachments`: die mit dem Prompt gesendeten Bilder und Dokumente, bei Bildern mit Dateipfad.\n- Im Vollbildmodus zeigt `Shift+Left` bei leerem Prompt einen Cursor zum Auswählen, `Ctrl+]` öffnet den Link unter dem Cursor.\n- `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: Ist die Variable gesetzt, stellt `claude -p` eine beschädigte `~/.claude.json` aus dem neuesten guten Backup wieder her, statt abzubrechen.\n- Windows: Ein `rm` auf deinen Home-Ordner, direkt in einem Git-Bash-Befehl getippt, wird verweigert – nicht aber in einem Skript, `bash -c` oder PowerShell.\n- Fixes u. a.: Auto-Modus blockierte Schritte eines gerade freigegebenen Plans, verweigerte die erste Änderung an Dateien wie `package.json` (Regression in 2.1.346) und einige Bash-Befehle, die nichts löschen; Regressionen aus 2.1.347 hinter Gateways; Rewind nach `/compact`; Plugin-Updates, die eigene unveröffentlichte Änderungen im Marketplace-Ordner löschten (landen jetzt für eine Weile in `~/.claude/plugins/.trash`).",
+   "arbeitsweise_de": "Wer Hooks auf `UserPromptSubmit` nutzt, kann nun auch Bilder und Dokumente des Prompts auswerten. Wer Claude Code hinter einem Gateway oder Cloud-Proxy betreibt, sollte laut Changelog auf 2.1.348 aktualisieren, wenn 2.1.347 dort Nachrichten scheitern ließ.",
+   "bereich": "claude-code",
+   "datum": "2026-12-15",
+   "wichtig": false
+  },
+  {
+   "id": "desktop-ssh-sitzungen",
+   "quelle": "code-doku",
+   "url": "https://code.claude.com/docs/en/desktop-ssh",
+   "titel_original": "SSH sessions in Claude Desktop",
+   "titel_de": "Claude Desktop: SSH-Sitzungen auf entfernten Rechnern",
+   "kurz_de": "Neue Doku-Seiten beschreiben SSH-Sitzungen: Claude Code läuft auf einem entfernten Rechner, du arbeitest in Claude Desktop. Dazu je eine Seite für Admins und zur Fehlersuche.",
+   "briefing_de": "Drei neue Doku-Seiten zu SSH-Sitzungen in Claude Desktop:\n- Einrichten: Im Code-Tab unter „Other machines“ → „Add SSH connection“ Host eintragen (Name aus `~/.ssh/config` oder `user@hostname`). Der Rechner braucht Linux, macOS oder Windows (x86_64/arm64), SFTP, etwa 1 GB freien Platz im Home-Ordner (nicht `noexec`), da Claude Code aus `~/.claude/remote/` läuft. Ohne SFTP auf Linux/macOS fehlen u. a. Vorschau, Anhänge und Diff-Ansicht.\n- Admins: Mit Managed Settings lässt sich begrenzen, wo Sitzungen laufen (`sshHostAllowlist`, `disableDesktopLocalSessions`); `sshConfigs` stellt gespeicherte Verbindungen bereit. Bei Drittanbietern (z. B. Bedrock) sind SSH-Sitzungen standardmäßig aus und eine eigene Anleitung gilt.\n- Fehlersuche: Meldungen von Desktop nachschlagen, u. a. zu Proxy oder CA-Zertifikat auf Linux-Rechnern.\n- Sicherheitshinweis der Doku: nur Rechner verbinden, denen du vertraust; im Auto- oder Bypass-Modus kann ein übernommener Rechner einige Tools auf deinem Computer nutzen.",
+   "bereich": "claude-code",
+   "datum": "2026-12-15",
+   "wichtig": false
+  },
+  {
+   "id": "economic-index-daten-monatlich",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+   "titel_original": "Anthropic Economic Index data release: December 2026",
+   "titel_de": "Economic Index: Daten künftig monatlich",
+   "kurz_de": "Anthropic veröffentlicht die Economic-Index-Daten ab jetzt monatlich, etwa 45 Tage nach Monatsende. Die Freigabe deckt Daten bis Oktober 2026 für Chat und Cowork, die First-Party-API und Claude Code ab.",
+   "briefing_de": "Dezember-2026-Datenfreigabe des Economic Index:\n- Daten erscheinen monatlich, etwa 45 Tage nach Monatsende; Download bei Hugging Face oder auf der Economic-Index-Website. Vergangene Daten können korrigiert werden, jede Fassung bekommt ein Changelog.\n- Umfang: Daten bis Oktober 2026, standardisiert für Chat und Cowork, die First-Party-API und Claude Code. Chat-Zeitreihe ab April 2024, 1P-API und Claude Code ab April 2026.\n- Neue Pipelines: festes Sample je Stunde und Produkt statt einer Woche, Klassifizierung aller Monate mit Sonnet 4.6, neuere O*NET- und SOC-Fassungen, einheitliche Filterregeln. Die Daten sind ein neuer Ausgangspunkt – Trends nur innerhalb dieser Reihe vergleichen, nicht mit früheren Berichten.\n- Befund: Die Nutzung verteilt sich auf mehr Aufgaben; die häufigsten 1 % der Aufgaben machten im Oktober 2024 etwa 32 % der Gespräche aus, zwei Jahre später 26 %.",
+   "bereich": "forschung",
+   "datum": "2026-12-15",
+   "wichtig": false
+  },
+  {
+   "id": "economic-index-undercurrents",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "titel_original": "Anthropic Economic Index report: Undercurrents",
+   "titel_de": "Economic Index „Undercurrents“: KI und Arbeitsmarkt",
+   "kurz_de": "Der Bericht sieht in den USA schnelleres Produktivitätswachstum in KI-exponierten Branchen, aber keinen sichtbaren Effekt auf Arbeitslosigkeit oder Löhne. Nutzer berichten steigenden Nutzen von KI.",
+   "briefing_de": "Wichtigste Befunde des Berichts (nur US-Arbeitsmarkt, soweit nicht anders genannt):\n- In den am stärksten KI-exponierten Branchen (oberes Viertel) beschleunigte sich das jährliche Produktivitätswachstum seit 2025 um 6 Prozentpunkte mehr als in anderen; KI sei „wahrscheinlich nicht die einzige Ursache“.\n- Arbeitslosigkeit und Löhne: Unterschiede zwischen mehr und weniger KI-exponierten Jobs sind seit Ende der Pandemie stabil.\n- Befragte Claude-Nutzer in stärker exponierten Jobs, die „a lot“ oder „enormously“ mehr Produktivität nannten: von 73 % (April) auf 84 % (Oktober). Über alle Jobs hinweg könne KI laut Befragten 44 % der Aufgaben allein erledigen (April: 36 %).\n- Einschreibungen in Informatik-Studiengängen an US-Hochschulen sind seit 2024 um fast 20 % gesunken; Firmen beschreiben breitere Rollen für Beschäftigte, die KI nutzen.",
+   "bereich": "forschung",
+   "datum": "2026-12-15",
+   "wichtig": false
+  },
+  {
+   "id": "embedded-evaluators-policy-prinzipien",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "titel_original": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "titel_de": "Sieben Prinzipien für eingebettete unabhängige Prüfer",
+   "kurz_de": "Anthropic fordert, dass Gesetze Entwickler von Spitzenmodellen zu eingebetteter Bewertung durch unabhängige Prüfer (IVOs) verpflichten, und nennt sieben Prinzipien. Politik solle solche Gesetze 2027 verabschieden.",
+   "briefing_de": "Anthropic legt sieben Prinzipien für ein Gesetz zu eingebetteter Bewertung vor; eine Teamstelle von METR ist bereits bei Anthropic eingebettet:\n- Fokus auf katastrophale Risiken: Kontrollverlust, automatisierte KI-Forschung und -Entwicklung, biologische Waffen, offensive Cyberoperationen, Sicherheit von Modellgewichten; zuerst Kontrollverlust und automatisierte KI-F&E.\n- IVOs prüfen Sicherheitspraxis und bilden ein eigenes Risikourteil; Regierungen sollen auf Befunde reagieren können (Empfehlungen nicht für sich bindend).\n- Zugang ähnlich dem interner Sicherheitsteams, mit Schutz sensibler Daten; Berichte öffentlich, neutral, belegt; IVOs unabhängig von den geprüften Entwicklern; Politik soll die Zahl qualifizierter IVOs erhöhen.\n- Gelten soll das für Entwickler über Schwellen bei KI-Umsatz oder KI-Ausgaben und für Modelle mit mehr als 10²⁵ FLOPs; Anthropic nennt das selbst ein unvollkommenes Maß. Die Prinzipien sind ein Zwischenstand.",
+   "bereich": "richtlinien",
+   "datum": "2026-12-15",
+   "wichtig": false
+  },
+  {
+   "id": "platform-doku-plugins-api-projekte-efs",
+   "quelle": "platform-doku",
+   "url": "https://platform.claude.com/docs/en/manage-claude/plugins-api/troubleshooting",
+   "titel_original": "31 neue Einträge (Platform-Doku)",
+   "titel_de": "Platform-Doku: 31 neue Seiten zu Plugins API, Projekt-Berichten und mehr",
+   "kurz_de": "Die Platform-Doku hat 31 neue Seiten, u. a. Fehlersuche zur Plugins API, Berichte nach Projekt und Projekt-Tag in der Usage-and-Cost-Analytics-API (Beta) und das Cyber Verification Program mit Enterprise Frontier Safeguards.",
+   "briefing_de": "Neu in der Platform-Doku:\n- Plugins API: Seite zur Fehlersuche (Scan blockiert eine Version, Scan endet mit `errored`, Upload schlägt fehl, `registration_pending`) und Referenzseiten zu Organization-Plugins (create, retrieve, update).\n- Usage and Cost Analytics API (Beta, Header `analytics-usage-cost-2026-08-24`): Nutzung und Kosten nach claude.ai-Projekt und Projekt-Tag, etwa für Kostenstellen; mit Seiten zu Regeln, Limits und Fehlersuche.\n- Enterprise Frontier Safeguards (Beta): Das Cyber Verification Program funktioniert mit EFS auf Claude Platform, Claude Platform on AWS und Claude Models on Google Cloud (Anthropic managed bzw. Google managed nach Opt-in); EFS meldet dich nicht automatisch an, die Bewerbung läuft separat.\n- Außerdem eine Referenzseite zum Löschen von API-Keys in der Organisations-API.",
+   "bereich": "api",
+   "datum": "2026-12-15",
+   "wichtig": false
+  },
+  {
+   "id": "platform-release-notes-2026-12-15",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel_original": "December 15, 2026",
+   "titel_de": "Plattform: Terraform-Provider mit Breaking Changes, mehr API-Tracing",
+   "kurz_de": "Der neueste Terraform-Provider enthält Breaking Changes: Einige Argumente und Attribute sind jetzt Objekte. Außerdem lehnt die Claude API mehr Aufrufe aus Managed-Agents-Sandboxes mit `limited` Netzwerk ab; API-Tracing deckt mehr ab.",
+   "briefing_de": "Release Notes vom 15. Dezember 2026:\n- Terraform-Provider: Die neueste Fassung enthält Breaking Changes, einige Argumente und Attribute sind nun Objekte. Als String gesetzt, bricht `terraform plan` ab. Ein Vergleich mit einem String gibt keinen Fehler und kann dazu führen, dass Terraform Ressourcen ändert, zerstört oder anlegt. Details im Changelog des Providers.\n- Die Claude API lehnt mehr Aufrufe aus Claude-Managed-Agents-Cloud-Sandboxes mit `limited` Netzwerkzugriff ab, etwa Aufrufe mit dem API-Key oder Token einer anderen Organisation. Die Fehler erreichen die Sandboxes stufenweise; die Doku „Claude API restrictions in limited sandboxes“ nennt die Aufrufe und den Umzug.\n- API-Tracing ist jetzt auf Claude Models on Google Cloud (Anthropic managed) verfügbar: Mit der Rolle `roles/claude.admin` ein OpenTelemetry-Ziel in der Console oder per Admin API anlegen.\n- API-Tracing deckt jetzt auch den OpenAI-kompatiblen Endpunkt `POST /v1/chat/completions` ab (Span `anthropic.chat.completions.create`; bei „Full content“ samt Prompts und Antworten) sowie die Anfragen der API an deine MCP-Server (`initialize`, `tools/list`, `tools/call`) mit eigenem MCP-Client-Span.",
+   "arbeitsweise_de": "Wer Claude-Ressourcen mit Terraform verwaltet, sollte vor dem Update des Providers dessen Changelog lesen und `terraform plan` prüfen, weil ein Vergleich mit einem String ohne Fehler Änderungen auslösen kann. Wer Managed Agents mit `limited` Netzwerk nutzt und aus der Sandbox heraus Claude-API-Aufrufe macht, sollte diese laut Doku aus der Sandbox verlagern.",
+   "bereich": "api",
+   "datum": "2026-12-15",
+   "wichtig": true,
+   "lernkarten": [
+    {
+     "frage_de": "Was bricht beim neuesten Terraform-Provider für Claude, wenn ein Argument als String gesetzt wird?",
+     "antwort_de": "Einige Argumente und Attribute sind jetzt Objekte. Als String gesetzt, bricht `terraform plan` ab; ein Vergleich mit einem String gibt keinen Fehler und kann Ressourcen ändern, zerstören oder anlegen."
+    },
+    {
+     "frage_de": "Welche Aufrufe lehnt die Claude API aus Managed-Agents-Sandboxes mit `limited` Netzwerk jetzt vermehrt ab?",
+     "antwort_de": "Zum Beispiel Aufrufe mit dem API-Key oder Token einer anderen Organisation. Die Fehler kommen stufenweise; die Doku „Claude API restrictions in limited sandboxes“ zeigt den Umzug."
+    }
+   ]
+  },
+  {
+   "id": "scaling-agents-evidenz",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/institute/scaling-agents",
+   "titel_original": "Evidence from scaling agents at Anthropic",
+   "titel_de": "Agententeams bei Anthropic: Belege aus dem eigenen Betrieb",
+   "kurz_de": "Der Anthropic Institute berichtet: Im Oktober 2026 liefen auf der meistgenutzten internen Plattform rund 43.000 Agenten gleichzeitig, bei etwa 5.300 Beschäftigten. Größere Agententeams erreichen Ziele deutlich schneller.",
+   "briefing_de": "Veröffentlicht am 15. Dezember 2026 vom Anthropic Institute:\n- Agenten übertreffen die Beschäftigten: Im Oktober 2026 liefen auf der meistgenutzten internen Plattform etwa 43.000 Agenten gleichzeitig (August: etwa 30.000), bei etwa 5.300 Beschäftigten. Rund drei Viertel der Agenten arbeiten in Teams von 10 oder mehr.\n- Der Anteil der Agenten-Ausgabe, der für einen Menschen mindestens eine Arbeitswoche dauern würde, stieg von etwa 4 % im März auf etwa 70 % im Oktober; offene Aufgaben ohne klare Vorgabe von 5 % auf 41 % der erfolgreichen Sitzungen mit Menschen.\n- „Team scaling factor“: misst, wie viel schneller ein größeres Team ein Leistungsniveau erreicht. In 14 internen Tests lag er je nach Aufgabe zwischen 0,38 und 0,91. Ein 100-Agenten-Team erreichte 50 % des Endergebnisses etwa viermal, 95 % etwa zehnmal schneller als ein 10-Agenten-Team (nach Token: etwa 2,5-fach bzw. 1,14-fach).\n- Frühe Hinweise auch außerhalb der KI-Forschung: In einem Test zu Antikörper-Design erreichte ein 100-Agenten-Team die Qualität eines 10-Agenten-Teams in etwa der halben Zeit.\n- Der Beitrag warnt selbst: Nachrichten- und Code-Menge überzeichnen die Produktivität wahrscheinlich, und Zeitschätzungen sind ein unvollkommenes Maß.",
+   "arbeitsweise_de": "Für alle, die mit mehreren Agenten bauen: Laut Beitrag hängt der Nutzen zusätzlicher Agenten davon ab, wie gut sich eine Aufgabe in unabhängige Teile zerlegen lässt; bei anderen Aufgaben können Agenten Arbeit doppeln oder mehr Zeit mit Abstimmung verbringen. Bessere Modelle machen dasselbe Team wirksamer.",
+   "bereich": "forschung",
+   "datum": "2026-12-15",
+   "wichtig": false
+  },
   {
    "id": "claude-code-2-1-347",
    "quelle": "code-changelog",
@@ -197,9 +331,9 @@
    "quelle": "platform-release-notes",
    "url": "https://platform.claude.com/docs/en/release-notes/overview",
    "titel_original": "December 10, 2026",
-   "titel_de": "Plattform: Admin API für Projekt-Tags, Spans für Message Batches",
-   "kurz_de": "Mit der Admin API (Beta) verwaltest du Projekt-Tags, die Nutzung und Kosten deiner Claude-Enterprise-Organisation klassifizieren. Die API sendet nun auch Spans für Message Batches.",
-   "briefing_de": "Release Notes vom 10. Dezember 2026:\n- Admin API für Projekt-Tags (Beta): Tag-Keys auflisten, Werte zur Liste eines Tag-Keys hinzufügen und die Tags von claude.ai-Projekten aus eigenen Systemen setzen. Die Tags klassifizieren Nutzung und Kosten deiner Claude-Enterprise-Organisation.\n- Für die Requests in einem Message Batch sendet die API beim Verarbeiten `anthropic.messages.create`-Spans. Ein großer Batch kann viele Spans senden; mit „Full content“ enthalten sie Prompts und Antworten der Requests.\n- Abschalten für einen Batch: die Create-Anfrage mit einem `traceparent`-Header senden, dessen Sampled-Flag aus ist.",
+   "titel_de": "Plattform: Projekt-Tags, Nutzung je Projekt, Spans für Message Batches",
+   "kurz_de": "Mit der Admin API (Beta) verwaltest du Projekt-Tags für Nutzung und Kosten deiner Claude-Enterprise-Organisation; die Analytics-API schlüsselt nach Projekt und Tag auf. Message Batches senden Spans.",
+   "briefing_de": "Release Notes vom 10. Dezember 2026:\n- Admin API für Projekt-Tags (Beta): Tag-Keys auflisten, Werte zur Liste eines Tag-Keys hinzufügen und die Tags von claude.ai-Projekten aus eigenen Systemen setzen. Die Tags klassifizieren Nutzung und Kosten deiner Claude-Enterprise-Organisation.\n- Für die Requests in einem Message Batch sendet die API beim Verarbeiten `anthropic.messages.create`-Spans. Ein großer Batch kann viele Spans senden; mit „Full content“ enthalten sie Prompts und Antworten der Requests.\n- Abschalten für einen Batch: die Create-Anfrage mit einem `traceparent`-Header senden, dessen Sampled-Flag aus ist.\n- Die Usage and Cost Analytics API schlüsselt Nutzung und Kosten nach claude.ai-Projekt und Projekt-Tag auf (Beta, für Claude-Enterprise-Organisationen mit Zugang zu Projekt-Tags).",
    "arbeitsweise_de": "Wer OpenTelemetry mit Full content nutzt und Message Batches verarbeitet, sollte wissen, dass dabei viele Spans mit Prompts und Antworten anfallen können; für einzelne Batches lässt sich das per `traceparent`-Header mit ausgeschaltetem Sampled-Flag abstellen. Die Projekt-Tags betreffen nur Claude-Enterprise-Organisationen.",
    "bereich": "api",
    "datum": "2026-12-10",
@@ -3254,6 +3388,18 @@
    "wichtig": false
   },
   {
+   "id": "physical-ai-mhs-fallstudien",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/physical-ai",
+   "titel_original": "Physical AI: Model Hardware Standard case studies",
+   "titel_de": "Physical AI: Fallstudien zum Model Hardware Standard",
+   "kurz_de": "Neue Seite mit sieben Beiträgen zum Model Hardware Standard (MHS), einer Spezifikation, mit der KI-Agenten physische Geräte sicher bedienen: Fallstudien von Genentech, QuEra, HHMI Janelia, Carnegie Mellon u. a.",
+   "briefing_de": "Die Seite „Physical AI“ sammelt Fallstudien aus der Forschungsvorschau des Model Hardware Standard (MHS), datiert 27. August 2026:\n- Genentech: Test der Automatisierung eines Standard-Protein-Assays.\n- QuEra Computing: Laser-Stabilisierung in den eigenen Quantencomputern.\n- HHMI Janelia: Ein Mikroskopie-Aufbau, der auf sieben Herstellerprogrammen beruhte, wurde vereinheitlicht.\n- Carnegie Mellon University: Dosis-Wirkungs-Experimente etwa dreimal schneller.\n- University of Washington: Geräte aus der Ferne überwacht, agentengesteuerte qPCR; Tetsuwan Scientific: qPCRs zur Profilierung der Verschmutzung eines kalifornischen Bachs.",
+   "bereich": "forschung",
+   "datum": "2026-08-27",
+   "wichtig": false
+  },
+  {
    "id": "kontext-regeln-claude-5",
    "quelle": "claude-dev",
    "url": "https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/",
@@ -3960,7 +4106,7 @@
    "titel_de": "API und Plattform",
    "kurz_de": "Wie Programme Claude einbauen: Schnittstellen, Werkzeuge, Grenzen.",
    "einleitung_de": "Über die Claude-API (eine Schnittstelle, über die Programme mit Claude sprechen) bauen Entwickler Claude in eigene Anwendungen ein. Dafür gibt es zwei Wege: die Messages-API für volle Kontrolle und Claude Managed Agents für lange Aufgaben, die Anthropic betreibt.",
-   "stand": "2026-12-12",
+   "stand": "2026-12-15",
    "grafik": {
     "art": "schritte",
     "titel_de": "Der Weg für neue Entwickler",
@@ -4023,13 +4169,17 @@
       {
        "text_de": "Managed Agents (Beta): Die Claude API lehnt manche Aufrufe aus Cloud-Sandboxes mit limited-Netzwerk ab (Fehler 400, 403 oder 404, z. B. bei Schlüsseln einer anderen Claude-Organisation). Vor dem 14.12.2026 nimmt sie viele noch an – solche Aufrufe vorher aus der Sandbox verlegen",
        "quelle": "https://platform.claude.com/docs/en/managed-agents/limited-sandbox-api-calls"
+      },
+      {
+       "text_de": "Terraform-Provider 0.2.0 (15.12.2026): Einstellungen, die Strings waren (z. B. effort = \"high\"), sind jetzt Objekte (effort = { high = {} }). Bis zur Anpassung bricht terraform plan ab; ein nicht angepasster Vergleich mit einem String gibt keinen Fehler und kann Ressourcen zerstören – den ersten Plan vor dem Apply lesen",
+       "quelle": "https://platform.claude.com/docs/en/release-notes/overview"
       }
      ],
      "quelle": "https://platform.claude.com/docs/en/api/overview",
      "geaendert": {
-      "am": "2026-12-12",
+      "am": "2026-12-16",
       "durch": [
-       "managed-agents-limited-sandbox-api-calls"
+       "platform-release-notes-2026-12-15"
       ]
      }
     },
@@ -4119,7 +4269,8 @@
    ],
    "gesehen": [
     "platform-release-notes-2026-12-09",
-    "managed-agents-limited-sandbox-api-calls"
+    "managed-agents-limited-sandbox-api-calls",
+    "platform-release-notes-2026-12-15"
    ]
   },
   {
