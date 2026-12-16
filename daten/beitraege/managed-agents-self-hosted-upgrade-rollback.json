@@ -1,0 +1,13 @@
+{
+  "id": "managed-agents-self-hosted-upgrade-rollback",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/roll-back",
+  "titel_original": "Self-hosted Claude Managed Agents: roll back, restore a backup, special upgrade cases, troubleshooting",
+  "titel_de": "Self-hosted Managed Agents: Rollback, Backup-Restore, Sonderfälle",
+  "kurz_de": "Neue Doku-Seiten beschreiben Rollback, Datenbank-Restore, Sonderfälle beim Upgrade und Fehlersuche für self-hosted Managed Agents.",
+  "briefing_de": "Neue Seiten unter `managed-agents/self-hosted`:\n- Rollback: Die Migration eines Upgrades lässt sich nicht rückgängig machen. Akzeptiert die alte Version die migrierte Datenbank, genügt ein Redeploy (alle Daten bleiben). Sonst musst du das Backup einspielen und verlierst alles, was seit Backup-Beginn geschrieben wurde. Bei Redeploy von 0.16.x oder früher können Sessions fehlschlagen und `/workspace`-Dateien verlieren. Vorher Idle-Cleanup abschalten (`dispatcher.retentionDays` auf `0` bzw. `CMA_SANDBOX_WORKSPACE_KEEP=0`).\n- Restore: Das Backup wird zuerst in eine zweite Datenbank geladen. Danach stehen Sessions seit dem Backup ohne `/workspace`-Dateien da (außer du kopierst sie), unfertige Turns laufen erneut, und ein Restore hebt spätere Agent-Pausen auf, auch von Risikoerkennung. Workload-Authorization-Grants können Zugangsdaten verlieren.\n- Sonderfälle beim Upgrade: u. a. autoscalete Server auf Kubernetes (`helm upgrade` zweimal ausführen), Upgrade ohne Ausfall nur von 0.17.0 auf 0.18.0 auf Kubernetes, gelöschte Sessions bei Upgrade von 0.16.0 oder früher (Volumes können dauerhaft gelöscht werden), frühere Namen `cma-onprem` bei Erstinstallation 0.15.0 oder früher, Connection Strings und Issuer, die mehrere Organisationen teilen (bei Upgrade von 0.17.0 oder früher).\n- Fehlersuche: Logs lesen, `helm upgrade` hängt, Konflikte bei `.spec.replicas`, fehlendes `CMA_PG_USER` bei Compose (nicht von Hand setzen, sonst startet der Stack mit leerer Datenbank).",
+  "arbeitsweise_de": "Betreibst du self-hosted Managed Agents: Lege vor jedem Upgrade ein Backup samt Schlüssel an und lies die Sonderfälle zu deiner Ausgangsfassung, bevor du startest. Die Hinweise gelten nur für selbst betriebene Server, nicht für den gehosteten Dienst.",
+  "bereich": "api",
+  "datum": "2026-12-16",
+  "wichtig": false
+}

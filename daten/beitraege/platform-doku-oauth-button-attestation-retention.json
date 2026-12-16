@@ -1,0 +1,13 @@
+{
+  "id": "platform-doku-oauth-button-attestation-retention",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/attestation-retention",
+  "titel_original": "Attestation retention and encryption; Link your Claude organization button",
+  "titel_de": "Doku: Speicherung von Security-posture-Attestierungen, Linked-billing-Button",
+  "kurz_de": "Neue Platform-Doku-Seiten: Was Anthropic bei Security-posture-Attestierungen speichert und wie lange, sowie der Button „Link your Claude organization“ für Linked billing.",
+  "briefing_de": "Zwei neue Seiten:\n- Attestierungen (Security posture): Anthropic speichert die jeweils letzte Attestierung als Felder (Control, Wert Completed/Accepted risk/Failed, Zeitpunkt, Enddatum, Konto der Person) und Kommentar, bis jemand sie löscht oder Anthropic sie mit der Organisation löscht. Ablauf, eigene Aufbewahrungsfrist für Konversationen oder gelöschte Konten der Person ändern daran nichts (bei gelöschtem Konto bleiben die Felder ohne das Konto).\n- Datenhandhabung: Mit CMEK ist der Kommentar mit deinem Schlüssel verschlüsselt, die Felder nicht. Bei HIPAA-ready Enterprise-Plänen lässt sich ein Kommentar meist nicht speichern; ein vorher gespeicherter bleibt gespeichert, wird aber ausgeblendet. Löschen oder erneutes Attestieren kann ihn entfernen.\n- Button „Link your Claude organization“ (Linked billing, Claude Platform OAuth ist eine Beta): fertiges HTML und CSS; ändern darfst du nur Größe und hell/dunkel, nicht Schrift, Farben oder Logo-Verhältnis.",
+  "arbeitsweise_de": "Setzt du Linked billing ein, nimm den Button unverändert aus der Doku. Brauchst du einen versteckten Attestierungs-Kommentar, sprich vor dem Löschen oder erneuten Attestieren mit dem Anthropic-Account-Team.",
+  "bereich": "unternehmen",
+  "datum": "2026-12-16",
+  "wichtig": false
+}
