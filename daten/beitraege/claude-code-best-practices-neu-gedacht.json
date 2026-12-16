@@ -1,0 +1,13 @@
+{
+  "id": "claude-code-best-practices-neu-gedacht",
+  "quelle": "claude-dev-rss",
+  "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+  "titel_original": "Rethinking Claude Code best practices",
+  "titel_de": "Claude Code Best Practices: weg vom Prompt, hin zum Setup",
+  "kurz_de": "Ein Playbook von claude.dev: Best Practices liegen jetzt weniger im Prompt als im Setup. Es erklärt Auto-Modus, Deny-Regeln, Sandbox, Cloud-Sessions, Checks und Hooks, CI, Reviews und Orchestrierung.",
+  "briefing_de": "Das Playbook (Lydia Hallie, 16. Dezember 2026) gliedert sich in Steuern, Freigeben, Prüfen und Orchestrieren:\n- Steuern: Veraltete Anweisungen wie IMPORTANT oder NEVER in der CLAUDE.md können neuere Modelle vom Kurs bringen; `/doctor prompt-audit` prüft CLAUDE.md und Skills gegen das aktuelle Modell. Harte Regeln gehören in Deny-Regeln, Hooks oder CI.\n- Freigeben: Der Auto-Modus (ein zweites Modell) ersetzt die meisten manuellen Freigaben. In einem Test mit 1.053 Testern bemerkten etwa 14 % einen eingeschleusten gefährlichen Befehl, der Auto-Modus blockierte 89 %; er senkt das Risiko, beseitigt es aber nicht. Deterministisch schützen Deny-Regeln, die Sandbox (nur Shell-Befehle, nicht Dateitools, MCP-Server und Hooks) und Cloud-Sessions auf eigener Maschine.\n- Prüfen: Vorab Akzeptanztests schreiben lassen, eine `verify`-Skill einsetzen, Checks in einem Stop-Hook (Exit-Code 2, damit Claude weiterarbeitet) und dieselbe CI auf jedem PR; CODEOWNERS schützt Tests und Regeln.\n- Orchestrieren: Eine Hauptsitzung startet je Aufgabe einen Thread (in der Cloud, mit eigener Maschine); Projekte sind in der Beta und noch im Rollout. Geplante Aufgaben sind in der Research Preview, Claude Tag gibt es auf Team und Enterprise.",
+  "arbeitsweise_de": "Wer Claude Code in langen oder parallelen Sitzungen nutzt, kann CLAUDE.md ausmisten, harte Regeln als Deny-Regeln, Hooks oder CI-Checks umsetzen und Cloud-Sessions mit eng gefassten Hosts und Schlüsseln einrichten. Cloud-Sessions brauchen Pro, Max, Ultra, Team oder Enterprise und gehen nicht mit API-Key, Cloud-Anbieter, Zero Data Retention oder kundeneigenen Schlüsseln; auf nativem Windows gibt es die Sandbox nicht.",
+  "bereich": "entwickler",
+  "datum": "2026-12-16",
+  "wichtig": false
+}

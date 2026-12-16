@@ -1,0 +1,13 @@
+{
+  "id": "claude-code-2-1-349",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.349",
+  "titel_de": "Claude Code 2.1.349: MCP-Ereignisse, Claude-Platform-Plugin, Sandbox-Prompt",
+  "kurz_de": "Neu: Claude Code kann Ereignisse von MCP-Servern abonnieren (Opt-in-Beta auf Pro, Max und Ultra) und bringt das Plugin „Claude Platform“ mit. Dazu viele Fixes und geänderte Standardwerte.",
+  "briefing_de": "Neu in Fassung 2.1.349:\n- MCP-Ereignisse abonnieren: Opt-in-Beta auf Pro, Max und Ultra (Details in der MCP-Doku).\n- Eingebautes Plugin „Claude Platform“ durchsucht beim Bauen die Claude-API-Doku, auf Pro, Max und Ultra in interaktiven Terminal-Sitzungen; abschaltbar in `/plugin`.\n- Neu: Anmeldeaufforderung, wenn ein MCP-Server oder ein claude.ai-Connector während eines Tool-Aufrufs Authentifizierung verlangt; `CLAUDE_CODE_WEB_SEARCH_MODEL` wählt das Modell für Websuchen.\n- Geändert: Das Standardlimit gleichzeitiger Subagents pro Sitzung steigt von 20 auf 64 (32 bei höchstens 4 GB Speicher); `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS` setzt einen anderen Wert.\n- Geändert: Ein Befehl an eine nicht erlaubte Seite scheitert im Sandbox-Netzwerk sofort, nach dem Zug fragt eine Karte (`Ctrl+X O` erlaubt für die Sitzung, `Ctrl+X Y` dauerhaft). Befehle mit langem `sleep` laufen jetzt, statt blockiert zu werden, und wandern zum Timeout in den Hintergrund.\n- Geändert: Auf macOS und Linux laufen Shell-Startdateien in sandboxed Sitzungen in einem leeren Ordner; projektspezifische Aliase und Funktionen laden nicht (Variablen setzt du in `env` der Einstellungen). Nicht installierte Plugins aus `enabledPlugins` lädt Claude Code in interaktiven Sitzungen nicht mehr automatisch nach (`claude plugin install` oder `/reload-plugins`).\n- Dazu viele Fixes, u. a. zu Bash-Deny-Regeln, Subagents, MCP-Anmeldung, OpenTelemetry-Ereignissen und Remote Control.",
+  "arbeitsweise_de": "Wer Claude Code mit Sandbox, Plugins aus `enabledPlugins` oder vielen parallelen Subagents nutzt, sollte die geänderten Standardwerte prüfen. Das Claude-Platform-Plugin und MCP-Ereignisse gelten nur auf den genannten Plänen.",
+  "bereich": "claude-code",
+  "datum": "2026-12-16",
+  "wichtig": false
+}

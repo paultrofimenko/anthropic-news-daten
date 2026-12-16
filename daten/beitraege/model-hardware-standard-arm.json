@@ -1,0 +1,12 @@
+{
+  "id": "model-hardware-standard-arm",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+  "titel_original": "Advancing the Model Hardware Standard with Arm",
+  "titel_de": "Model Hardware Standard: Zusammenarbeit mit Arm ausgebaut",
+  "kurz_de": "Anthropic, HHMI Janelia und Arm bringen den Model Hardware Standard (MHS) zu mehr Geräten, von Sensoren bis Robotern. Der Standard soll als Open Source erscheinen; bis dahin läuft die Forschungsvorschau.",
+  "briefing_de": "Der Model Hardware Standard (MHS) ist eine Spezifikation, mit der KI-Agenten physische Geräte sicher bedienen; er ist in der Forschungsvorschau:\n- Arm half, MHS von einzelnen Geräten auf große Flotten auszudehnen, und läuft auch auf Geräten mit wenig Speicher und Leistung, etwa dem Chip in einem Temperatursensor.\n- Chips: Infineon macht seine Chips MHS-kompatibel, NXP Semiconductors prüft den Einbau in seine KI-Software.\n- Roboter: Universal Robots ließ Agenten seine Roboter mit deren eigenen Sicherheitsgrenzen programmieren und arbeitet an der Aufnahme in seine Kundensoftware.\n- Cloud: AWS ergänzt MHS-Unterstützung in Strands Agents; Oracle prüft den Einsatz für Roboter in Rechenzentren und automatisierten Labors.\n- Mit Arm und HHMI Janelia bereitet Anthropic vor, den Standard als Open Source freizugeben; mehr soll bald folgen.",
+  "bereich": "forschung",
+  "datum": "2026-12-16",
+  "wichtig": false
+}
