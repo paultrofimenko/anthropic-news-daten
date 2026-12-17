@@ -1,0 +1,16 @@
+{
+  "id": "claude-conjectures",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/conjectures",
+  "titel_original": "Introducing Claude Conjectures",
+  "titel_de": "Claude Conjectures: offener Katalog mit Ideen aus der Biologie",
+  "kurz_de": "Anthropics Biologie-Team hat mit Claude-Agenten öffentliche Genomdaten durchsucht und teilt mehrere hundert Conjectures in einem offenen Katalog. Dazu gibt es bis zu 100 Mio. Dollar Förderung für Forschende.",
+  "briefing_de": "Claude-Agenten haben zwei Monate lang öffentliche Genom- und Proteinstruktur-Daten ausgewertet und zehntausende mögliche Entdeckungen in der Biologie geliefert.\n- Eine kuratierte Auswahl von mehreren hundert Kandidaten steht als „Claude Conjectures“ in einem offenen Katalog. Eine Conjecture ist gut belegt, aber noch nicht im Experiment bestätigt; sie nennt Behauptung, Belege, Bedeutung und Ideen für weitere Forschung.\n- Anthropic vergibt bis zu 100 Millionen Dollar an Forschende, die Conjectures experimentell prüfen; die Bewerbung läuft über ein Formular neben jeder Conjecture.\n- Beispiele: Genetische Codes, die acht Buchstaben statt drei auf einmal lesen; ein übersehenes Gen im menschlichen Gehirn; eine neue Familie von Geruchsrezeptoren bei Haien.\n- Erste Tests im eigenen Labor stützen vorläufig vier Conjectures; die Ergebnisse stehen in einem technischen Paper.\n- Dazu veröffentlicht: der Algorithmus VIA-align (Open Source, vergleicht Proteinformen) und eine öffentliche Fassung der Protein-/DNA-Datenbank mgdb als Connector für Claude.\n- Die Podcast-Folge „The latest from our biology team“ (Inside Anthropic, Folge 3) erzählt dazu, wie die Agenten Funde prüfen und von Claude auf einer Skala von 1 bis 5 bewerten lassen; bisher gibt es keine 5, aber hunderte 4er.",
+  "bereich": "forschung",
+  "datum": "2026-12-17",
+  "wichtig": false,
+  "ereignis": {
+    "art": "neu",
+    "titel": "Claude Conjectures startet"
+  }
+}

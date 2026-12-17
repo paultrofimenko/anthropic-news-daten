@@ -1,0 +1,13 @@
+{
+  "id": "efs-fuer-eigene-kunden-anbieten",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms",
+  "titel_original": "Offer Enterprise Frontier Safeguards to your customers",
+  "titel_de": "Enterprise Frontier Safeguards für eigene Kunden anbieten (Beta)",
+  "kurz_de": "Freigegebene Unternehmen können Enterprise Frontier Safeguards (EFS) ihren eigenen berechtigten Kunden anbieten (Beta). Neue Doku-Seiten erklären Einrichtung, Berechtigung, Buckets und User Profiles.",
+  "briefing_de": "Laut Release Notes vom 17. Dezember 2026 können freigegebene Unternehmen EFS ihren eigenen berechtigten Kunden anbieten; das Angebot ist in Beta.\n- Voraussetzung: Anthropic muss dein Unternehmen freigeben (Kontakt über das Account-Team oder den Vertrieb). Auf Claude Platform gibt EFS nur Organisationen Zugang, die keine geschützten Gesundheitsdaten (PHI) verarbeiten; ein BAA ändert das nicht.\n- Verfügbarkeit (Beta): Claude API, Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed und Google managed).\n- Berechtigung: Ob ein Angebot „promptable“ ist (Endkunden geben Claude frei formulierte Anweisungen und erhalten offene Ausgaben) oder „non-promptable“ (dein Produkt begrenzt Anweisungen und/oder Ausgabe), bestimmt, wen du bedienen darfst. Promptable: nur berechtigte Endkunden. Non-promptable auf Claude Platform: alle Endkunden des Angebots; nur wer seine Safety-Daten selbst speichert und seine Safety Cases selbst prüft, muss berechtigt sein.\n- Safety-Daten liegen in einem Bucket, den du oder der Kunde hält (Amazon S3 oder Google Cloud Storage; ein eigener Schlüssel des Kunden ist optional). Wer den Schlüssel hält, kann ihn für den betroffenen Verkehr widerrufen.\n- User Profiles: Je Endkunde ein Profil bei promptable Angeboten; bei non-promptable Angeboten auf Claude Platform kann ein als non-promptable markiertes Profil die ganze Anwendung abdecken.\n- Zugehörige Seiten: Einrichtung, Onboarding, Offboarding, Kunden verwalten, Fehlersuche, Status-Felder und Events; ZDR-Antrag für Endkunden über das Verification Portal (Prüfung kann mehrere Wochen dauern).",
+  "arbeitsweise_de": "Relevant für Anbieter, die Claude in eigenen Produkten an Kunden weitergeben, die Claudes leistungsfähigste Modelle mit EFS oder ZDR wollen. Zuerst klären, ob jedes Angebot promptable ist; für Cloud-Plattformen inklusive Claude Platform on AWS vor dem Anlegen von User Profiles das Account-Team fragen. Gilt nicht für Unternehmen ohne Freigabe von Anthropic.",
+  "bereich": "api",
+  "datum": "2026-12-17",
+  "wichtig": false
+}

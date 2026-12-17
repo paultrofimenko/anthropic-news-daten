@@ -1,0 +1,13 @@
+{
+  "id": "claude-code-2-1-352",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.352",
+  "titel_de": "Claude Code 2.1.352: /code-review --stack, MCP-Regeln, viele Fixes",
+  "kurz_de": "Neu: /code-review --stack prüft einen Branch samt Basis-Branches in einem Lauf, Deny-/Ask-Regeln für einzelne MCP-Parameter und die Managed-Einstellung pluginRedirects. Dazu viele Fehlerbehebungen.",
+  "briefing_de": "Neu in Fassung 2.1.352:\n- `/code-review --stack` prüft einen Branch und die Branches, auf denen er aufbaut, in einem Lauf; Funde werden nach Branch gruppiert. Mit `--comment` geht jeder Fund an die Pull Request seines eigenen Branches.\n- Deny- und Ask-Regeln in Settings-Dateien können auf einen Parameter eines MCP-Tools zielen, z. B. `mcp__github__create_pull_request(repo:acme*)`.\n- Neue Managed-Einstellung `pluginRedirects`: Organisationen leiten Nutzer von einem Plugin auf eine geprüfte Kopie in einem eigenen Marketplace um; Aktivierung und nicht geheime Optionen bleiben erhalten.\n- `/diff` hat Tabs für die Repositories der Sitzung (z. B. per `/add-dir`) und funktioniert in Sitzungen in einem Ordner mit mehreren Repositories.\n- Weitere Neuerungen: `sandbox.network.allowLocalPorts` (macOS) für bestimmte localhost-Ports, `OTEL_LOG_TOOL_NAMES`, Rust im `/claude-api`-Skill, Fast Mode (`/fast`) auf Claude Models on Google Cloud (Anthropic managed) für Opus 5.5 und das neueste Fable – nicht in Claude Desktop –, neue Warnungen bei `CLAUDE_CONFIG_DIR` mit `~` und in `/doctor`.\n- Rund 50 Fixes, u. a. zu Resume in Headless-, SDK- und Cloud-Sitzungen, `claude -p`-Ergebnissen, `claude purge` (löschte Sitzungen eines Projekts mit ähnlichem Pfad), Gateways und Hintergrund-Subagents.",
+  "arbeitsweise_de": "Wer gestapelte Branches nutzt, kann sie jetzt mit `/code-review --stack` in einem Lauf prüfen. Admins können MCP-Tools genauer per Parameter sperren oder bestätigen lassen und Plugins per `pluginRedirects` auf geprüfte Kopien umleiten. Der Fast Mode auf Google Cloud gilt nur für Claude Models on Google Cloud (Anthropic managed) und nicht in Claude Desktop.",
+  "bereich": "claude-code",
+  "datum": "2026-12-17",
+  "wichtig": false
+}

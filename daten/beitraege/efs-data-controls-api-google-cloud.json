@@ -1,0 +1,13 @@
+{
+  "id": "efs-data-controls-api-google-cloud",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "titel_original": "November 24, 2026",
+  "titel_de": "Data-Controls-API legt EFS-Buckets und -Schlüssel fest (Beta)",
+  "kurz_de": "Die neue Data-Controls-API (Beta) setzt die Cloud-Storage-Buckets und Cloud-KMS-Schlüssel, die Enterprise Frontier Safeguards für dein Projekt auf Google Clouds Agent Platform nutzt. Dafür braucht es Anthropics Freigabe.",
+  "briefing_de": "Release Notes vom 24. November 2026:\n- Neu in Beta: die Data-Controls-API.\n- Sie legt die Cloud-Storage-Buckets und Cloud-KMS-Schlüssel fest, die Enterprise Frontier Safeguards für dein Projekt auf Google Clouds Agent Platform verwendet.\n- Einen Schlüssel oder Bucket zu setzen, braucht die Freigabe von Anthropic.",
+  "arbeitsweise_de": "Nur relevant, wenn du EFS auf Google Clouds Agent Platform nutzt oder einführst. Wer EFS dort nicht einsetzt, muss nichts tun.",
+  "bereich": "api",
+  "datum": "2026-11-24",
+  "wichtig": false
+}

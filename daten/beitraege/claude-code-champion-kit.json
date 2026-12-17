@@ -1,0 +1,13 @@
+{
+  "id": "claude-code-champion-kit",
+  "quelle": "claude-dev",
+  "url": "https://claude.dev/champion-kit/",
+  "titel_original": "Claude Code Champion Kit",
+  "titel_de": "Champion Kit: Claude Code im Team verbreiten",
+  "kurz_de": "Das Champion Kit auf claude.dev richtet sich an Engineers, die im Team zu Claude Code gefragt werden: Demos für das eigene Repo, ein Playbook, ein Plugin für die Vorbereitung und ein Bericht für die Führungskraft.",
+  "briefing_de": "Neue Seite auf claude.dev für „die Person, die alle zu Claude Code fragen“. Sie soll kein Zweitjob sein: Es gibt keine Fristen, und Rollout, Support sowie Sicherheits- und Datenfragen liegen bei Admins und Leads bzw. den Zuständigen.\n- Bestandteile: Demos für das eigene Repo, ein Playbook, ein Plugin, das die Vorbereitung übernimmt, und ein Bericht für die Führungskraft.\n- „Init“: sieben Schritte für heute (Installationsdoku, CLI installieren, anmelden, Firmeneinstellungen, Team-Plugins und -Skills, Desktop-App, erste Sitzung) sowie Vorlagen für ein Ticket ans Plattform-Team und für einen Team-Kanal mit Willkommensnachricht, Wochenfrage, Start-Prompts und FAQ.\n- „Your team“: typische Probleme (Reviews als Engpass, wiederkehrende Fragen, liegengebliebene Arbeit, ungleiche Qualität) mit je konkreten Gegenmitteln, etwa Regeln in CLAUDE.md, `/code-review` vor dem Review oder ein `/precommit`-Skill.\n- „Demo path“: vier Stufen von „Assisted“ (ein Agent) über „Parallel“ und „Supervised autonomy“ bis „AI-native“; die Stufen sind laut Seite kein Benchmark und kein Ranking.",
+  "arbeitsweise_de": "Nützlich, wenn du Claude Code in deinem Team zeigen willst. Zahlen auf der Seite zu Verbreitung und Wirkung sind laut Seite Illustrationen bzw. Kundenangaben und keine gemessenen Ergebnisse; Einrichtungs- und Datenfragen gehören an die zuständigen Admins.",
+  "bereich": "claude-code",
+  "datum": "2026-12-17",
+  "wichtig": false
+}
