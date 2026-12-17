@@ -1,0 +1,86 @@
+{
+ "zeit": "2026-12-17T09:55:11.786Z",
+ "neu": [
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+   "titel": "Sign in to plugins with your Claude account",
+   "datum": "Wed, 16 Dec 2026 18:28:20 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides",
+   "titel": "Claude for PowerPoint now builds slides in parallel",
+   "datum": "Wed, 16 Dec 2026 17:53:48 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available",
+   "titel": "MCP tunnels are now generally available on Claude Enterprise",
+   "datum": "Wed, 16 Dec 2026 17:38:33 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/desktop-3p-mcp-file-transfers",
+   "titel": "You can now send and save files with managed MCP servers",
+   "datum": "Wed, 16 Dec 2026 15:21:43 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/claude-for-word-redlining",
+   "titel": "Claude for Word now lists its redlines in one place",
+   "datum": "Wed, 16 Dec 2026 12:00:00 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available",
+   "titel": "OpenTelemetry for the Claude Platform is generally available",
+   "datum": "Wed, 16 Dec 2026 12:00:00 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/rust-sdk-for-claude-api",
+   "titel": "Rust SDK for the Claude API is now available",
+   "datum": "Wed, 16 Dec 2026 12:00:00 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/security-center-covers-microsoft-365",
+   "titel": "Security center now covers Claude for Microsoft 365",
+   "datum": "Wed, 16 Dec 2026 12:00:00 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/claude-docs-links-open-without-an-account",
+   "titel": "Claude Docs links can now open without an account",
+   "datum": "Wed, 16 Dec 2026 02:11:04 GMT"
+  }
+ ]
+}
