@@ -1,0 +1,13 @@
+{
+  "id": "claude-conjectures",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/conjectures",
+  "titel_original": "Introducing Claude Conjectures",
+  "titel_de": "Claude Conjectures: offener Katalog biologischer Ideen mit Fördergeld",
+  "kurz_de": "Anthropic veröffentlicht mit Claude Conjectures einen offenen Katalog von mehreren hundert biologischen Ideen, die Claude-Agenten aus öffentlichen Daten ableiteten, und stellt bis zu 100 Mio. US-Dollar an Förderung bereit.",
+  "briefing_de": "Anthropic stellt Claude Conjectures vor (veröffentlicht am 17. Dezember 2026):\n- Teams von Claude-Agenten durchsuchten öffentliche Genom- und Proteinstrukturdaten und fanden in zwei Monaten zehntausende Kandidaten für Entdeckungen. Davon bilden mehrere hundert kuratierte Ideen den offenen Katalog.\n- „Conjectures“ sind laut Anthropic Aussagen mit starker Evidenz, die noch nicht im Experiment bestätigt sind. Jede nennt eine konkrete Behauptung, die Belege, die mögliche Bedeutung und Ideen für weitere Forschung. Manche Ideen werden sich als falsch erweisen oder sind Fachleuten schon bekannt.\n- Beispiele: Genetische Codes, die acht statt drei Buchstaben auf einmal lesen; ein übersehenes Gen im menschlichen Gehirn; natürliche Gen-Editoren als mögliche Werkzeuge für die Medizin; eine neue Familie von Riechrezeptoren bei Haien.\n- Bis zu 100 Mio. US-Dollar Förderung für Forschende, die Conjectures experimentell prüfen; Bewerbung über ein Formular beim jeweiligen Eintrag im Katalog.\n- Erste Labortests bei Anthropic stützen vorläufig vier Conjectures (technisches Paper dazu veröffentlicht). Außerdem öffentlich: der Open-Source-Algorithmus VIA-align zum Vergleich von Proteinformen und eine öffentliche Version der Protein-/DNA-Datenbank mgdb als Connector für Claude.\n- Dazu gibt es eine neue Folge des Podcasts „Inside Anthropic“ (Folge 3, „The latest from our biology team“).",
+  "bereich": "forschung",
+  "datum": "2026-12-17",
+  "wichtig": false,
+  "ereignis": { "art": "neu", "titel": "Claude Conjectures startet" }
+}
