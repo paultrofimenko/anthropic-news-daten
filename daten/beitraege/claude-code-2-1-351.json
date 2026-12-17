@@ -1,0 +1,12 @@
+{
+  "id": "claude-code-2-1-351",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.351",
+  "titel_de": "Claude Code 2.1.351: Fehlerbehebungen",
+  "kurz_de": "Fassung 2.1.351 bringt laut Changelog Fehlerbehebungen und Verbesserungen der Zuverlässigkeit.",
+  "briefing_de": "Neu in Fassung 2.1.351:\n- Fehlerbehebungen und Verbesserungen der Zuverlässigkeit (mehr nennt der Changelog nicht).",
+  "bereich": "claude-code",
+  "datum": "2026-12-16",
+  "wichtig": false
+}

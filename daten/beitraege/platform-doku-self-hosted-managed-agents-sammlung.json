@@ -1,0 +1,13 @@
+{
+  "id": "platform-doku-self-hosted-managed-agents-sammlung",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes/runc",
+  "titel_original": "58 new Platform docs entries",
+  "titel_de": "Plattform-Doku: Self-hosted Managed Agents, Foundry-Datenschutz, Telemetrie-API",
+  "kurz_de": "58 neue Doku-Einträge, u. a. zu self-hosted Managed Agents (runc, geplante Deployments, dynamische Workflows, Files API), Datenhandhabung in Microsoft Foundry und der Telemetrie-Ziele-API.",
+  "briefing_de": "Neu in der Platform-Doku (Beispiele aus 58 Einträgen):\n- Self-hosted Managed Agents: Unter Kubernetes lassen sich Sandboxes unter `runc` betreiben, wenn die Knoten weder gVisor noch Kata können. Dann teilen sich Befehle der Agenten den Kernel des Knotens; die Doku verlangt Knoten nur für Sandboxes und ein Cluster außerhalb von GKE. Anthropic empfiehlt weiter gVisor oder Kata.\n- Geplante Deployments laufen auf deinem Server als neue Sitzungen. Sie nutzen den Zugriff der anlegenden Person (Rolle `user`) oder des Server-API-Keys; Sitzungen beendeter Läufe archiviert der Server nicht (unter Kubernetes bleibt je Lauf ein 10-GiB-Volume, solange `sandbox.workspace.size` nicht geändert wird). Läufe ausgeschiedener Personen stoppst du als Administrator, indem du ihre Deployments archivierst.\n- Dynamische Workflows (Beta) sind standardmäßig an; ein Lauf startet standardmäßig bis zu 1.000 Agenten und dauert etwa einen Tag. Das Skript läuft im Prozess deines Servers ohne Sandbox um den Interpreter; Limits setzt du über Session-Budget und `workflows.*`-Einstellungen. Nach dem ersten Workflow-Lauf lassen sich ältere Releases nur mit einem Backup von davor wiederherstellen.\n- Files API (Vorschau, standardmäßig aus): braucht einen Dateispeicher (Bucket oder Verzeichnis); Uploads lassen sich nicht herunterladen, Ausgaben unter `/mnt/session/outputs` schon. Backup und Verschlüsselung des Speichers liegen bei dir.\n- Neue Seite zur Datenhandhabung bei Claude in Microsoft Foundry (Datennutzung, Retention, Legacy ZDR auf Anfrage, HIPAA readiness; nicht für Claude Code über Foundry), eine Fehlersuche-Seite zur Safety Cases API und API-Referenz zu Telemetrie-Zielen (OpenTelemetry, höchstens 10 Ziele je Organisation). Dazu zwei Seiten zu Claude-Tag-Bundles (Repositories, Plugins).",
+  "arbeitsweise_de": "Self-hosted Managed Agents gibt es laut Doku nur über das Anthropic-Kundenteam oder eine Console-Organisation mit Zugang. Wer es betreibt, sollte Speicher, Volumes und Workflow-Limits bewusst festlegen, bevor Läufe starten.",
+  "bereich": "api",
+  "datum": "2026-12-17",
+  "wichtig": false
+}
