@@ -1,0 +1,59 @@
+{
+ "zeit": "2026-12-17T01:47:20.929Z",
+ "neu": [
+  {
+   "quelle": "code-changelog",
+   "name": "Claude Code Changelog",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel": "2.1.351",
+   "zeilen": [
+    "- Bug fixes and reliability improvements"
+   ]
+  },
+  {
+   "quelle": "platform-doku",
+   "name": "Claude-Platform-Doku",
+   "wichtig": false,
+   "art": "viele",
+   "anzahl": 58,
+   "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes/runc",
+   "titel": "58 neue Einträge",
+   "beispiele": [
+    "https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes/runc",
+    "https://platform.claude.com/docs/en/managed-agents/self-hosted/scheduled-deployments",
+    "https://platform.claude.com/docs/en/managed-agents/self-hosted/dynamic-workflows",
+    "https://platform.claude.com/docs/en/managed-agents/self-hosted/files",
+    "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories",
+    "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins",
+    "https://platform.claude.com/docs/en/manage-claude/microsoft-foundry-data-handling",
+    "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/safety-cases-api-troubleshooting",
+    "https://platform.claude.com/docs/en/api/organization/telemetry_destinations",
+    "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/create"
+   ]
+  },
+  {
+   "quelle": "platform-release-notes",
+   "name": "Claude Platform Release Notes",
+   "wichtig": false,
+   "art": "ergaenzt",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel": "December 16, 2026",
+   "zeilen": [
+    "* The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them. This is in beta for eligible Claude Enterprise organizations. See [Include chat and session tags in a report](https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags/chat-and-session-tags)."
+   ]
+  },
+  {
+   "quelle": "platform-release-notes",
+   "name": "Claude Platform Release Notes",
+   "wichtig": false,
+   "art": "ergaenzt",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel": "December 3, 2026",
+   "zeilen": [
+    "* The [Claude Tag API](https://platform.claude.com/docs/en/manage-claude/claude-tag-api) can now read and replace the GitHub repositories and the plugins in an Access bundle. The endpoints are in beta for Claude Enterprise organizations, with the `experimental-claude-tag-2026-10-21` beta header. See [Manage a Claude Tag Bundle’s repositories](https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories) and [Manage a Claude Tag Bundle’s plugins](https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins)."
+   ]
+  }
+ ]
+}
