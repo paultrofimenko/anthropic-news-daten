@@ -1,8 +1,62 @@
 {
  "version": 1,
- "erzeugt": "2026-12-17T01:48:30.516Z",
- "anzahl": 256,
+ "erzeugt": "2026-12-18T12:52:12.260Z",
+ "anzahl": 261,
  "beitraege": [
+  {
+   "id": "claude-code-2-1-352",
+   "quelle": "code-changelog",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel_original": "Claude Code 2.1.352",
+   "titel_de": "Claude Code 2.1.352: Stack-Review, MCP-Regeln, Fast Mode auf Google Cloud",
+   "kurz_de": "Neu: /code-review --stack, Deny-/Ask-Regeln für einzelne MCP-Parameter, pluginRedirects, Fast Mode auf Claude Models on Google Cloud (Anthropic managed) und Rust im /claude-api-Skill; dazu viele Fixes.",
+   "briefing_de": "Neu in Fassung 2.1.352:\n- `/code-review --stack` prüft einen Branch und die Branches, auf denen er aufbaut, in einem Lauf; Ergebnisse nach Branch gruppiert. Mit `--comment` geht jedes Ergebnis an die Pull Request des eigenen Branches.\n- Deny- und Ask-Regeln in Settings-Dateien gelten jetzt auch für einen einzelnen Parameter eines MCP-Tools, z. B. `mcp__github__create_pull_request(repo:acme*)`.\n- Managed Setting `pluginRedirects`: Organisationen leiten Nutzer von einem Plugin auf eine geprüfte Kopie in einem eigenen Marketplace um; Aktivierung und nicht geheime Optionen bleiben erhalten.\n- Fast Mode (`/fast`) auf Claude Models on Google Cloud (Anthropic managed) für Opus 5.5 und das neueste Fable, außer in Claude Desktop; bei Ablehnung fällt er auf normale Geschwindigkeit zurück.\n- `/diff` hat Tabs für die Repositories der Sitzung (z. B. per `/add-dir`) und funktioniert in einem Ordner mit mehreren Repositories; `sandbox.network.allowLocalPorts` erlaubt Sandbox-Befehlen auf macOS bestimmte localhost-Ports; `OTEL_LOG_TOOL_NAMES` loggt MCP-, Skill- und Plugin-Namen (ohne Tool-Eingaben).\n- Der `/claude-api`-Skill kennt Rust: In Rust-Projekten nutzt Claude das Anthropic-SDK für Rust statt cURL.\n- Viele Fixes, u. a. zu Sitzungen beim Fortsetzen, `claude purge` (löschte Sitzungen eines Projekts mit ähnlichem Pfad), Worktree-Entfernen (löschte Dateien eines darin eingehängten Laufwerks, Linux und WSL), Gateways und Modell-Fallbacks.",
+   "arbeitsweise_de": "Wer mehrere gestapelte Branches pflegt, kann sie mit `--stack` zusammen prüfen. Admins können mit `pluginRedirects` Plugin-Quellen umlenken. Die Fixes zu `claude purge` und Worktrees betreffen nur die genannten Fälle (ähnliche Projektpfade; eingehängte Laufwerke unter Linux/WSL).",
+   "bereich": "claude-code",
+   "datum": "2026-12-17",
+   "wichtig": false
+  },
+  {
+   "id": "claude-code-champion-kit",
+   "quelle": "claude-dev",
+   "url": "https://claude.dev/champion-kit/",
+   "titel_original": "Claude Code Champion Kit",
+   "titel_de": "Champion Kit: Material für alle, die Claude Code im Team vorstellen",
+   "kurz_de": "Das Claude Code Champion Kit richtet sich an Entwickler, die im Team zu Claude Code gefragt werden: Demos für das eigene Repo, ein Playbook, ein Plugin für die Vorbereitung und ein Bericht für die Leitung.",
+   "briefing_de": "Neu auf claude.dev:\n- Das Champion Kit ist für „die Person, die alle zu Claude Code fragen“.\n- Enthalten: Demos für das eigene Repo (Demo-Pfad in vier Stufen: Assisted, Parallel, Supervised autonomy, AI-native), ein Playbook, ein Plugin mit Befehlen und Routinen für die Vorbereitung und ein Bericht darüber, wo die Organisation steht.\n- Laut Seite ist es kein zweiter Job, kein Rollout (das liegt bei Admins und Leitung), kein Support und hat keinen Zeitplan.\n- Die Seite zeigt auch Kundenzahlen aus öffentlichen Kundengeschichten; die Angaben stammen laut Seite von den jeweiligen Firmen.",
+   "bereich": "claude-code",
+   "datum": "2026-12-17",
+   "wichtig": false
+  },
+  {
+   "id": "claude-conjectures-katalog",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/conjectures",
+   "titel_original": "Introducing Claude Conjectures",
+   "titel_de": "Claude Conjectures: offener Katalog mit Biologie-Ideen und bis zu 100 Mio. $ Förderung",
+   "kurz_de": "Anthropic veröffentlicht einen offenen Katalog mit mehreren hundert „Conjectures“ aus der Genom-Analyse durch Claude-Agenten und vergibt bis zu 100 Mio. $ Förderung, damit Forschende sie prüfen.",
+   "briefing_de": "Anthropic stellt Claude Conjectures vor:\n- Teams von Claude-Agenten haben öffentliche Genom- und Proteindaten ausgewertet und zehntausende Kandidaten für Entdeckungen in der Biologie gefunden; eine kuratierte Auswahl von mehreren hundert steht in einem offenen Katalog.\n- Eine Conjecture ist eine Aussage mit starker Evidenz, die noch nicht im Experiment bestätigt ist; jede nennt Behauptung, Belege, mögliche Bedeutung und Ideen für weitere Forschung.\n- Anthropic bietet bis zu 100 Millionen US-Dollar Förderung; Forschende bewerben sich über ein Formular bei der jeweiligen Conjecture im Katalog.\n- Vorläufige Belege aus Anthropics eigenem Labor gibt es für vier Conjectures; ein technisches Paper berichtet darüber.\n- Außerdem veröffentlicht: das Open-Source-Tool VIA-align zum Vergleichen von Proteinformen und eine öffentliche Version der Protein-/DNA-Datenbank mgdb als Connector für Claude.\n- Die Folge „The latest from our biology team“ des Podcasts Inside Anthropic (17. Dezember 2026) berichtet vom Stand der Arbeit.",
+   "bereich": "forschung",
+   "datum": "2026-12-17",
+   "wichtig": false,
+   "ereignis": {
+    "art": "neu",
+    "titel": "Claude Conjectures startet"
+   }
+  },
+  {
+   "id": "efs-fuer-kunden-anbieten",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms",
+   "titel_original": "Offer Enterprise Frontier Safeguards to your customers",
+   "titel_de": "Enterprise Frontier Safeguards lassen sich jetzt eigenen Kunden anbieten (Beta)",
+   "kurz_de": "Von Anthropic zugelassene Firmen können Enterprise Frontier Safeguards (Beta) ihren eigenen berechtigten Kunden anbieten. Dazu gibt es neue Doku zu Einrichtung, Kundeneignung und „promptable“ Angeboten.",
+   "briefing_de": "Release Notes vom 17. Dezember 2026:\n- Zugelassene Firmen können Enterprise Frontier Safeguards (EFS) ihren eigenen berechtigten Kunden anbieten; das Angebot ist in Beta. Die Firma braucht dafür Anthropics Zulassung (Kontakt: Account-Team oder Vertrieb).\n- Sealed Safety Data (verschlüsselte Kopien von Prompts und Antworten) gehen in einen Bucket, den du oder der Kunde hält; wer den Bucket hält, prüft die Safety Cases. Anthropic empfiehlt, dass du Key und Bucket hältst, außer ein Kunde braucht eigene.\n- EFS gilt für jede Anfrage eines Workspaces, in dem es an ist; ein Workspace kann viele Kunden bedienen, jede Anfrage trägt die ID eines User Profiles. Nicht berechtigte Kunden laufen über einen separaten Workspace ohne EFS.\n- Promptable Angebote (Endkunden geben Claude offene Anweisungen und bekommen offene Ausgabe): Jeder Endkunde muss für EFS berechtigt sein. Bei nicht promptable Angeboten hängt es vom Angebot und der Plattform ab; auf Claude Platform müssen nur Kunden berechtigt sein, die ihre Safety-Daten selbst speichern und ihre Safety Cases selbst prüfen.\n- Verfügbar (Beta) auf Claude API, Amazon Bedrock, Claude Platform on AWS und Claude Models on Google Cloud (Anthropic managed und Google managed), je mit eigenen Einrichtungsschritten.\n- Auf Claude Platform gilt EFS nur für Organisationen ohne geschützte Gesundheitsdaten (PHI); ein BAA ändert das nicht.",
+   "arbeitsweise_de": "Relevant nur für Firmen, die Claude an eigene Kunden weitergeben und deren Kunden Modelle mit 30-Tage-Aufbewahrung wollen. Gilt nicht für den Einsatz im eigenen Team: Dafür gibt es die Seite zu EFS für die interne Organisation. Wer nur die Zero-Data-Retention-Bedingungen akzeptiert hat, folgt stattdessen der Doku zu User Profiles.",
+   "bereich": "api",
+   "datum": "2026-12-17",
+   "wichtig": false
+  },
   {
    "id": "platform-doku-self-hosted-managed-agents-sammlung",
    "quelle": "platform-doku",
@@ -1110,6 +1164,18 @@
    "kurz_de": "Die Claude-Platform-Doku hat neue Seiten zu OAuth-Apps: Endpunkte, App-Einrichtung, Kunden verknüpfen, Test und Veröffentlichung, Kundenverwaltung und Fehler (Beta).",
    "briefing_de": "Neu unter `manage-claude/oauth-apps` (Claude Platform OAuth ist eine Beta und kann sich ändern; laut Doku womöglich nicht für Produktion geeignet):\n- Endpunkte und Parameter: Endpunkte für Autorisierung, PAR, Token, Widerruf), Client-Authentifizierung per `private_key_jwt`-Variante.\n- App einrichten: App in der Claude Console anlegen (Admin-Rolle nötig), Client-Authentifizierung, Service-Konto. Die Organisation muss Anthropic direkt bezahlen (Prepaid oder Rechnung); Marketplace-Konten gehen nicht.\n- Kunden verknüpfen und abrechnen, Button „Link your Claude organization“ und was Kunden sehen (Freigabeseite, monatliches Ausgabenlimit, Entkoppeln, E-Mails).\n- Testen und veröffentlichen: neue Apps starten im Test mit bis zu 10 Testnutzern und Limit von höchstens 50 USD; zum Veröffentlichen sind Domain-Nachweis und Prüfung durch Anthropic nötig (bei Rechnungsabrechnung entfällt die Prüfung).\n- Kunden verwalten, eigene Zugangsdaten je Kunde und eine Fehlerseite.",
    "arbeitsweise_de": "Nur relevant, wenn du Linked billing in einem eigenen Produkt einbauen willst; die Beta-Funktion selbst ist im Beitrag „Linked billing“ beschrieben.",
+   "bereich": "api",
+   "datum": "2026-11-24",
+   "wichtig": false
+  },
+  {
+   "id": "platform-release-notes-2026-11-24",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel_original": "November 24, 2026",
+   "titel_de": "Plattform: Data-Controls-API für EFS auf Google Clouds Agent Platform (Beta)",
+   "kurz_de": "Neue Data-Controls-API (Beta): Sie legt die Cloud-Storage-Buckets und Cloud-KMS-Schlüssel fest, die Enterprise Frontier Safeguards für dein Projekt auf Google Clouds Agent Platform nutzt.",
+   "briefing_de": "Release Notes vom 24. November 2026:\n- Die Data-Controls-API ist neu, in Beta.\n- Sie setzt die Cloud-Storage-Buckets und Cloud-KMS-Schlüssel, die Enterprise Frontier Safeguards für dein Projekt auf Google Clouds Agent Platform verwendet.\n- Einen Schlüssel oder Bucket zu setzen braucht Anthropics Zustimmung.",
    "bereich": "api",
    "datum": "2026-11-24",
    "wichtig": false
@@ -3805,6 +3871,13 @@
    "url": "https://www.anthropic.com/podcast"
   },
   {
+   "datum": "2026-12-17",
+   "art": "neu",
+   "titel": "Claude Conjectures startet",
+   "beitrag": "claude-conjectures-katalog",
+   "url": "https://www.anthropic.com/conjectures"
+  },
+  {
    "datum": "2027-01-22",
    "art": "ende",
    "titel": "Abschaltung von Opus 4.5",
@@ -4578,5 +4651,13 @@
    ]
   }
  ],
- "nachpflege": {}
+ "nachpflege": {
+  "forschung": [
+   {
+    "id": "claude-conjectures-katalog",
+    "titel_de": "Claude Conjectures: offener Katalog mit Biologie-Ideen und bis zu 100 Mio. $ Förderung",
+    "datum": "2026-12-17"
+   }
+  ]
+ }
 }
