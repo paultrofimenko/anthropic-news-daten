@@ -1,0 +1,77 @@
+{
+ "zeit": "2026-12-18T19:46:18.198Z",
+ "neu": [
+  {
+   "quelle": "anthropic",
+   "name": "anthropic.com",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://www.anthropic.com/legal/uk-tax-strategy",
+   "titel": null,
+   "datum": "2026-12-18T14:36:23.912Z"
+  },
+  {
+   "quelle": "anthropic",
+   "name": "anthropic.com",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://www.anthropic.com/research/progress-on-flashprove",
+   "titel": null,
+   "datum": "2026-12-18T16:08:01.450Z"
+  },
+  {
+   "quelle": "platform-doku",
+   "name": "Claude-Platform-Doku",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts",
+   "titel": null,
+   "datum": null
+  },
+  {
+   "quelle": "platform-doku",
+   "name": "Claude-Platform-Doku",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts/setup",
+   "titel": null,
+   "datum": null
+  },
+  {
+   "quelle": "platform-doku",
+   "name": "Claude-Platform-Doku",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts/troubleshooting",
+   "titel": null,
+   "datum": null
+  },
+  {
+   "quelle": "abschaltungen",
+   "name": "Modell-Abschaltungen",
+   "wichtig": true,
+   "art": "geaendert",
+   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "titel": "Modell-Abschaltungen"
+  },
+  {
+   "quelle": "modelle",
+   "name": "Modellübersicht",
+   "wichtig": true,
+   "art": "geaendert",
+   "url": "https://platform.claude.com/docs/en/models/overview",
+   "titel": "Modellübersicht"
+  },
+  {
+   "quelle": "platform-release-notes",
+   "name": "Claude Platform Release Notes",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel": "December 18, 2026",
+   "zeilen": [
+    "* The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys. Most clients need no changes. If your client or proxy uses TLS 1.2 without P-384, enable TLS 1.3 (recommended) or P-384 now. The Claude API will require TLS 1.3 in the future. If you pin our certificates, check your pins. See [TLS handshake errors](https://platform.claude.com/docs/en/api/errors#tls-handshake-errors)."
+   ]
+  }
+ ]
+}

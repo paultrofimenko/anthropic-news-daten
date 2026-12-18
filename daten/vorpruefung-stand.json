@@ -2360,6 +2360,9 @@
    "platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks",
    "platform.claude.com/docs/en/manage-claude/ip-allowlist",
    "platform.claude.com/docs/en/manage-claude/ip-allowlist-api",
+   "platform.claude.com/docs/en/manage-claude/linked-cloud-accounts",
+   "platform.claude.com/docs/en/manage-claude/linked-cloud-accounts/setup",
+   "platform.claude.com/docs/en/manage-claude/linked-cloud-accounts/troubleshooting",
    "platform.claude.com/docs/en/manage-claude/microsoft-foundry-data-handling",
    "platform.claude.com/docs/en/manage-claude/oauth-apps/app-review",
    "platform.claude.com/docs/en/manage-claude/oauth-apps/branding-samples",
@@ -2964,6 +2967,7 @@
    "anthropic.com/legal/supported-regions",
    "anthropic.com/legal/team-plan-for-scientists-terms",
    "anthropic.com/legal/trademark-guidelines",
+   "anthropic.com/legal/uk-tax-strategy",
    "anthropic.com/national-security-and-public-sector-advisory-council",
    "anthropic.com/news",
    "anthropic.com/news/100k-context-windows",
@@ -3467,6 +3471,7 @@
    "anthropic.com/research/predictability-and-surprise-in-large-generative-models",
    "anthropic.com/research/privileged-bases-in-the-transformer-residual-stream",
    "anthropic.com/research/probes-catch-sleeper-agents",
+   "anthropic.com/research/progress-on-flashprove",
    "anthropic.com/research/project-eve-claude-plays-mmorpgs",
    "anthropic.com/research/project-fetch-phase-two",
    "anthropic.com/research/project-fetch-robot-dog",
@@ -3546,10 +3551,10 @@
   ]
  },
  "abschaltungen": {
-  "hash": "a110b9d61f3106eb"
+  "hash": "7e9ed762e0b68160"
  },
  "modelle": {
-  "hash": "2ef310dceaef51c5"
+  "hash": "3465f3c326f708cc"
  },
  "platform-release-notes": {
   "schluessel": [
@@ -3737,9 +3742,13 @@
    "December 16, 2026",
    "December 15, 2026",
    "December 17, 2026",
-   "November 24, 2026"
+   "November 24, 2026",
+   "December 18, 2026"
   ],
   "zeilen": {
+   "December 18, 2026": [
+    "e7383923c2"
+   ],
    "December 17, 2026": [
     "3553325edd"
    ],
@@ -3791,11 +3800,6 @@
    ],
    "December 4, 2026": [
     "305374639d"
-   ],
-   "December 3, 2026": [
-    "cf5995ef12",
-    "9de46b3344",
-    "b751c6710c"
    ]
   },
   "zeilenVersion": 2
