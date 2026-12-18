@@ -1,0 +1,13 @@
+{
+  "id": "claude-code-2-1-352",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.352",
+  "titel_de": "Claude Code 2.1.352: /code-review --stack, MCP-Regeln, Rust",
+  "kurz_de": "Fassung 2.1.352 bringt /code-review --stack, Deny-/Ask-Regeln für einzelne MCP-Parameter, die Managed Setting pluginRedirects, /fast auf Google Cloud und viele Fehlerbehebungen.",
+  "briefing_de": "Neu in Fassung 2.1.352:\n- `/code-review --stack` prüft einen Branch und die Branches, auf denen er aufbaut, in einem Lauf; Funde sind nach Branch gruppiert. Mit `--comment` geht jeder Fund an die Pull Request seines Branches.\n- Deny- und Ask-Regeln in Settings-Dateien gelten jetzt auch für einen einzelnen Parameter eines MCP-Tools, z. B. `mcp__github__create_pull_request(repo:acme*)`.\n- Managed Setting `pluginRedirects`: Organisationen können Nutzer von einem Plugin auf eine geprüfte Kopie in ihrem eigenen Marketplace umleiten; Aktivierungsstatus und nicht geheime Optionen bleiben erhalten.\n- Fast mode (`/fast`) gibt es jetzt auf Claude Models on Google Cloud (Anthropic managed), außer in Claude Desktop, für Opus 5.5 und das neueste Fable; bei Ablehnung fällt er auf Standardtempo zurück.\n- Weitere neue Punkte: `/diff` mit Tabs für die Repositories der Sitzung, `sandbox.network.allowLocalPorts` (nur macOS), `OTEL_LOG_TOOL_NAMES`, Rust im `/claude-api`-Skill, neue Warnungen bei `CLAUDE_CONFIG_DIR` mit `~` und in `/doctor`.\n- Dazu viele Fehlerbehebungen, u. a. zu Anmeldung und Konten, Gateways (Rückfall auf das vorherige Modell), Subagenten, Plan Mode und `claude -p`.",
+  "arbeitsweise_de": "Wer Claude Code über ein Gateway, auf Bedrock, Vertex oder Foundry nutzt oder viele Sitzungen fortsetzt, sollte auf 2.1.352 aktualisieren. Die `allowLocalPorts`-Option gilt nur auf macOS, `/fast` auf Google Cloud nicht in Claude Desktop.",
+  "bereich": "claude-code",
+  "datum": "2026-12-17",
+  "wichtig": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "platform-release-notes-efs-fuer-kunden-anbieten",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "titel_original": "December 17, 2026 / November 24, 2026",
+  "titel_de": "Enterprise Frontier Safeguards für eigene Kunden anbieten (Beta)",
+  "kurz_de": "Zugelassene Firmen können Enterprise Frontier Safeguards (EFS) jetzt ihren eigenen berechtigten Kunden anbieten (Beta). Zuvor kam die Data-controls-API (Beta) für Google Cloud hinzu.",
+  "briefing_de": "Neu in den Platform Release Notes:\n- 17.12.2026: Zugelassene Firmen können EFS ihren eigenen berechtigten Kunden anbieten. Das Angebot ist in der Beta.\n- 24.11.2026: Die Data-controls-API (Beta) legt fest, welche Cloud-Storage-Buckets und Cloud-KMS-Schlüssel EFS für dein Projekt auf Google Clouds Agent Platform nutzt. Einen Schlüssel oder Bucket zu setzen braucht die Zustimmung von Anthropic.",
+  "arbeitsweise_de": "Gilt nur für Firmen, die Claude an eigene Kunden weitergeben und von Anthropic für das Angebot zugelassen sind; wer EFS nur für sich selbst nutzt, ist nicht betroffen.",
+  "bereich": "api",
+  "datum": "2026-12-17",
+  "wichtig": false
+}

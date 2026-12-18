@@ -3,7 +3,7 @@
   "titel_de": "Forschung",
   "kurz_de": "Was Anthropic über KI herausfindet – Sicherheit, Innenleben, Folgen, Wissenschaft.",
   "einleitung_de": "Anthropics Forschung untersucht, wie sicher KI-Modelle sind, was in ihnen vorgeht und wie sie die Gesellschaft verändern. Zunehmend forscht Claude selbst mit.",
-  "stand": "2026-10-03",
+  "stand": "2026-12-18",
   "grafik": {
     "art": "balken",
     "titel_de": "Die zehn neuesten Veröffentlichungen nach Gebiet",
@@ -73,6 +73,10 @@
         {
           "text_de": "„Claude-shaped science“ (1. Okt.): wie sich Wissenschaft durch Claude verändert.",
           "quelle": "https://www.anthropic.com/research"
+        },
+        {
+          "text_de": "Claude Conjectures (17. Dez.): offener Katalog mit mehreren Hundert Ideen aus der Biologie, die Claude-Agenten in öffentlichen Genom- und Proteindaten fanden, dazu bis zu 100 Mio. $ Fördergeld, damit Forschende sie experimentell prüfen.",
+          "quelle": "https://www.anthropic.com/conjectures"
         }
       ],
       "quelle": "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system"
@@ -106,5 +110,8 @@
       ],
       "quelle": "https://www.anthropic.com/institute/econ-scenarios"
     }
+  ],
+  "gesehen": [
+    "claude-conjectures-katalog"
   ]
 }

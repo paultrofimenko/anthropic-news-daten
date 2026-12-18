@@ -1,0 +1,13 @@
+{
+  "id": "platform-doku-efs-fuer-kunden-promptable",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms",
+  "titel_original": "Offer Enterprise Frontier Safeguards to your customers",
+  "titel_de": "Platform-Doku: EFS für Kunden anbieten, promptable Angebote",
+  "kurz_de": "Neue Doku-Seiten erklären, wie du Enterprise Frontier Safeguards (Beta) deinen Kunden anbietest und wie „promptable“ und „non-promptable“ Angebote bestimmen, welche Endkunden berechtigt sein müssen.",
+  "briefing_de": "Neu in der Platform-Doku (viele neue Seiten zu EFS für Plattformen und zu User Profiles):\n- Voraussetzung: Anthropic muss deine Firma zum Anbieten von EFS zulassen (Kontakt über Account-Team oder Sales). Das Angebot ist in der Beta.\n- Bei EFS liegen Sealed Safety Data (verschlüsselte Kopien von Prompts und Antworten) in einem Bucket, den du oder der Kunde hält; wer den Bucket hält, prüft die Safety Cases. Reagiert dein Team nicht auf Safety Cases, kann Anthropic den Zugang des Kunden oder deinen sperren.\n- Promptable Angebot (Endkunden geben Claude offene Anweisungen und bekommen offene Ausgaben): Du darfst nur berechtigte Endkunden mit EFS bedienen; andere nur mit Standard-Datenspeicherung und menschlicher Prüfung.\n- Non-promptable Angebot: Auf Claude Platform kannst du alle Endkunden des Angebots bedienen; berechtigt sein müssen nur Kunden, die ihre Safety-Daten selbst speichern und Safety Cases selbst prüfen. Auf Cloud-Plattformen (auch Claude Platform on AWS) gelten andere Anforderungen: vorher beim Account-Team nachfragen.\n- Jede Anfrage trägt die ID eines User Profiles, weil ein Workspace Anfragen vieler Kunden bündeln kann.\n- Auf Claude Platform gibt der Zugang zu EFS nur Organisationen, die keine geschützten Gesundheitsdaten (PHI) verarbeiten; ein BAA ändert das nicht.",
+  "arbeitsweise_de": "Betrifft nur Firmen, die Claude als Produkt an eigene Kunden weitergeben. Klassifiziere jedes Angebot eines Produkts einzeln (ein festes Recap und ein offener Chat im selben Produkt sind unterschiedlich); für reinen Eigenbedarf ist die Seite „EFS für die eigene Organisation“ zuständig.",
+  "bereich": "api",
+  "datum": "2026-12-17",
+  "wichtig": false
+}
