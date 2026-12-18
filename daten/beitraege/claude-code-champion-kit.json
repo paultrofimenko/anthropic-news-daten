@@ -1,0 +1,12 @@
+{
+  "id": "claude-code-champion-kit",
+  "quelle": "claude-dev",
+  "url": "https://claude.dev/champion-kit/",
+  "titel_original": "Claude Code Champion Kit",
+  "titel_de": "Champion Kit: Material für alle, die Claude Code im Team vorstellen",
+  "kurz_de": "Das Claude Code Champion Kit richtet sich an Entwickler, die im Team zu Claude Code gefragt werden: Demos für das eigene Repo, ein Playbook, ein Plugin für die Vorbereitung und ein Bericht für die Leitung.",
+  "briefing_de": "Neu auf claude.dev:\n- Das Champion Kit ist für „die Person, die alle zu Claude Code fragen“.\n- Enthalten: Demos für das eigene Repo (Demo-Pfad in vier Stufen: Assisted, Parallel, Supervised autonomy, AI-native), ein Playbook, ein Plugin mit Befehlen und Routinen für die Vorbereitung und ein Bericht darüber, wo die Organisation steht.\n- Laut Seite ist es kein zweiter Job, kein Rollout (das liegt bei Admins und Leitung), kein Support und hat keinen Zeitplan.\n- Die Seite zeigt auch Kundenzahlen aus öffentlichen Kundengeschichten; die Angaben stammen laut Seite von den jeweiligen Firmen.",
+  "bereich": "claude-code",
+  "datum": "2026-12-17",
+  "wichtig": false
+}

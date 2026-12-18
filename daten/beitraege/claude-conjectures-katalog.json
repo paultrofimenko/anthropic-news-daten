@@ -1,0 +1,16 @@
+{
+  "id": "claude-conjectures-katalog",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/conjectures",
+  "titel_original": "Introducing Claude Conjectures",
+  "titel_de": "Claude Conjectures: offener Katalog mit Biologie-Ideen und bis zu 100 Mio. $ Förderung",
+  "kurz_de": "Anthropic veröffentlicht einen offenen Katalog mit mehreren hundert „Conjectures“ aus der Genom-Analyse durch Claude-Agenten und vergibt bis zu 100 Mio. $ Förderung, damit Forschende sie prüfen.",
+  "briefing_de": "Anthropic stellt Claude Conjectures vor:\n- Teams von Claude-Agenten haben öffentliche Genom- und Proteindaten ausgewertet und zehntausende Kandidaten für Entdeckungen in der Biologie gefunden; eine kuratierte Auswahl von mehreren hundert steht in einem offenen Katalog.\n- Eine Conjecture ist eine Aussage mit starker Evidenz, die noch nicht im Experiment bestätigt ist; jede nennt Behauptung, Belege, mögliche Bedeutung und Ideen für weitere Forschung.\n- Anthropic bietet bis zu 100 Millionen US-Dollar Förderung; Forschende bewerben sich über ein Formular bei der jeweiligen Conjecture im Katalog.\n- Vorläufige Belege aus Anthropics eigenem Labor gibt es für vier Conjectures; ein technisches Paper berichtet darüber.\n- Außerdem veröffentlicht: das Open-Source-Tool VIA-align zum Vergleichen von Proteinformen und eine öffentliche Version der Protein-/DNA-Datenbank mgdb als Connector für Claude.\n- Die Folge „The latest from our biology team“ des Podcasts Inside Anthropic (17. Dezember 2026) berichtet vom Stand der Arbeit.",
+  "bereich": "forschung",
+  "datum": "2026-12-17",
+  "wichtig": false,
+  "ereignis": {
+    "art": "neu",
+    "titel": "Claude Conjectures startet"
+  }
+}

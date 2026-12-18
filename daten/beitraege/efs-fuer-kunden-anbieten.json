@@ -1,0 +1,13 @@
+{
+  "id": "efs-fuer-kunden-anbieten",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms",
+  "titel_original": "Offer Enterprise Frontier Safeguards to your customers",
+  "titel_de": "Enterprise Frontier Safeguards lassen sich jetzt eigenen Kunden anbieten (Beta)",
+  "kurz_de": "Von Anthropic zugelassene Firmen können Enterprise Frontier Safeguards (Beta) ihren eigenen berechtigten Kunden anbieten. Dazu gibt es neue Doku zu Einrichtung, Kundeneignung und „promptable“ Angeboten.",
+  "briefing_de": "Release Notes vom 17. Dezember 2026:\n- Zugelassene Firmen können Enterprise Frontier Safeguards (EFS) ihren eigenen berechtigten Kunden anbieten; das Angebot ist in Beta. Die Firma braucht dafür Anthropics Zulassung (Kontakt: Account-Team oder Vertrieb).\n- Sealed Safety Data (verschlüsselte Kopien von Prompts und Antworten) gehen in einen Bucket, den du oder der Kunde hält; wer den Bucket hält, prüft die Safety Cases. Anthropic empfiehlt, dass du Key und Bucket hältst, außer ein Kunde braucht eigene.\n- EFS gilt für jede Anfrage eines Workspaces, in dem es an ist; ein Workspace kann viele Kunden bedienen, jede Anfrage trägt die ID eines User Profiles. Nicht berechtigte Kunden laufen über einen separaten Workspace ohne EFS.\n- Promptable Angebote (Endkunden geben Claude offene Anweisungen und bekommen offene Ausgabe): Jeder Endkunde muss für EFS berechtigt sein. Bei nicht promptable Angeboten hängt es vom Angebot und der Plattform ab; auf Claude Platform müssen nur Kunden berechtigt sein, die ihre Safety-Daten selbst speichern und ihre Safety Cases selbst prüfen.\n- Verfügbar (Beta) auf Claude API, Amazon Bedrock, Claude Platform on AWS und Claude Models on Google Cloud (Anthropic managed und Google managed), je mit eigenen Einrichtungsschritten.\n- Auf Claude Platform gilt EFS nur für Organisationen ohne geschützte Gesundheitsdaten (PHI); ein BAA ändert das nicht.",
+  "arbeitsweise_de": "Relevant nur für Firmen, die Claude an eigene Kunden weitergeben und deren Kunden Modelle mit 30-Tage-Aufbewahrung wollen. Gilt nicht für den Einsatz im eigenen Team: Dafür gibt es die Seite zu EFS für die interne Organisation. Wer nur die Zero-Data-Retention-Bedingungen akzeptiert hat, folgt stattdessen der Doku zu User Profiles.",
+  "bereich": "api",
+  "datum": "2026-12-17",
+  "wichtig": false
+}

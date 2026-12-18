@@ -1,0 +1,13 @@
+{
+  "id": "claude-code-2-1-352",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.352",
+  "titel_de": "Claude Code 2.1.352: Stack-Review, MCP-Regeln, Fast Mode auf Google Cloud",
+  "kurz_de": "Neu: /code-review --stack, Deny-/Ask-Regeln für einzelne MCP-Parameter, pluginRedirects, Fast Mode auf Claude Models on Google Cloud (Anthropic managed) und Rust im /claude-api-Skill; dazu viele Fixes.",
+  "briefing_de": "Neu in Fassung 2.1.352:\n- `/code-review --stack` prüft einen Branch und die Branches, auf denen er aufbaut, in einem Lauf; Ergebnisse nach Branch gruppiert. Mit `--comment` geht jedes Ergebnis an die Pull Request des eigenen Branches.\n- Deny- und Ask-Regeln in Settings-Dateien gelten jetzt auch für einen einzelnen Parameter eines MCP-Tools, z. B. `mcp__github__create_pull_request(repo:acme*)`.\n- Managed Setting `pluginRedirects`: Organisationen leiten Nutzer von einem Plugin auf eine geprüfte Kopie in einem eigenen Marketplace um; Aktivierung und nicht geheime Optionen bleiben erhalten.\n- Fast Mode (`/fast`) auf Claude Models on Google Cloud (Anthropic managed) für Opus 5.5 und das neueste Fable, außer in Claude Desktop; bei Ablehnung fällt er auf normale Geschwindigkeit zurück.\n- `/diff` hat Tabs für die Repositories der Sitzung (z. B. per `/add-dir`) und funktioniert in einem Ordner mit mehreren Repositories; `sandbox.network.allowLocalPorts` erlaubt Sandbox-Befehlen auf macOS bestimmte localhost-Ports; `OTEL_LOG_TOOL_NAMES` loggt MCP-, Skill- und Plugin-Namen (ohne Tool-Eingaben).\n- Der `/claude-api`-Skill kennt Rust: In Rust-Projekten nutzt Claude das Anthropic-SDK für Rust statt cURL.\n- Viele Fixes, u. a. zu Sitzungen beim Fortsetzen, `claude purge` (löschte Sitzungen eines Projekts mit ähnlichem Pfad), Worktree-Entfernen (löschte Dateien eines darin eingehängten Laufwerks, Linux und WSL), Gateways und Modell-Fallbacks.",
+  "arbeitsweise_de": "Wer mehrere gestapelte Branches pflegt, kann sie mit `--stack` zusammen prüfen. Admins können mit `pluginRedirects` Plugin-Quellen umlenken. Die Fixes zu `claude purge` und Worktrees betreffen nur die genannten Fälle (ähnliche Projektpfade; eingehängte Laufwerke unter Linux/WSL).",
+  "bereich": "claude-code",
+  "datum": "2026-12-17",
+  "wichtig": false
+}
