@@ -1,0 +1,12 @@
+{
+  "id": "linked-cloud-accounts-doku-sammlung",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts",
+  "titel_original": "Linked cloud accounts",
+  "titel_de": "Neue Doku: Cloud-Konten mit der Organisation verknüpfen",
+  "kurz_de": "Neue Doku-Seiten erklären, wie du ein AWS-Konto, Google-Cloud-Projekt oder Azure-Abonnement mit deiner Anthropic-Organisation verknüpfst, damit zugelassene Programme (z. B. Cyber Verification Program) dort gelten.",
+  "briefing_de": "Drei neue Seiten: Überblick, Einrichtung („Link a cloud account“) und Fehlerbehebung.\n- Eine Verknüpfung beweist, dass das Konto dir gehört; sie ersetzt keine Programmzulassung. Du gibst die Konto-ID im Verification Portal ein, ein Admin des Cloud-Kontos führt in der Cloud ein kurzes Setup aus, das Portal prüft es.\n- Voraussetzungen: Admin in der Claude Console oder Owner/Primary Owner bei Team/Enterprise; dazu ein Admin des Cloud-Kontos. Standardmäßig lassen sich 10 Konten je Cloud verknüpfen; ein Konto gehört immer nur zu einer Organisation.\n- Lösen kannst du die Verknüpfung nicht selbst – nur Anthropic kann ein Konto entkoppeln oder verschieben.\n- Nicht so verknüpfen: Bei Kunden auf Claude in Microsoft Foundry verknüpft dein Anthropic-Account-Team; für Enterprise Frontier Safeguards oder ZDR auf Amazon Bedrock startet die Verknüpfung in AWS.\n- Vorab ans Account-Team wenden, wenn das Konto schon ZDR oder eine Retention-Ausnahme hat oder du Endkunden ZDR anbietest.\n- Die Doku-Seite zur Fehlerbehebung listet Meldungen des Portals wie „Couldn’t verify access“ und „Account limit reached“.",
+  "bereich": "api",
+  "datum": "2026-12-18",
+  "wichtig": false
+}

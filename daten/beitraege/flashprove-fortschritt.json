@@ -1,0 +1,12 @@
+{
+  "id": "flashprove-fortschritt",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/research/progress-on-flashprove",
+  "titel_original": "Progress on FlashProve: New features and improved efficiency",
+  "titel_de": "FlashProve: schnellere Beweise, Architektur-Hiding und Safeguard-Nachweis",
+  "kurz_de": "Das Update des Open-Source-Prototyps FlashProve beweist Inferenz bis zu 30-mal schneller (bis zu 3.680 Tokens/s je H100), verbirgt die Modellarchitektur und kann nachweisen, dass Safeguards liefen.",
+  "briefing_de": "FlashProve ist ein Forschungsprototyp, mit dem ein Anbieter beweist, dass Antworten zum vorab festgelegten Modell passen, ohne die Gewichte preiszugeben.\n- Architecture hiding: Der Anbieter veröffentlicht nur eine Klasse von Architekturen; als Machbarkeitsnachweis wurden Llama 4 Maverick und NVIDIAs Nemotron 3 Super versteckt.\n- Proof of safeguards: Der Anbieter kann beweisen, dass Safeguards auf Anfrage und Antwort liefen.\n- Durchsatz bis zu 3.680 Tokens/s je H100 bei 1k-Token-Anfragen (2.900 mit Architecture hiding), vorher 110; der Mehraufwand liegt bei 3–5-fachen Kosten des vLLM-Prefill (4–7-fach mit Architecture hiding). Prüfen dauert 0,3–0,6 s auf einem CPU-Kern.\n- Anfragen bis 8k Tokens (Kurzkontext) oder bis 256k Tokens (Langkontext); bf16-Gewichte als Forschungs-Machbarkeitsnachweis, mit eigener Rundungsregel.\n- Schneller Rust-Verifier (auch als WebAssembly), dessen Kernlogik mit Aeneas gegen den Lean-Verifier bewiesen ist. Das Protokoll bleibt ein Forschungsprototyp ohne unabhängiges Sicherheits-Audit.",
+  "bereich": "forschung",
+  "datum": "2026-12-17",
+  "wichtig": false
+}

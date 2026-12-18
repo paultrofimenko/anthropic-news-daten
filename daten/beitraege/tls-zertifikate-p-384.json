@@ -1,0 +1,13 @@
+{
+  "id": "tls-zertifikate-p-384",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "titel_original": "December 18, 2026",
+  "titel_de": "TLS-Zertifikate wechseln auf P-384-Schlüssel",
+  "kurz_de": "Die TLS-Zertifikate für Claude API, Claude Console und claude.ai nutzen künftig P-384-Schlüssel. Die meisten Clients brauchen nichts zu ändern; bei TLS 1.2 ohne P-384 solltest du TLS 1.3 oder P-384 aktivieren.",
+  "briefing_de": "Am 18. Dezember 2026 meldeten die Release Notes den Wechsel der Zertifikate.\n- Betroffen sind die TLS-Zertifikate für die Claude API, die Claude Console und claude.ai; sie wechseln auf P-384-Schlüssel.\n- Die meisten Clients brauchen keine Änderung.\n- Nutzt dein Client oder Proxy TLS 1.2 ohne P-384, aktiviere jetzt TLS 1.3 (empfohlen) oder P-384.\n- Die Claude API wird in Zukunft TLS 1.3 verlangen.\n- Wenn du unsere Zertifikate pinnst, prüfe deine Pins. Hilfe bietet der Abschnitt „TLS handshake errors“ der API-Fehlerseite.",
+  "arbeitsweise_de": "Prüfe, ob dein Client oder Proxy (der Claude erreicht) TLS 1.3 oder P-384 unterstützt, und kontrolliere Zertifikat-Pins. Wer weder TLS 1.2 ohne P-384 noch Pinning nutzt, muss laut Quelle nichts tun.",
+  "bereich": "api",
+  "datum": "2026-12-18",
+  "wichtig": false
+}
