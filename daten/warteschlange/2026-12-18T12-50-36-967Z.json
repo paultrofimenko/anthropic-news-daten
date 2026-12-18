@@ -1,0 +1,77 @@
+{
+ "zeit": "2026-12-18T12:50:36.967Z",
+ "neu": [
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga",
+   "titel": "Claude Data certified queries and live sharing now generally available",
+   "datum": "Thu, 17 Dec 2026 20:29:59 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
+   "titel": "Claude Whiteboards is now generally available",
+   "datum": "Thu, 17 Dec 2026 20:29:46 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/smart-reports-mcp",
+   "titel": "Smart Reports MCP is now available in beta",
+   "datum": "Thu, 17 Dec 2026 20:15:54 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta",
+   "titel": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+   "datum": "Thu, 17 Dec 2026 19:26:16 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/connect-multiple-google-accounts",
+   "titel": "Connect multiple Google accounts",
+   "datum": "Thu, 17 Dec 2026 19:20:28 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/dictate-with-quick-write",
+   "titel": "Dictate with quick write",
+   "datum": "Thu, 17 Dec 2026 14:45:45 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+   "titel": "Claude Sheets is now generally available",
+   "datum": "Thu, 17 Dec 2026 13:56:24 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/claude-motion-is-now-generally-available",
+   "titel": "Claude Motion is now generally available",
+   "datum": "Thu, 17 Dec 2026 12:00:00 GMT"
+  }
+ ]
+}
