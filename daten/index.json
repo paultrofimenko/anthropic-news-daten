@@ -1,7 +1,7 @@
 {
  "version": 1,
- "erzeugt": "2026-12-18T19:47:33.600Z",
- "anzahl": 265,
+ "erzeugt": "2026-12-19T00:33:23.444Z",
+ "anzahl": 269,
  "beitraege": [
   {
    "id": "anthropic-uk-steuerstrategie",
@@ -16,6 +16,42 @@
    "wichtig": false
   },
   {
+   "id": "claude-code-2-1-353",
+   "quelle": "code-changelog",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel_original": "Claude Code 2.1.353",
+   "titel_de": "Claude Code 2.1.353: MCP-Skills GA, Self-hosted Agent Proxy, Opus-4.1-Warnung",
+   "kurz_de": "Skills von MCP-Servern sind allgemein verfügbar, self-hosted Runner können über den Agent Proxy (Beta, Linux) Claude-Tag-Konfigurationen nutzen. Dazu neue Sandbox-Abfragen, Fixes und zwei Abschaltdaten.",
+   "briefing_de": "Neu in Fassung 2.1.353 (18. Dezember 2026):\n- Skills von MCP-Servern sind allgemein verfügbar. Self-hosted Runner unterstützen Claude-Tag-Konfigurationen über `claude self-hosted-agent-proxy` (öffentliche Beta, Linux); neu ist auch `--hide-token-from-sandbox` (nicht unter Windows).\n- Auto Mode zeigt Claude die Sperrregeln aus deinen Einstellungen (`permissions.deny`, `autoMode.soft_deny`, `autoMode.hard_deny`) bei allen Anbietern. `ctrl+x d` lehnt eine blockierte Seite oder einen Befehl ab und geht zur nächsten Abfrage; `claude -p --output-format json` liefert `earlier_results`.\n- Abschaltungen: Warnungen für Claude Opus 4.1 (auf Bedrock am 8. Januar 2027 abgeschaltet, auf Vertex am 14. September 2026 abgeschaltet worden; mit `/model` wechseln). Cloud-Sitzungen in Claude Code im Web: Verbindungen zu Servern, die nur DSA oder das ursprüngliche Diffie-Hellman unterstützen, enden am oder nach dem 4. Januar 2027.\n- Geändert: `disableAllHooks`, `disableSkillShellExecution` und `\"skipWebFetchPreflight\": false` in Benutzereinstellungen gelten vor `.claude/settings.json` eines Projekts, nicht aber vor `settings.local.json`. `mcp_tool`-Hooks blockieren in manchen Fällen, wenn ihre Server-Verbindung abbricht (`\"onFailure\": \"continue\"` lässt die Aktion zu). Native Installationen bleiben ab 6. Januar 2027 auf ihrer Fassung, wenn ein Kanal auf eine Version vor 2.1.353 zurückgeht; `claude install <version>` installiert sie weiter.\n- Viele Fixes, u. a. zu `/rewind`, `claude purge`, Sandbox (ungültiger verwalteter `sandbox`-Wert blockierte auf macOS alle Seiten, Regression in 2.1.352), MCP-Verbindungen und Plugin-Installation.",
+   "arbeitsweise_de": "Wer über einen Proxy oder ein Gateway arbeitet: `x-api-key` setzt bei `ANTHROPIC_AUTH_TOKEN` mit eigener `ANTHROPIC_BASE_URL` nur noch `ANTHROPIC_API_KEY`, `apiKeyHelper` oder ein eigener Header – antwortet dein Proxy mit 401, setze eines davon. Wer noch Opus 4.1 auf Bedrock nutzt, plant den Wechsel vor dem 8. Januar 2027. Für self-hosted Runner gilt (breaking): Git-Lesezugriffe ohne Workspace-Trust scheitern bei einem Split-Index (`git update-index --no-split-index` behebt das) und durchsuchen keine Submodule mehr.",
+   "bereich": "claude-code",
+   "datum": "2026-12-18",
+   "wichtig": true,
+   "lernkarten": [
+    {
+     "frage_de": "Wann wird Claude Opus 4.1 auf Bedrock abgeschaltet, laut den Hinweisen in Claude Code 2.1.353?",
+     "antwort_de": "Am 8. Januar 2027. Auf Vertex wurde es bereits am 14. September 2026 abgeschaltet. Mit /model wechselst du das Modell."
+    },
+    {
+     "frage_de": "Wie nutzen self-hosted Runner seit Claude Code 2.1.353 Claude-Tag-Konfigurationen?",
+     "antwort_de": "Über `claude self-hosted-agent-proxy` (öffentliche Beta, Linux)."
+    }
+   ]
+  },
+  {
+   "id": "claude-code-self-hosted-agent-proxy-doku",
+   "quelle": "code-doku",
+   "url": "https://code.claude.com/docs/en/self-hosted-agent-proxy",
+   "titel_original": "Self-hosted Agent Proxy (8 new Claude Code docs pages)",
+   "titel_de": "Claude-Code-Doku: Self-hosted Agent Proxy für eigene Umgebungen",
+   "kurz_de": "Acht neue Doku-Seiten beschreiben den self-hosted Agent Proxy (öffentliche Beta): Er prüft Anfragen von Sitzungen auf deinen Runnern bei Anthropic und ergänzt gespeicherte Zugangsdaten.",
+   "briefing_de": "Neu in der Claude-Code-Doku (Übersicht plus Setup, Credentials, Daten, Deployment, Hooks, Referenz, Fehlersuche):\n- Der Proxy läuft in deinem Netz zwischen den Sitzungen deiner self-hosted Umgebung und den Diensten, die sie aufrufen. Damit nutzen Sitzungen auf self-hosted Runnern die Claude-Tag-Bundles aus claude.ai. Er ist in öffentlicher Beta, setzt eingerichtetes Claude Tag voraus und steht bei eingeschränkten Compliance-Einstellungen wie HIPAA nicht zur Verfügung.\n- Ablauf: Der Proxy entschlüsselt die Anfrage mit seiner CA, ein optionaler Request Hook kann sie blockieren oder beantworten, dann prüft Anthropic die Anfrage. Erlaubte Anfragen bekommen die gespeicherten Zugangsdaten des Hosts und gehen aus deinem Netz weiter. Hosts, die kein Bundle oder keine direkt hinzugefügte Verbindung erlaubt, werden abgelehnt – auch HTTPS-Git-Clones, außer mit Anthropic-verwaltetem Git.\n- Zugangsdaten stammen aus der Secrets-Datei des Proxys, seiner eigenen AWS- oder Google-Cloud-Identität oder aus den Organisationseinstellungen. Sitzungen können nutzen, was ein gespeichertes Credential erreicht; die Doku rät zu eng begrenzten, kurzlebigen Tokens und für GitHub zu Tokens ohne Admin-Rechte. `api.anthropic.com` gehört nicht in erlaubte Domains oder Credentials, auch nicht über `*.anthropic.com`.\n- Daten: Einige Angaben aus den Anfragen erreichen Anthropic; für Claude-Tag-Sitzungen kann Anthropic Netzwerkereignisse nach bestem Bemühen speichern, bei relayed GitHub-Verkehr bis zu den ersten 4 KB von Anfrage und Antwort.\n- Bevor du den ersten Proxy-Schlüssel der Umgebung ausstellst, aktualisiere Claude Code auf allen Runnern über den Kanal `latest`; danach können neue Sitzungen auf veralteten Runnern mit `Required update to continue` scheitern.",
+   "arbeitsweise_de": "Betrifft nur, wer self-hosted Umgebungen mit Claude Tag betreibt. Wer das plant: Egress-Regel der Runner auf den Proxy begrenzen, Rechte der Runner- und Proxy-Identitäten klein halten und beachten, dass Pfade wie die direkte Anthropic-API oder das Secret des Runners vom Proxy nicht geschlossen werden.",
+   "bereich": "claude-code",
+   "datum": "2026-12-18",
+   "wichtig": false
+  },
+  {
    "id": "linked-cloud-accounts-doku-sammlung",
    "quelle": "platform-doku",
    "url": "https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts",
@@ -23,6 +59,19 @@
    "titel_de": "Neue Doku: Cloud-Konten mit der Organisation verknüpfen",
    "kurz_de": "Neue Doku-Seiten erklären, wie du ein AWS-Konto, Google-Cloud-Projekt oder Azure-Abonnement mit deiner Anthropic-Organisation verknüpfst, damit zugelassene Programme (z. B. Cyber Verification Program) dort gelten.",
    "briefing_de": "Drei neue Seiten: Überblick, Einrichtung („Link a cloud account“) und Fehlerbehebung.\n- Eine Verknüpfung beweist, dass das Konto dir gehört; sie ersetzt keine Programmzulassung. Du gibst die Konto-ID im Verification Portal ein, ein Admin des Cloud-Kontos führt in der Cloud ein kurzes Setup aus, das Portal prüft es.\n- Voraussetzungen: Admin in der Claude Console oder Owner/Primary Owner bei Team/Enterprise; dazu ein Admin des Cloud-Kontos. Standardmäßig lassen sich 10 Konten je Cloud verknüpfen; ein Konto gehört immer nur zu einer Organisation.\n- Lösen kannst du die Verknüpfung nicht selbst – nur Anthropic kann ein Konto entkoppeln oder verschieben.\n- Nicht so verknüpfen: Bei Kunden auf Claude in Microsoft Foundry verknüpft dein Anthropic-Account-Team; für Enterprise Frontier Safeguards oder ZDR auf Amazon Bedrock startet die Verknüpfung in AWS.\n- Vorab ans Account-Team wenden, wenn das Konto schon ZDR oder eine Retention-Ausnahme hat oder du Endkunden ZDR anbietest.\n- Die Doku-Seite zur Fehlerbehebung listet Meldungen des Portals wie „Couldn’t verify access“ und „Account limit reached“.",
+   "bereich": "api",
+   "datum": "2026-12-18",
+   "wichtig": false
+  },
+  {
+   "id": "platform-release-notes-2026-12-18",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel_original": "December 18, 2026",
+   "titel_de": "Plattform: Bilder aus MCP-Tools, Plugin-Updates warten auf Scan",
+   "kurz_de": "Der MCP-Connector liefert Bilder aus MCP-Tools (Beta, Header mcp-client-2026-11-21). Git-synchronisierte Plugin-Updates von Organisationen können auf ihren Inhaltsscan warten, Mitglieder behalten solange ihre Version.",
+   "briefing_de": "Release Notes vom 18. Dezember 2026:\n- Bilder aus MCP-Tools (Beta) im MCP-Connector: Mit dem Beta-Header `mcp-client-2026-11-21` erhält Claude die Bilder, die ein Tool zurückgibt, und die Antwort enthält sie im Block `mcp_tool_result`. Der Header muss der einzige MCP-Beta-Header der Anfrage sein; die Kombination mit einem anderen `mcp-client`-Header ergibt einen 400-Fehler. Ausgenommen sind Bilder, die die API auslässt.\n- Git-synchronisierte Updates organisationseigener Plugins können auf ihren Inhaltsscan warten, während Mitglieder die vorhandene Version behalten. Die Änderung erreicht Organisationen schrittweise.\n- Die TLS-Zertifikate der Claude API, der Claude Console und von claude.ai wechseln auf P-384-Schlüssel (siehe eigener Beitrag).",
+   "arbeitsweise_de": "Wer die Plugins API nutzt: Code, der die neueste Version als ausgelieferte Version behandelt, solltest du anpassen (siehe „Versions and the served version“ in der Plugins-API-Doku). Wer Bilder aus MCP-Tools einsetzt: Ein Bild eines MCP-Servers erreicht Claude, bevor dein Code es prüfen kann, und kann Text enthalten, der Claude steuern soll – verbinde nur vertrauenswürdige Server.",
    "bereich": "api",
    "datum": "2026-12-18",
    "wichtig": false
@@ -166,6 +215,18 @@
    "briefing_de": "Das Playbook (Lydia Hallie, 16. Dezember 2026) gliedert sich in Steuern, Freigeben, Prüfen und Orchestrieren:\n- Steuern: Veraltete Anweisungen wie IMPORTANT oder NEVER in der CLAUDE.md können neuere Modelle vom Kurs bringen; `/doctor prompt-audit` prüft CLAUDE.md und Skills gegen das aktuelle Modell. Harte Regeln gehören in Deny-Regeln, Hooks oder CI.\n- Freigeben: Der Auto-Modus (ein zweites Modell) ersetzt die meisten manuellen Freigaben. In einem Test mit 1.053 Testern bemerkten etwa 14 % einen eingeschleusten gefährlichen Befehl, der Auto-Modus blockierte 89 %; er senkt das Risiko, beseitigt es aber nicht. Deterministisch schützen Deny-Regeln, die Sandbox (nur Shell-Befehle, nicht Dateitools, MCP-Server und Hooks) und Cloud-Sessions auf eigener Maschine.\n- Prüfen: Vorab Akzeptanztests schreiben lassen, eine `verify`-Skill einsetzen, Checks in einem Stop-Hook (Exit-Code 2, damit Claude weiterarbeitet) und dieselbe CI auf jedem PR; CODEOWNERS schützt Tests und Regeln.\n- Orchestrieren: Eine Hauptsitzung startet je Aufgabe einen Thread (in der Cloud, mit eigener Maschine); Projekte sind in der Beta und noch im Rollout. Geplante Aufgaben sind in der Research Preview, Claude Tag gibt es auf Team und Enterprise.",
    "arbeitsweise_de": "Wer Claude Code in langen oder parallelen Sitzungen nutzt, kann CLAUDE.md ausmisten, harte Regeln als Deny-Regeln, Hooks oder CI-Checks umsetzen und Cloud-Sessions mit eng gefassten Hosts und Schlüsseln einrichten. Cloud-Sessions brauchen Pro, Max, Ultra, Team oder Enterprise und gehen nicht mit API-Key, Cloud-Anbieter, Zero Data Retention oder kundeneigenen Schlüsseln; auf nativem Windows gibt es die Sandbox nicht.",
    "bereich": "entwickler",
+   "datum": "2026-12-16",
+   "wichtig": false
+  },
+  {
+   "id": "ki-wissenschaftliche-entdeckung-working-paper",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/research/working-papers/2026-05",
+   "titel_original": "AI for scientific discovery: How researchers use Claude",
+   "titel_de": "Arbeitspapier: Wie Forschende Claude für die Wissenschaft nutzen",
+   "kurz_de": "Das Anthropic Institute wertet 207.000 Forschungssitzungen auf Claude und Claude Code sowie eine Umfrage unter 528 Forschenden aus: Die Nutzung folgt der geschätzten KI-Eignung der Aufgaben.",
+   "briefing_de": "Working Paper 2026-05 des Anthropic Institute, veröffentlicht am 16. Dezember 2026 (frühere Fassung war ein Research Brief):\n- Datenbasis: 207.000 Forschungssitzungen auf Claude und Claude Code, mit datenschutzwahrenden Methoden ausgewertet, dazu eine Umfrage unter 528 Forschenden.\n- Gemessen an der Zahl der Forschenden wird Claude in den formalen Wissenschaften (Informatik, Mathematik, Statistik) stärker genutzt, in Gesundheits- und Laborwissenschaften schwächer. Nach Aufgaben: mehr für Datenanalyse und Schreiben, weniger für Ideenfindung und Datenerhebung.\n- Die 20 % der Aufgaben, die KI theoretisch am besten erledigt, erhalten zwei- bis viermal so viel Nutzung, wie die Arbeitszeit der Forschenden erwarten ließe.\n- Das Beschleunigungspotenzial ist laut einem einfachen Modell in Informatik und Statistik am höchsten, in Chemie und Biologie niedriger, weil körperliche Arbeit der Engpass bleibt.\n- Etwa 40 % der befragten Forschenden, die aktiv KI nutzen, erwarten, dass KI-Modelle bis 2030 ganze Forschungsprojekte allein durchführen.",
+   "bereich": "forschung",
    "datum": "2026-12-16",
    "wichtig": false
   },
@@ -3943,7 +4004,7 @@
    "titel_de": "Modelle",
    "kurz_de": "Fable, Opus, Sonnet, Haiku – was sie können, was sie kosten, wann sie abgeschaltet werden.",
    "einleitung_de": "Claude gibt es in vier aktuellen Modellen, vom schnellen, günstigen Haiku bis zum besonders starken Fable. Abgerechnet wird nach Token – Wortstücken, aus denen ein Modell Text zusammensetzt. Oft hilft die Einstellung „Effort“ mehr als ein anderes Modell.",
-   "stand": "2026-12-01",
+   "stand": "2026-12-19",
    "grafik": {
     "art": "balken",
     "titel_de": "Preis je Million Token",
@@ -4121,8 +4182,7 @@
     }
    ],
    "gesehen": [
-    "sonnet-4-5-abgeschaltet",
-    "fast-mode-opus-4-8-entfernt"
+    "claude-code-2-1-353"
    ],
    "grafik_geaendert": {
     "am": "2026-11-10",
@@ -4138,7 +4198,7 @@
    "titel_de": "Claude Code",
    "kurz_de": "Das Werkzeug, mit dem Claude selbst programmiert – und wie man gut damit arbeitet.",
    "einleitung_de": "Mit Claude Code programmiert Claude selbst: Es liest den Code eines Projekts, ändert Dateien und führt Befehle aus. Du beschreibst, was du willst – Claude erkundet, plant und baut, während du zusiehst oder umlenkst.",
-   "stand": "2026-12-08",
+   "stand": "2026-12-19",
    "grafik": {
     "art": "schritte",
     "titel_de": "Der empfohlene Ablauf",
@@ -4238,7 +4298,7 @@
     }
    ],
    "gesehen": [
-    "claude-code-2-1-340"
+    "claude-code-2-1-353"
    ]
   },
   {
