@@ -1,0 +1,185 @@
+{
+ "zeit": "2026-12-19T09:16:14.530Z",
+ "neu": [
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+   "titel": "Saved logins for Claude's browser tasks",
+   "datum": "Fri, 18 Dec 2026 20:51:21 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/request-work-in-voice-mode",
+   "titel": "Give Claude tasks in voice mode",
+   "datum": "Fri, 18 Dec 2026 18:59:17 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/auto-mode-changes-february-16",
+   "titel": "Auto mode changes on February 16, 2027",
+   "datum": "Fri, 18 Dec 2026 18:54:06 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/web-search-on-by-default",
+   "titel": "Web search turns on by default",
+   "datum": "Fri, 18 Dec 2026 17:58:56 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/government-usage-and-spend-views",
+   "titel": "Usage and estimated spend views are now available in Claude for Government",
+   "datum": "Fri, 18 Dec 2026 17:58:44 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/your-library",
+   "titel": "Your library is now available",
+   "datum": "Fri, 18 Dec 2026 17:44:00 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/claude-finds-verification-codes",
+   "titel": "Have Claude find verification codes on Team plans",
+   "datum": "Fri, 18 Dec 2026 12:00:00 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/project-tags-is-now-generally-available",
+   "titel": "Project tags is now generally available",
+   "datum": "Fri, 18 Dec 2026 12:00:00 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/secure-form-pins-and-api-keys",
+   "titel": "You can now enter PINs and API keys in a secure form",
+   "datum": "Fri, 18 Dec 2026 12:00:00 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/more-voice-and-dictation-languages",
+   "titel": "More voice and dictation languages",
+   "datum": "Thu, 17 Dec 2026 18:40:01 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/claude-translates-face-to-face-conversations",
+   "titel": "Claude can now translate conversations out loud",
+   "datum": "Thu, 17 Dec 2026 18:11:10 GMT"
+  },
+  {
+   "quelle": "anthropic",
+   "name": "anthropic.com",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "titel": null,
+   "datum": "2026-12-19T01:40:05.251Z"
+  },
+  {
+   "quelle": "platform-doku",
+   "name": "Claude-Platform-Doku",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/raw-json-schema",
+   "titel": null,
+   "datum": null
+  },
+  {
+   "quelle": "platform-doku",
+   "name": "Claude-Platform-Doku",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/extract-data",
+   "titel": null,
+   "datum": null
+  },
+  {
+   "quelle": "platform-doku",
+   "name": "Claude-Platform-Doku",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/classify-content",
+   "titel": null,
+   "datum": null
+  },
+  {
+   "quelle": "platform-doku",
+   "name": "Claude-Platform-Doku",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/format-api-responses",
+   "titel": null,
+   "datum": null
+  },
+  {
+   "quelle": "platform-doku",
+   "name": "Claude-Platform-Doku",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/combine-with-strict-tool-use",
+   "titel": null,
+   "datum": null
+  },
+  {
+   "quelle": "platform-doku",
+   "name": "Claude-Platform-Doku",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/schema-rules",
+   "titel": null,
+   "datum": null
+  },
+  {
+   "quelle": "platform-doku",
+   "name": "Claude-Platform-Doku",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/sdk-helpers",
+   "titel": null,
+   "datum": null
+  },
+  {
+   "quelle": "platform-doku",
+   "name": "Claude-Platform-Doku",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting",
+   "titel": null,
+   "datum": null
+  }
+ ]
+}
