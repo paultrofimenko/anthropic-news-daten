@@ -1,0 +1,13 @@
+{
+  "id": "ai-forschung-safeguards-erweitert",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "titel_original": "Expanding our safeguards on AI research",
+  "titel_de": "Anthropic erweitert Schutzmaßnahmen bei KI-Forschung mit Claude",
+  "kurz_de": "Ab dem nächsten Opus-Modell blockiert Anthropic Pretraining-Forschung an LLMs. Zusätzlich begrenzen Trainingsänderungen, wie stark neue Modelle bei LLM-Forschung besser werden.",
+  "briefing_de": "Anthropic erweitert die Schutzmaßnahmen für den Einsatz von Claude in der KI-Forschung.\n- Ab dem nächsten Opus-Modell werden Arbeiten zu LLM-Pretraining-Daten, Tokenizern, Modellarchitekturen, Optimierern und Skalierung blockiert, bei allen Modellgrößen.\n- Die Blöcke sind sichtbar: In den Claude-Apps fällt blockierte Arbeit automatisch auf ein früheres Claude-Modell zurück, API-Entwickler können das per Opt-in aktivieren.\n- Nicht Ziel der Blöcke: Coding und Machine Learning an anderen Modellen als LLMs (z. B. Finanzmodelle, Empfehlungssysteme, Betrugserkennung). Die Blöcke sind nicht perfekt und können auch Arbeit erfassen, die nicht gemeint war.\n- Die meiste RL- und Kernel-Arbeit wird beim nächsten Opus-Modell nicht blockiert; weitere Blöcke, möglicherweise auch für RL, werden für künftige Modelle erwartet.\n- Zusätzlich begrenzen Trainingsänderungen (seit Claude Fable 5.2), wie stark sich neue Modelle bei Pretraining-Methoden, KI-Architekturen und Kernels verbessern. Sie sind Teil des Modells und werden nicht durch bestimmte Anfragen ausgelöst.\n- Interne Forschungsmodelle haben diese Grenzen nicht; Anthropic verzögerte den nächsten großen Pretraining-Lauf um mindestens sechs Wochen und testet eine 14-tägige Wartezeit, bevor neue Frontier-Modelle für Capabilities-Forschung genutzt werden.",
+  "arbeitsweise_de": "Betrifft vor allem, wer mit Claude an LLM-Pretraining, Tokenizern, Architekturen, Optimierern oder Skalierung arbeitet: Solche Anfragen können ab dem nächsten Opus-Modell blockiert werden; in der API musst du den Fallback auf ein früheres Modell selbst aktivieren (Opt-in). Nicht gemeint ist ML-Arbeit an Nicht-LLM-Modellen, auch dort sind Fehlalarme aber möglich.",
+  "bereich": "richtlinien",
+  "datum": "2026-12-18",
+  "wichtig": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "structured-outputs-doku-sammlung",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/schema-rules",
+  "titel_original": "8 new pages in the Claude Platform docs (Structured outputs)",
+  "titel_de": "Structured outputs: 8 neue Doku-Unterseiten",
+  "kurz_de": "Die Platform-Doku erklärt Structured outputs jetzt auf acht eigenen Seiten: Schema-Regeln, SDK-Helfer, Fehlersuche und Beispiele zu Extraktion, Klassifikation und strikten Tools.",
+  "briefing_de": "Neu sind acht Unterseiten zu Structured outputs (Antworten, die einem mitgesendeten JSON-Schema folgen).\n- Schema-Regeln: `additionalProperties` muss bei Objekten `false` sein; nicht unterstützt sind u. a. rekursive Schemas, `oneOf`, `not`, externe `$ref`, numerische und String-Constraints (z. B. `minimum`, `maxLength`) – das gibt einen 400-Fehler. Bei Arrays geht `minItems` nur mit 0 oder 1.\n- Grenzen pro Anfrage: höchstens 20 strikte Tools, 24 optionale Parameter und 16 Parameter mit Union-Typen; zu komplexe Schemas liefern „Schema is too complex for compilation.“, die Kompilierung hat ein Timeout von 180 Sekunden. Pflichtfelder stehen in der Ausgabe vor optionalen.\n- Fehlersuche: JSON nur bei `stop_reason` `end_turn` parsen (bei `max_tokens` kann die Ausgabe abgeschnitten sein, bei `refusal` passt sie womöglich nicht zum Schema); Großschreibung von `enum`-Werten ist nicht garantiert, also ohne Beachtung der Groß-/Kleinschreibung vergleichen.\n- SDK-Helfer entfernen nicht unterstützte Constraints, ergänzen sie in der Feldbeschreibung und können die Antwort gegen dein Originalschema prüfen; das Java-SDK transformiert nicht, sondern lehnt solche Constraints lokal ab.\n- Beispielseiten: Rohes JSON-Schema, Daten extrahieren (Rechnung), Inhalte klassifizieren (Feedback), API-Antworten formatieren und JSON-Ausgabe mit strikter Tool-Nutzung (`strict: true`) kombinieren.",
+  "arbeitsweise_de": "Hilfreich, wenn du Structured outputs oder strikte Tools einsetzt und Schemas bei 400-Fehlern oder „zu komplex“ vereinfachen musst. Die Seiten nennen als Unterstützung u. a. die Claude API, Amazon Bedrock, Claude Platform on AWS, Google Cloud und Microsoft Foundry.",
+  "bereich": "api",
+  "datum": "2026-12-19",
+  "wichtig": false
+}
