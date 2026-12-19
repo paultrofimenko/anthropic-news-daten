@@ -1,0 +1,32 @@
+{
+ "zeit": "2026-12-19T19:07:27.302Z",
+ "neu": [
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/personal-finance-privacy-mode",
+   "titel": "Privacy mode for Personal Finance is now available",
+   "datum": "Sat, 19 Dec 2026 05:19:40 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/files-now-work-with-connectors",
+   "titel": "Transfer files with connectors",
+   "datum": "Fri, 18 Dec 2026 12:00:00 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api",
+   "titel": "Claude can now see images returned through the MCP connector",
+   "datum": "Fri, 18 Dec 2026 12:00:00 GMT"
+  }
+ ]
+}
