@@ -1,0 +1,13 @@
+{
+  "id": "claude-code-self-hosted-agent-proxy-doku",
+  "quelle": "code-doku",
+  "url": "https://code.claude.com/docs/en/self-hosted-agent-proxy",
+  "titel_original": "Self-hosted Agent Proxy (8 new Claude Code docs pages)",
+  "titel_de": "Claude-Code-Doku: Self-hosted Agent Proxy für eigene Umgebungen",
+  "kurz_de": "Acht neue Doku-Seiten beschreiben den self-hosted Agent Proxy (öffentliche Beta): Er prüft Anfragen von Sitzungen auf deinen Runnern bei Anthropic und ergänzt gespeicherte Zugangsdaten.",
+  "briefing_de": "Neu in der Claude-Code-Doku (Übersicht plus Setup, Credentials, Daten, Deployment, Hooks, Referenz, Fehlersuche):\n- Der Proxy läuft in deinem Netz zwischen den Sitzungen deiner self-hosted Umgebung und den Diensten, die sie aufrufen. Damit nutzen Sitzungen auf self-hosted Runnern die Claude-Tag-Bundles aus claude.ai. Er ist in öffentlicher Beta, setzt eingerichtetes Claude Tag voraus und steht bei eingeschränkten Compliance-Einstellungen wie HIPAA nicht zur Verfügung.\n- Ablauf: Der Proxy entschlüsselt die Anfrage mit seiner CA, ein optionaler Request Hook kann sie blockieren oder beantworten, dann prüft Anthropic die Anfrage. Erlaubte Anfragen bekommen die gespeicherten Zugangsdaten des Hosts und gehen aus deinem Netz weiter. Hosts, die kein Bundle oder keine direkt hinzugefügte Verbindung erlaubt, werden abgelehnt – auch HTTPS-Git-Clones, außer mit Anthropic-verwaltetem Git.\n- Zugangsdaten stammen aus der Secrets-Datei des Proxys, seiner eigenen AWS- oder Google-Cloud-Identität oder aus den Organisationseinstellungen. Sitzungen können nutzen, was ein gespeichertes Credential erreicht; die Doku rät zu eng begrenzten, kurzlebigen Tokens und für GitHub zu Tokens ohne Admin-Rechte. `api.anthropic.com` gehört nicht in erlaubte Domains oder Credentials, auch nicht über `*.anthropic.com`.\n- Daten: Einige Angaben aus den Anfragen erreichen Anthropic; für Claude-Tag-Sitzungen kann Anthropic Netzwerkereignisse nach bestem Bemühen speichern, bei relayed GitHub-Verkehr bis zu den ersten 4 KB von Anfrage und Antwort.\n- Bevor du den ersten Proxy-Schlüssel der Umgebung ausstellst, aktualisiere Claude Code auf allen Runnern über den Kanal `latest`; danach können neue Sitzungen auf veralteten Runnern mit `Required update to continue` scheitern.",
+  "arbeitsweise_de": "Betrifft nur, wer self-hosted Umgebungen mit Claude Tag betreibt. Wer das plant: Egress-Regel der Runner auf den Proxy begrenzen, Rechte der Runner- und Proxy-Identitäten klein halten und beachten, dass Pfade wie die direkte Anthropic-API oder das Secret des Runners vom Proxy nicht geschlossen werden.",
+  "bereich": "claude-code",
+  "datum": "2026-12-18",
+  "wichtig": false
+}

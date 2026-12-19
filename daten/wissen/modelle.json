@@ -3,7 +3,7 @@
   "titel_de": "Modelle",
   "kurz_de": "Fable, Opus, Sonnet, Haiku – was sie können, was sie kosten, wann sie abgeschaltet werden.",
   "einleitung_de": "Claude gibt es in vier aktuellen Modellen, vom schnellen, günstigen Haiku bis zum besonders starken Fable. Abgerechnet wird nach Token – Wortstücken, aus denen ein Modell Text zusammensetzt. Oft hilft die Einstellung „Effort“ mehr als ein anderes Modell.",
-  "stand": "2026-12-01",
+  "stand": "2026-12-19",
   "grafik": {
     "art": "balken",
     "titel_de": "Preis je Million Token",
@@ -135,7 +135,6 @@
     }
   ],
   "gesehen": [
-    "sonnet-4-5-abgeschaltet",
-    "fast-mode-opus-4-8-entfernt"
+    "claude-code-2-1-353"
   ]
 }

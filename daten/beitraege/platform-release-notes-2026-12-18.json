@@ -1,0 +1,13 @@
+{
+  "id": "platform-release-notes-2026-12-18",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "titel_original": "December 18, 2026",
+  "titel_de": "Plattform: Bilder aus MCP-Tools, Plugin-Updates warten auf Scan",
+  "kurz_de": "Der MCP-Connector liefert Bilder aus MCP-Tools (Beta, Header mcp-client-2026-11-21). Git-synchronisierte Plugin-Updates von Organisationen können auf ihren Inhaltsscan warten, Mitglieder behalten solange ihre Version.",
+  "briefing_de": "Release Notes vom 18. Dezember 2026:\n- Bilder aus MCP-Tools (Beta) im MCP-Connector: Mit dem Beta-Header `mcp-client-2026-11-21` erhält Claude die Bilder, die ein Tool zurückgibt, und die Antwort enthält sie im Block `mcp_tool_result`. Der Header muss der einzige MCP-Beta-Header der Anfrage sein; die Kombination mit einem anderen `mcp-client`-Header ergibt einen 400-Fehler. Ausgenommen sind Bilder, die die API auslässt.\n- Git-synchronisierte Updates organisationseigener Plugins können auf ihren Inhaltsscan warten, während Mitglieder die vorhandene Version behalten. Die Änderung erreicht Organisationen schrittweise.\n- Die TLS-Zertifikate der Claude API, der Claude Console und von claude.ai wechseln auf P-384-Schlüssel (siehe eigener Beitrag).",
+  "arbeitsweise_de": "Wer die Plugins API nutzt: Code, der die neueste Version als ausgelieferte Version behandelt, solltest du anpassen (siehe „Versions and the served version“ in der Plugins-API-Doku). Wer Bilder aus MCP-Tools einsetzt: Ein Bild eines MCP-Servers erreicht Claude, bevor dein Code es prüfen kann, und kann Text enthalten, der Claude steuern soll – verbinde nur vertrauenswürdige Server.",
+  "bereich": "api",
+  "datum": "2026-12-18",
+  "wichtig": false
+}

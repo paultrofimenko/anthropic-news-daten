@@ -1,0 +1,17 @@
+{
+  "id": "claude-code-2-1-353",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.353",
+  "titel_de": "Claude Code 2.1.353: MCP-Skills GA, Self-hosted Agent Proxy, Opus-4.1-Warnung",
+  "kurz_de": "Skills von MCP-Servern sind allgemein verfügbar, self-hosted Runner können über den Agent Proxy (Beta, Linux) Claude-Tag-Konfigurationen nutzen. Dazu neue Sandbox-Abfragen, Fixes und zwei Abschaltdaten.",
+  "briefing_de": "Neu in Fassung 2.1.353 (18. Dezember 2026):\n- Skills von MCP-Servern sind allgemein verfügbar. Self-hosted Runner unterstützen Claude-Tag-Konfigurationen über `claude self-hosted-agent-proxy` (öffentliche Beta, Linux); neu ist auch `--hide-token-from-sandbox` (nicht unter Windows).\n- Auto Mode zeigt Claude die Sperrregeln aus deinen Einstellungen (`permissions.deny`, `autoMode.soft_deny`, `autoMode.hard_deny`) bei allen Anbietern. `ctrl+x d` lehnt eine blockierte Seite oder einen Befehl ab und geht zur nächsten Abfrage; `claude -p --output-format json` liefert `earlier_results`.\n- Abschaltungen: Warnungen für Claude Opus 4.1 (auf Bedrock am 8. Januar 2027 abgeschaltet, auf Vertex am 14. September 2026 abgeschaltet worden; mit `/model` wechseln). Cloud-Sitzungen in Claude Code im Web: Verbindungen zu Servern, die nur DSA oder das ursprüngliche Diffie-Hellman unterstützen, enden am oder nach dem 4. Januar 2027.\n- Geändert: `disableAllHooks`, `disableSkillShellExecution` und `\"skipWebFetchPreflight\": false` in Benutzereinstellungen gelten vor `.claude/settings.json` eines Projekts, nicht aber vor `settings.local.json`. `mcp_tool`-Hooks blockieren in manchen Fällen, wenn ihre Server-Verbindung abbricht (`\"onFailure\": \"continue\"` lässt die Aktion zu). Native Installationen bleiben ab 6. Januar 2027 auf ihrer Fassung, wenn ein Kanal auf eine Version vor 2.1.353 zurückgeht; `claude install <version>` installiert sie weiter.\n- Viele Fixes, u. a. zu `/rewind`, `claude purge`, Sandbox (ungültiger verwalteter `sandbox`-Wert blockierte auf macOS alle Seiten, Regression in 2.1.352), MCP-Verbindungen und Plugin-Installation.",
+  "arbeitsweise_de": "Wer über einen Proxy oder ein Gateway arbeitet: `x-api-key` setzt bei `ANTHROPIC_AUTH_TOKEN` mit eigener `ANTHROPIC_BASE_URL` nur noch `ANTHROPIC_API_KEY`, `apiKeyHelper` oder ein eigener Header – antwortet dein Proxy mit 401, setze eines davon. Wer noch Opus 4.1 auf Bedrock nutzt, plant den Wechsel vor dem 8. Januar 2027. Für self-hosted Runner gilt (breaking): Git-Lesezugriffe ohne Workspace-Trust scheitern bei einem Split-Index (`git update-index --no-split-index` behebt das) und durchsuchen keine Submodule mehr.",
+  "bereich": "claude-code",
+  "datum": "2026-12-18",
+  "wichtig": true,
+  "lernkarten": [
+    { "frage_de": "Wann wird Claude Opus 4.1 auf Bedrock abgeschaltet, laut den Hinweisen in Claude Code 2.1.353?", "antwort_de": "Am 8. Januar 2027. Auf Vertex wurde es bereits am 14. September 2026 abgeschaltet. Mit /model wechselst du das Modell." },
+    { "frage_de": "Wie nutzen self-hosted Runner seit Claude Code 2.1.353 Claude-Tag-Konfigurationen?", "antwort_de": "Über `claude self-hosted-agent-proxy` (öffentliche Beta, Linux)." }
+  ]
+}

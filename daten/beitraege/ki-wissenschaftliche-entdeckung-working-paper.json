@@ -1,0 +1,12 @@
+{
+  "id": "ki-wissenschaftliche-entdeckung-working-paper",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/research/working-papers/2026-05",
+  "titel_original": "AI for scientific discovery: How researchers use Claude",
+  "titel_de": "Arbeitspapier: Wie Forschende Claude für die Wissenschaft nutzen",
+  "kurz_de": "Das Anthropic Institute wertet 207.000 Forschungssitzungen auf Claude und Claude Code sowie eine Umfrage unter 528 Forschenden aus: Die Nutzung folgt der geschätzten KI-Eignung der Aufgaben.",
+  "briefing_de": "Working Paper 2026-05 des Anthropic Institute, veröffentlicht am 16. Dezember 2026 (frühere Fassung war ein Research Brief):\n- Datenbasis: 207.000 Forschungssitzungen auf Claude und Claude Code, mit datenschutzwahrenden Methoden ausgewertet, dazu eine Umfrage unter 528 Forschenden.\n- Gemessen an der Zahl der Forschenden wird Claude in den formalen Wissenschaften (Informatik, Mathematik, Statistik) stärker genutzt, in Gesundheits- und Laborwissenschaften schwächer. Nach Aufgaben: mehr für Datenanalyse und Schreiben, weniger für Ideenfindung und Datenerhebung.\n- Die 20 % der Aufgaben, die KI theoretisch am besten erledigt, erhalten zwei- bis viermal so viel Nutzung, wie die Arbeitszeit der Forschenden erwarten ließe.\n- Das Beschleunigungspotenzial ist laut einem einfachen Modell in Informatik und Statistik am höchsten, in Chemie und Biologie niedriger, weil körperliche Arbeit der Engpass bleibt.\n- Etwa 40 % der befragten Forschenden, die aktiv KI nutzen, erwarten, dass KI-Modelle bis 2030 ganze Forschungsprojekte allein durchführen.",
+  "bereich": "forschung",
+  "datum": "2026-12-16",
+  "wichtig": false
+}
