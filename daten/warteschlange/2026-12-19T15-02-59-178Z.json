@@ -1,0 +1,14 @@
+{
+ "zeit": "2026-12-19T15:02:59.178Z",
+ "neu": [
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+   "titel": "The self-hosted Agent Proxy for Claude Code is now available in beta",
+   "datum": "Fri, 18 Dec 2026 21:13:12 GMT"
+  }
+ ]
+}
