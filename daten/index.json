@@ -1,8 +1,20 @@
 {
  "version": 1,
- "erzeugt": "2026-12-19T15:04:14.460Z",
- "anzahl": 271,
+ "erzeugt": "2026-12-20T05:06:38.776Z",
+ "anzahl": 272,
  "beitraege": [
+  {
+   "id": "academy-enrollments-api-doku",
+   "quelle": "platform-doku",
+   "url": "https://platform.claude.com/docs/en/api/beta/organization/academy",
+   "titel_original": "New pages in the Claude Platform docs (Academy Enrollments API)",
+   "titel_de": "Neue API-Doku: Academy-Einschreibungen auflisten",
+   "kurz_de": "Die Platform-Doku beschreibt einen neuen Endpunkt, der die Einschreibungen der Organisationsmitglieder in Claude-Academy-Kurse auflistet. Nur für Claude Enterprise, per Admin-API-Key.",
+   "briefing_de": "Neu sind Doku-Seiten zu „Academy“ in der Organization-API (Beta): `GET /v1/organizations/academy/enrollments` listet die Einschreibungen der Mitglieder; jede zeigt den Fortschritt in einem Claude-Academy-Kurs.\n- Zugriff: Admin-API-Key mit dem Scope `read:academy`.\n- Nur für Claude-Enterprise-Organisationen; nicht verfügbar für Claude-Platform-(Console-)Organisationen und nicht für Organisationen mit aktivierter HIPAA-Readiness.\n- Die Liste enthält nur Einschreibungen aktueller Mitglieder, die für die Organisation zählen; eine Einschreibung kann ohne Ankündigung verschwinden, etwa wenn das Mitglied die Organisation verlässt oder seine Academy-Daten löscht.\n- Parameter: `limit` (1 bis 1000, Standard 20), `order` (`asc`/`desc`, Standard `desc`), `order_by` (`created_at`/`updated_at`), `page` und Filter `updated_at[gt|gte|lt|lte]` (RFC 3339; dazu `order_by=updated_at` setzen).",
+   "bereich": "api",
+   "datum": "2026-12-20",
+   "wichtig": false
+  },
   {
    "id": "structured-outputs-doku-sammlung",
    "quelle": "platform-doku",
