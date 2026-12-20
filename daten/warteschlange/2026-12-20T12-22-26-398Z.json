@@ -1,0 +1,14 @@
+{
+ "zeit": "2026-12-20T12:22:26.398Z",
+ "neu": [
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
+   "titel": "Skills from MCP servers are now generally available",
+   "datum": "Sat, 19 Dec 2026 16:09:41 GMT"
+  }
+ ]
+}
