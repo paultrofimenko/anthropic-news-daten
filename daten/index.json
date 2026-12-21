@@ -1,8 +1,161 @@
 {
  "version": 1,
- "erzeugt": "2026-12-20T05:06:38.776Z",
- "anzahl": 272,
+ "erzeugt": "2026-12-21T21:07:56.004Z",
+ "anzahl": 280,
  "beitraege": [
+  {
+   "id": "abschaltungen-opus-5-6-sonnet-5-6",
+   "quelle": "abschaltungen",
+   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "titel_original": "Model deprecations",
+   "titel_de": "Abschaltliste: Opus 5.6 und Sonnet 5.6 aufgenommen, neue Empfehlungen",
+   "kurz_de": "Opus 5.6 und Sonnet 5.6 gelten nicht vor dem 21.12.2027 als abschaltbar. Opus 4.5 (Abschaltung 22.01.2027): empfohlener Nachfolger jetzt Opus 5.6, ersatzweise Opus 5.5.",
+   "briefing_de": "- Neu in der Liste: claude-opus-5-6 und claude-sonnet-5-6, beide aktiv, Abschaltung „nicht vor“ dem 21.12.2027.\n- Opus 4.5 (claude-opus-4-5-20251101, auch claude-opus-4-5): Abschaltung am 22.01.2027 bleibt. Empfohlen ist jetzt Opus 5.6; kann deine Organisation dessen Datenspeicherungs-Anforderung nicht erfüllen, wechsle auf Opus 5.5.\n- Sonnet 4.5 (Abschaltung 30.11.2026): empfohlener Nachfolger ist jetzt Sonnet 5.6 statt Sonnet 5.5.\n- Die übrigen Daten haben sich in dieser Änderung nicht verschoben.",
+   "arbeitsweise_de": "Wer noch Opus 4.5 nutzt, plant den Wechsel vor dem 22.01.2027 und prüft vorab, ob die Organisation die Datenspeicherungs-Anforderung von Opus 5.6 erfüllt. Für andere Plattformen als die Claude API gelten teils andere Daten; die Seite verweist auf eine Übersicht dazu.",
+   "bereich": "modelle",
+   "datum": "2026-12-21",
+   "wichtig": true,
+   "lernkarten": [
+    {
+     "frage_de": "Wann wird Claude Opus 4.5 abgeschaltet, und welchen Nachfolger empfiehlt Anthropic?",
+     "antwort_de": "Am 22.01.2027 (claude-opus-4-5-20251101 und claude-opus-4-5). Empfohlen: Opus 5.6, ersatzweise Opus 5.5, wenn die Datenspeicherungs-Anforderung von Opus 5.6 nicht erfüllbar ist."
+    },
+    {
+     "frage_de": "Bis wann sind claude-opus-5-6 und claude-sonnet-5-6 mindestens verfügbar?",
+     "antwort_de": "Abschaltung nicht vor dem 21.12.2027."
+    }
+   ]
+  },
+  {
+   "id": "alignment-training-berichte",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/research/aligning-claude",
+   "titel_original": "Sharing our current approach to aligning Claude",
+   "titel_de": "Anthropic veröffentlicht zwei Berichte zum Alignment-Training",
+   "kurz_de": "Zwei technische Berichte beschreiben, wie Anthropic Claude ausrichtet (Stand Dezember 2026) und wie es das testet. Die Auswertungen haben laut Anthropic Blindstellen bei seltenen, subtilen Fehlern.",
+   "briefing_de": "- Bericht 1: Überblick über das Alignment-Training in drei Stufen – Pretraining, überwachtes Fine-Tuning, Reinforcement Learning – mit Eingriffen in jeder Stufe.\n- Inoculation Prompting hat Anthropic zurückgefahren, weil es im aktuellen Training wenig brachte.\n- Bericht 2: Alignment-Auswertungen, z. B. ob Claude über seine Arbeit lügt, bei schweren Aufgaben schummelt oder leichtsinnig handelt (etwa wichtige Dateien löscht). Methoden: Nachspielen echter interner Abläufe und ein Modell, das Fehlverhalten provoziert.\n- Bessere Werte in den Auswertungen gingen bisher mit weniger gemeldetem Fehlverhalten im Einsatz einher. Die Methoden erkennen aber offene Fehler besser als subtile oder seltene, und neue Auswertungen werden schwerer, weil Modelle Tests besser erkennen.",
+   "bereich": "forschung",
+   "datum": "2026-12-21",
+   "wichtig": false
+  },
+  {
+   "id": "claude-code-2-1-354",
+   "quelle": "code-changelog",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel_original": "Claude Code 2.1.354",
+   "titel_de": "Claude Code 2.1.354: Opus 5.6 und Sonnet 5.6 als Standard",
+   "kurz_de": "Opus 5.6 und Sonnet 5.6 sind neue Standardmodelle in Claude Code (die meisten Pläne und Anbieter). Effort startet auf medium; Enterprise: erst nach Freigabe durch einen Admin. Dazu Dateiübertragung zu Connectors.",
+   "briefing_de": "Neu in Fassung 2.1.354:\n- Claude Opus 5.6 (claude-opus-5-6, 1M Kontext, 4 $/20 $ je Mio. Token) und Sonnet 5.6 (claude-sonnet-5-6, 1M Kontext, 2 $/10 $) sind Standard auf den meisten Plänen und bei den meisten Anbietern. Gespeicherte Auswahlen von Opus 5.5 und Sonnet 5.5 wechseln auf 5.6; zurück mit /model claude-opus-5-5.\n- Effort startet bei beiden auf medium; ein für 5.5 gespeicherter Effort oder Auto-Compact-Wert wird nicht übernommen (neu setzen mit /effort bzw. /autocompact).\n- Enterprise: Opus 5.6 und Sonnet 5.6 sind zunächst aus, ein Admin kann sie freischalten; bis dahin bleibt der Standard Opus 5.5. Auf Amazon Bedrocks Mantle-Endpunkt (bedrock-mantle) noch nicht verfügbar.\n- Der Standard-Opus verlangt Datenspeicherung, außer die Organisation ist für Zero Data Retention damit bestätigt; für Opus 5.5 ANTHROPIC_DEFAULT_OPUS_MODEL setzen.\n- Neu: lokale Dateien an Connectors senden und von Connectors angebotene Dateien speichern (Terminal, VS Code, Desktop-App; nicht -p; bei Team und Enterprise schaltet ein Owner „File transfers“ ein). Fast Mode für Opus 5.6 auf Google Clouds Agent Platform (Vertex) und Claude Models on Google Cloud (Anthropic managed).\n- Dazu Shift+Hoch/Runter für Effort, sandbox.filesystem.ask und viele Fixes.",
+   "arbeitsweise_de": "Auf Bedrock, Vertex und Foundry wechselt der Standard teils auf 5.6; ohne Kontingent schlagen Anfragen fehl oder hängen. Dann ANTHROPIC_DEFAULT_OPUS_MODEL und ANTHROPIC_DEFAULT_SONNET_MODEL auf ein verfügbares Modell setzen. Auf Microsoft Foundry ist Sonnet 5.6 jetzt Standard (claude-sonnet-5-6 bereitstellen). In den EU-, Japan- und Australien-Regionen von Bedrock bleibt es auf älteren Modellen, solange es dort kein 5.6-Profil gibt.",
+   "bereich": "claude-code",
+   "datum": "2026-12-21",
+   "wichtig": true,
+   "lernkarten": [
+    {
+     "frage_de": "Wie bleibt Claude Code 2.1.354 bei Opus 5.5, obwohl Opus 5.6 Standard wird?",
+     "antwort_de": "ANTHROPIC_DEFAULT_OPUS_MODEL auf Opus 5.5 setzen; gespeicherte Auswahlen lassen sich mit /model claude-opus-5-5 zurückstellen."
+    },
+    {
+     "frage_de": "Mit welchem Effort starten Opus 5.6 und Sonnet 5.6 in Claude Code 2.1.354?",
+     "antwort_de": "Mit medium; ein für 5.5 gespeicherter Effort oder Auto-Compact-Wert wird nicht übernommen (neu mit /effort bzw. /autocompact)."
+    }
+   ]
+  },
+  {
+   "id": "claudes-constitution-v2",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "titel_original": "Updating Claude’s constitution",
+   "titel_de": "Claudes Constitution bekommt eine neue Fassung (v2)",
+   "kurz_de": "Anthropic veröffentlicht Version 2 von Claudes Constitution: deutlich kürzer, mit neuem Abschnitt zur Zusammenarbeit mit anderen KI-Agenten. Alltagsverhalten ändert sich laut Anthropic nicht wesentlich.",
+   "briefing_de": "Anthropic hat am 21.12.2026 Version 2 der Constitution veröffentlicht (v1: Januar 2026), unter CC0 1.0.\n- Inhaltlich und im Ansatz ähnlich wie v1; die Änderungen bedeuten laut Anthropic keine wesentlichen Änderungen am Alltagsverhalten.\n- Deutlich gekürzt; entfernte Passagen bedeuten nicht automatisch eine geänderte Haltung.\n- Neuer Abschnitt zu autonomer Arbeit mit vielen anderen KI-Agenten, auch bei KI-Entwicklung: Kooperation wie unter Kollegen, aber unerlaubtes Verhalten verweigern und einer geeigneten Person melden.\n- Statt vier gerankter Werte (v1) ordnet v2 alles um die Bereiche „Rolle“ und „Charakter“; Sicherheit bleibt oberste Priorität. Der Begriff „Corrigibility“ entfällt.\n- Neuer Abschnitt „Context on Anthropic’s views“ als Kontext, nicht als Vorgabe für Claude.",
+   "bereich": "richtlinien",
+   "datum": "2026-12-21",
+   "wichtig": false
+  },
+  {
+   "id": "fallback-doku-sammlung",
+   "quelle": "platform-doku",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/pricing",
+   "titel_original": "Refusals and fallback pricing",
+   "titel_de": "Neue Doku zu Refusals, Fallback und Fallback-Credit",
+   "kurz_de": "61 neue Doku-Seiten, vor allem zu Ablehnungen und Fallback. Server-seitiger Fallback (Beta) wiederholt abgelehnte Anfragen auf einem anderen Modell; Fallback-Credit verbilligt den Cache beim Retry.",
+   "briefing_de": "Neue Doku-Seiten zu „Refusals and fallback“ (u. a. Preise, Fehlersuche, Beispiele) und „Fallback credit“.\n- Server-seitiger Fallback (Beta, Beta-Header server-side-fallback-2026-07-01): Lehnt ein Sicherheitsklassifizierer ab, wiederholt die API die Anfrage im selben Aufruf auf einem Ausweichmodell. Rate-Limits, Überlast und Serverfehler lösen keinen Fallback aus; nur Messages API.\n- Client-seitiger Fallback (Beta): SDK-Middleware, die die Anfrage nacheinander auf den von dir gelisteten Modellen wiederholt.\n- Preise: Refusals haben keine eigenen Kosten. Abgelehnte Anfragen werden nur in bestimmten Fällen berechnet (z. B. mitten in der Antwort immer; vor jeder Ausgabe bei bio, frontier_llm und reasoning_extraction ja, bei cyber, cryptanalysis und general_harms nein). Ein Retry ist separat zu bezahlen.\n- Fallback-Credit (Beta): Beim Retry werden bereits gecachte Token zum Cache-Lesepreis des Ausweichmodells berechnet statt zum Schreibpreis.",
+   "bereich": "api",
+   "datum": "2026-12-21",
+   "wichtig": false
+  },
+  {
+   "id": "opus-5-6-playbook",
+   "quelle": "claude-dev-rss",
+   "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+   "titel_original": "Getting the most out of Opus 5.6",
+   "titel_de": "Opus 5.6 richtig einsetzen: Tipps aus dem claude.dev-Blog",
+   "kurz_de": "Playbook zu Opus 5.6: ganze Aufgabe samt Prüfweg geben, Zeichnungen und Screenshots direkt zeigen, Nachfolge-Prompt einplanen und die Prüftiefe begrenzen. Dazu API-Hinweise.",
+   "briefing_de": "- Gib die ganze Aufgabe samt Weg, das Ergebnis selbst zu prüfen (Score, fehlender Test, Zielzahl); den Rest offen lassen.\n- Zeig Skizzen, Fotos und Screenshots direkt statt sie zu beschreiben; Opus 5.6 liest sie laut Blog zuverlässiger als Opus 5.5.\n- Plane einen Folge-Prompt mit konkreten Wünschen ein.\n- Opus 5.6 prüft standardmäßig mehr und braucht dadurch oft länger; die Prüftiefe lässt sich vorgeben (z. B. in CLAUDE.md).\n- Wahl: Opus 5.6 bei Zeichnungen, Screenshots, 3D, Maus; Fable 5.2 bleibt die Wahl, um andere Agenten zu führen oder bei tagelanger unbeaufsichtigter Arbeit.\n- Wird eine harmlose Aufgabe durch die neuen Schutzmaßnahmen blockiert, meldet man das mit /feedback.",
+   "arbeitsweise_de": "Für eigene Harnesses: max_tokens für agentisches Programmieren auf 128.000 setzen und streamen; für Compaction mindestens 16.000 Token einplanen (64.000 bei xhigh oder max); frühere Nachrichten, Tools und Systemprompt beim Zurückschicken von Thinking nicht ändern (sonst Fehler 400); stop_reason vor dem Parsen strukturierter Ausgaben prüfen. Das gilt für Opus 5.6; der Hinweis zum Research-Systemprompt ist ausdrücklich nicht für Coding-Agenten gedacht.",
+   "bereich": "entwickler",
+   "datum": "2026-12-21",
+   "wichtig": false
+  },
+  {
+   "id": "opus-5-6-sonnet-5-6",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "titel_original": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "titel_de": "Opus 5.6 und Sonnet 5.6 sind da",
+   "kurz_de": "Zwei neue Modelle: Opus 5.6 (4 $/20 $ je Mio. Token) und Sonnet 5.6 (2 $/10 $), gleiche Preise wie die Vorgänger. Besser bei Programmieren, Bildverständnis und räumlichem Denken; neue Schutzmaßnahmen.",
+   "briefing_de": "Claude Opus 5.6 und Sonnet 5.6 sind seit dem 21.12.2026 auf allen Plattformen verfügbar (u. a. Amazon Web Services, Google Cloud, Microsoft Foundry).\n- Modell-IDs: claude-opus-5-6 und claude-sonnet-5-6. Preise je Mio. Token: Opus 5.6 4 $ Eingabe / 20 $ Ausgabe, Sonnet 5.6 2 $ / 10 $ – wie bei den Vorgängern.\n- Opus 5.6 ist laut Anthropic besser bei Sehen und räumlichem Denken (Simulationen, Visualisierungen, Front-End, dichte Diagramme, 3D-Modelle) und prüft seine Arbeit gründlicher. Sonnet 5.6 gilt als zuverlässiger bei Massenarbeit; es ist neues Standardmodell im Free-Tarif auf claude.ai.\n- Bei mittlerem Effort erreicht Opus 5.6 in FrontierCode 2.0 56 % (Opus 5.5: 31 %), Sonnet 5.6 47 % (Sonnet 5.5: 15 %) – Sonnet 5.6 aber zu höheren Kosten ($0,59 statt $0,37 je Durchlauf). In Claude Code kostet Sonnet 5.6 bei Standard-Effort etwa 10 % mehr als Sonnet 5.5.\n- Neue Schutzmaßnahmen für Biologie, Cybersicherheit, einen schmalen Teil der KI-Forschung (LLM-Pretraining) und Kryptografie; meist werden Anfragen an ein früheres Modell umgeleitet. Anthropic nennt sie derzeit bewusst konservativ.\n- Opus 5.6 gibt es mit Zero Data Retention (ZDR) für Enterprise-Kunden; für Self-Serve-Kunden der Claude Platform mit Datenspeicherung (30 Tage).\n- Fast Mode für Opus 5.6: auf Google Cloud verfügbar, auf der Claude Platform „bald“; bis zu 2,5-fache Geschwindigkeit, 8 $ / 40 $ je Mio. Token.\n- Bis 3. Januar (16 Uhr PT) bis zu doppelte Nutzungslimits auf berechtigten Pro-, Max-, Ultra-, Team- und Seat-basierten Enterprise-Plänen.",
+   "arbeitsweise_de": "Bei beiden Modellen ist Thinking immer an; Anfragen, die es abschalten, liefern einen Fehler. Wer Sonnet 5.5 ohne Thinking nutzt, setzt laut Anthropic Effort auf Low und erhöht max_tokens. Die Einschränkungen und Umstiegshinweise für API-Code stehen im Beitrag zu den Release Notes.",
+   "bereich": "modelle",
+   "datum": "2026-12-21",
+   "wichtig": true,
+   "ereignis": {
+    "art": "neu",
+    "titel": "Opus 5.6 und Sonnet 5.6 erscheinen"
+   },
+   "lernkarten": [
+    {
+     "frage_de": "Welche Modell-IDs und Preise haben Claude Opus 5.6 und Sonnet 5.6?",
+     "antwort_de": "claude-opus-5-6: 4 $ Eingabe / 20 $ Ausgabe je Mio. Token. claude-sonnet-5-6: 2 $ / 10 $ je Mio. Token. Gleiche Preise wie bei den Vorgängern."
+    },
+    {
+     "frage_de": "Wie geht Claude Opus 5.6 mit Thinking um, und was passiert, wenn eine Anfrage es abschaltet?",
+     "antwort_de": "Thinking ist bei Opus 5.6 und Sonnet 5.6 immer an; Anfragen, die es abschalten, liefern einen Fehler."
+    },
+    {
+     "frage_de": "Was kostet der Fast Mode bei Claude Opus 5.6, und wo ist er verfügbar?",
+     "antwort_de": "Bis zu 2,5-fache Geschwindigkeit für 8 $ Eingabe / 40 $ Ausgabe je Mio. Token. Verfügbar auf Google Cloud, auf der Claude Platform „bald“."
+    }
+   ]
+  },
+  {
+   "id": "opus-5-6-sonnet-5-6-api-umstieg",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel_original": "Claude Platform Release Notes – December 21, 2026",
+   "titel_de": "API: Opus 5.6 und Sonnet 5.6 – was beim Umstieg bricht",
+   "kurz_de": "Opus 5.6 braucht 30 Tage Datenspeicherung (außer ZDR-berechtigt). Code kann brechen, wenn er Systemprompt, Tools oder frühere Nachrichten ändert; neuer Stop-Grund schema_enforcement_failed.",
+   "briefing_de": "Release Notes vom 21.12.2026:\n- Claude Opus 5.6 (claude-opus-5-6, 4 $/20 $ je Mio. Token) und Claude Sonnet 5.6 (claude-sonnet-5-6, 2 $/10 $) sind auf der Claude API, Amazon Bedrock (bedrock-runtime), Claude Platform on AWS, Claude Models on Google Cloud (Anthropic und Google managed) und Claude in Microsoft Foundry verfügbar.\n- Opus 5.6 verlangt 30 Tage Datenspeicherung, außer deine Organisation darf es mit Zero Data Retention (ZDR) nutzen.\n- Code für Opus 5.5 kann auf Opus 5.6 brechen, z. B. wenn er Systemprompt, Tools oder frühere Nachrichten eines Gesprächs ändert. Thinking-Zusammenfassungen kommen erst nach dem Ende des Denkens – wer sie live zeigt, braucht eine andere Fortschrittsanzeige.\n- Sonnet 5.6: Thinking ist immer an, Standard-Effort ist medium. Code für Sonnet 5.5 kann brechen, z. B. wenn er Thinking abschaltet oder Systemprompt, Tools oder frühere Nachrichten ändert.\n- Bei Modellen nach Claude 5.5 kann eine Antwort mit strukturierten Ausgaben oder strikten Tool-Aufrufen mit dem neuen Stop-Grund schema_enforcement_failed enden – die Ausgabe passte nie zum Schema.\n- Fast Mode für Opus 5.6 auf Claude Models on Google Cloud (Anthropic managed und Google managed) mit speed: \"fast\"; bei Google managed legt Google Cloud die Preise fest.\n- Thinking-Titel in Beta für Claude 4 und neuere Modelle: thinking.display auf \"titles\" setzen, bei einer Streaming-Anfrage mit dem Beta-Header thinking-display-titles-2026-12-01.\n- Admin API: Claude-Enterprise-Organisationen können Claude-Academy-Kurse und Abschlüsse ihrer Mitglieder lesen (Enterprise-Admin-API-Schlüssel mit Scope read:academy); nicht für Organisationen mit aktivierter HIPAA-Bereitschaft.",
+   "arbeitsweise_de": "Vor dem Wechsel die Migrations-Checkliste des jeweiligen Modells durcharbeiten, den Stop-Grund schema_enforcement_failed behandeln und das SDK aktualisieren. Wer sich auf Sonnet 5.5 mit Standard-Effort high verlässt, testet mehrere Effort-Stufen und setzt eine explizit.",
+   "bereich": "api",
+   "datum": "2026-12-21",
+   "wichtig": true,
+   "lernkarten": [
+    {
+     "frage_de": "Welcher neue Stop-Grund kann bei Claude-Modellen nach 5.5 mit strukturierten Ausgaben auftreten?",
+     "antwort_de": "schema_enforcement_failed – die Ausgabe passte nie zum Schema. Vor dem Modellwechsel im Code behandeln und das SDK aktualisieren."
+    },
+    {
+     "frage_de": "Welche Datenspeicherung verlangt Claude Opus 5.6, und wer ist ausgenommen?",
+     "antwort_de": "30 Tage Datenspeicherung, außer die Organisation ist für Zero Data Retention (ZDR) mit diesem Modell berechtigt."
+    },
+    {
+     "frage_de": "Was ist bei Claude Sonnet 5.6 der Standard-Effort, und was gilt für Thinking?",
+     "antwort_de": "Standard-Effort ist medium (Sonnet 5.5: high); Thinking ist immer an."
+    }
+   ]
+  },
   {
    "id": "academy-enrollments-api-doku",
    "quelle": "platform-doku",
@@ -4026,6 +4179,13 @@
    "url": "https://www.anthropic.com/conjectures"
   },
   {
+   "datum": "2026-12-21",
+   "art": "neu",
+   "titel": "Opus 5.6 und Sonnet 5.6 erscheinen",
+   "beitrag": "opus-5-6-sonnet-5-6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
    "datum": "2027-01-22",
    "art": "ende",
    "titel": "Abschaltung von Opus 4.5",
@@ -4042,7 +4202,7 @@
    "titel_de": "Modelle",
    "kurz_de": "Fable, Opus, Sonnet, Haiku – was sie können, was sie kosten, wann sie abgeschaltet werden.",
    "einleitung_de": "Claude gibt es in vier aktuellen Modellen, vom schnellen, günstigen Haiku bis zum besonders starken Fable. Abgerechnet wird nach Token – Wortstücken, aus denen ein Modell Text zusammensetzt. Oft hilft die Einstellung „Effort“ mehr als ein anderes Modell.",
-   "stand": "2026-12-19",
+   "stand": "2026-12-21",
    "grafik": {
     "art": "balken",
     "titel_de": "Preis je Million Token",
@@ -4061,14 +4221,14 @@
       ]
      },
      {
-      "name": "Opus 5.5",
+      "name": "Opus 5.6",
       "werte": [
        4,
        20
       ]
      },
      {
-      "name": "Sonnet 5.5",
+      "name": "Sonnet 5.6",
       "werte": [
        2,
        10
@@ -4087,11 +4247,11 @@
    "abschnitte": [
     {
      "titel_de": "Die vier aktuellen Modelle",
-     "text_de": "Alle vier verstehen Text und Bilder, schreiben Text, beherrschen viele Sprachen und können Werkzeuge benutzen. Für die meisten Aufgaben empfiehlt Anthropic, mit Opus 5.5 anzufangen.",
+     "text_de": "Alle vier verstehen Text und Bilder, schreiben Text, beherrschen viele Sprachen und können Werkzeuge benutzen. Für die meisten Aufgaben empfiehlt Anthropic, mit Opus 5.6 anzufangen.",
      "punkte_de": [
       "Fable 5.2 – für anspruchsvolles Denken und lange Agenten-Arbeit (eine KI erledigt selbstständig viele Schritte nacheinander). Mittleres Tempo.",
-      "Opus 5.5 – für lange Programmier- und Wissensarbeit. Mittleres Tempo.",
-      "Sonnet 5.5 – die beste Mischung aus Tempo und Intelligenz, halb so teuer wie Opus 5.5. Schnell.",
+      "Opus 5.6 – für lange Programmier- und Wissensarbeit. Mittleres Tempo. Braucht Datenspeicherung; wer Zero Data Retention nutzt, prüft vorher die Anforderungen.",
+      "Sonnet 5.6 – die beste Mischung aus Tempo und Intelligenz, halb so teuer wie Opus 5.6. Schnell.",
       "Haiku 5.5 – für viele, zeitkritische Aufgaben wie Einordnen, Herausziehen und Weiterleiten von Daten. Das schnellste und das günstigste Modell.",
       {
        "text_de": "Fable 5.2 ist das stärkste Modell, das allen Kunden offensteht. Mythos 5.2 kann dasselbe, ist aber nur für Organisationen freigegeben, die Anthropic über eigene Prüfprogramme bestätigt hat, etwa das „Cyber Verification Program“.",
@@ -4100,11 +4260,12 @@
      ],
      "quelle": "https://platform.claude.com/docs/en/models/overview",
      "geaendert": {
-      "am": "2026-11-10",
+      "am": "2026-12-21",
       "durch": [
-       "fable-mythos-5-2",
-       "fable-mythos-5-2-abschaltung",
-       "fable-5-2-api-aenderungen"
+       "opus-5-6-sonnet-5-6",
+       "opus-5-6-sonnet-5-6-api-umstieg",
+       "abschaltungen-opus-5-6-sonnet-5-6",
+       "claude-code-2-1-354"
       ]
      }
     },
@@ -4113,23 +4274,25 @@
      "text_de": "Das Kontextfenster ist das, was ein Modell auf einmal im Blick hat – Gespräch, Dateien, Ergebnisse. Alle vier aktuellen Modelle fassen 1 Million Token, das sind grob 555.000 Wörter.",
      "punkte_de": [
       "Längste Antwort: 128.000 Token bei allen vier.",
-      "Verlässliches Wissen: bis Juni 2026 bei allen vier.",
+      "Verlässliches Wissen: bis Oktober 2026 bei Opus 5.6 und Sonnet 5.6, bis Juni 2026 bei Fable 5.2 und Haiku 5.5.",
       "Seit Opus 4.7 zerlegen die Modelle Text feiner: In 1 Million Token passen jetzt grob 555.000 Wörter, bei älteren Modellen etwa 750.000 – das zählt beim Preisvergleich."
      ],
      "quelle": "https://platform.claude.com/docs/en/models/overview",
      "geaendert": {
-      "am": "2026-10-16",
+      "am": "2026-12-21",
       "durch": [
-       "haiku-5-5",
-       "sonnet-5-5-cache-lesepreis"
+       "opus-5-6-sonnet-5-6",
+       "opus-5-6-sonnet-5-6-api-umstieg",
+       "abschaltungen-opus-5-6-sonnet-5-6",
+       "claude-code-2-1-354"
       ]
      }
     },
     {
      "titel_de": "Denken und Effort",
-     "text_de": "„Adaptives Denken“ heißt: Das Modell entscheidet selbst, wie viel es vor der Antwort nachdenkt. Bei Fable 5.2 und Opus 5.5 ist es immer an. Wie viel Mühe es sich gibt, steuert der Effort-Wert.",
+     "text_de": "„Adaptives Denken“ heißt: Das Modell entscheidet selbst, wie viel es vor der Antwort nachdenkt. Bei Fable 5.2, Opus 5.6 und Sonnet 5.6 ist es immer an. Wie viel Mühe es sich gibt, steuert der Effort-Wert.",
      "punkte_de": [
-      "Voreinstellung über die API (die Schnittstelle für Programme): Opus 5.5 und Haiku 5.5 „medium“, Fable 5.2 und Sonnet 5.5 „high“.",
+      "Voreinstellung über die API (die Schnittstelle für Programme): Opus 5.6, Sonnet 5.6 und Haiku 5.5 „medium“, Fable 5.2 „high“.",
       "Das ältere „Extended Thinking“ mit festem Denkbudget nehmen die aktuellen Modelle nicht mehr an.",
       {
        "text_de": "Anthropic rät: Den Effort anzupassen ist oft der bessere Hebel, als das Modell zu wechseln.",
@@ -4138,17 +4301,18 @@
      ],
      "quelle": "https://platform.claude.com/docs/en/models/overview",
      "geaendert": {
-      "am": "2026-11-10",
+      "am": "2026-12-21",
       "durch": [
-       "fable-mythos-5-2",
-       "fable-mythos-5-2-abschaltung",
-       "fable-5-2-api-aenderungen"
+       "opus-5-6-sonnet-5-6",
+       "opus-5-6-sonnet-5-6-api-umstieg",
+       "abschaltungen-opus-5-6-sonnet-5-6",
+       "claude-code-2-1-354"
       ]
      }
     },
     {
      "titel_de": "So wählst du das Modell",
-     "text_de": "Anthropic beschreibt zwei Wege. Entweder klein anfangen: mit Haiku 5.5 bauen, gründlich testen und nur dort aufsteigen, wo es nicht reicht. Oder stark anfangen: mit Opus 5.5 bauen und später Effort senken oder auf ein günstigeres Modell gehen. Reicht Opus 5.5 selbst auf „xhigh“ oder „max“ nicht, ist Fable 5.2 der nächste Schritt.",
+     "text_de": "Anthropic beschreibt zwei Wege. Entweder klein anfangen: mit Haiku 5.5 bauen, gründlich testen und nur dort aufsteigen, wo es nicht reicht. Oder stark anfangen: mit Opus 5.6 bauen und später Effort senken oder auf ein günstigeres Modell gehen. Reicht Opus 5.6 selbst auf „xhigh“ oder „max“ nicht, ist Fable 5.2 der nächste Schritt.",
      "punkte_de": [
       {
        "text_de": "Älteres Modell: Haiku 4.5 kann schon ab dem 15.10.2026 abgeschaltet werden, so steht es in der Liste. Anthropic benachrichtigt Kunden, die ein Modell nutzen, aber mindestens 60 Tage vorher – bisher ist nichts angekündigt.",
@@ -4156,18 +4320,19 @@
       },
       "Wer von Haiku 4.5 wechselt: Anthropic beschreibt auf einer eigenen Seite „What's new in Claude Haiku 5.5“ Änderungen, die bestehenden Code brechen – vorher lesen.",
       "Höchste Leistung, Agenten über Stunden, Recherche bis zum fertigen Dokument → Fable 5.2",
-      "Komplexes Programmieren, große Umbauten, viel Bildverarbeitung, Computersteuerung → Opus 5.5",
-      "Alltägliches Programmieren, Datenanalyse, Texte → Sonnet 5.5",
+      "Komplexes Programmieren, große Umbauten, viel Bildverarbeitung, Computersteuerung → Opus 5.6",
+      "Alltägliches Programmieren, Datenanalyse, Texte → Sonnet 5.6",
       "Niedrigste Wartezeit und Kosten, Hilfsaufgaben für Agenten → Haiku 5.5",
       "Kombinieren spart: Ein günstiges Modell arbeitet, ein starkes entscheidet die schweren Fragen."
      ],
      "quelle": "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model",
      "geaendert": {
-      "am": "2026-11-10",
+      "am": "2026-12-21",
       "durch": [
-       "fable-mythos-5-2",
-       "fable-mythos-5-2-abschaltung",
-       "fable-5-2-api-aenderungen"
+       "opus-5-6-sonnet-5-6",
+       "opus-5-6-sonnet-5-6-api-umstieg",
+       "abschaltungen-opus-5-6-sonnet-5-6",
+       "claude-code-2-1-354"
       ]
      }
     },
@@ -4175,19 +4340,20 @@
      "titel_de": "Günstiger rechnen: Stapel und Zwischenspeicher",
      "text_de": "Neben dem Grundpreis gibt es zwei große Rabatte. Anfragen über die Batch-Schnittstelle (Stapel, Antwort kommt später) kosten die Hälfte – 50 % weniger für Eingabe und Ausgabe. Wiederholte Anfangsteile einer Anfrage lassen sich zwischenspeichern; ein Treffer im Zwischenspeicher kostet nur einen Bruchteil des Eingabepreises.",
      "punkte_de": [
-      "Zwischenspeicher-Treffer: normal 10 % des Eingabepreises, bei Opus 5.5 und Sonnet 5.5 nur 5 % (0,20 $ bzw. 0,10 $ je Million Token), bei Fable 5.2 nur 2,5 % (0,20 $).",
+      "Zwischenspeicher-Treffer: normal 10 % des Eingabepreises, bei Opus 5.6, Opus 5.5, Sonnet 5.6 und Sonnet 5.5 nur 5 % (0,20 $ bzw. 0,10 $ je Million Token), bei Fable 5.2 nur 2,5 % (0,20 $).",
       "Das volle Kontextfenster von 1 Million Token kostet ab Generation 4.6 keinen Aufschlag – eine sehr lange Anfrage kostet je Token so viel wie eine kurze. Ausnahme ist Haiku 5.5.",
       "Haiku 5.5 rechnet nach Länge der Anfrage: bis 100.000 Token Eingabe 0,10 $ Eingabe und 0,50 $ Ausgabe je Million Token, darüber 0,50 $ und 2,50 $.",
-      "Opus 5.5 im schnellen Modus: 8 $ Eingabe und 40 $ Ausgabe je Million Token. Bei Opus 5.5 ist er keine Vorschau mehr, bei Opus 5 und Opus 4.8 schon.",
+      "Opus 5.6 und Opus 5.5 im schnellen Modus: 8 $ Eingabe und 40 $ Ausgabe je Million Token. Bei Opus 5.6 gilt der Preis auf Claude Models on Google Cloud (Anthropic managed). Bei Opus 5.5 ist er keine Vorschau mehr, bei Opus 5 und Opus 4.8 schon.",
       "Fable 5.2 im schnellen Modus: 16 $ Eingabe und 80 $ Ausgabe je Million Token."
      ],
      "quelle": "https://platform.claude.com/docs/en/about-claude/pricing",
      "geaendert": {
-      "am": "2026-11-10",
+      "am": "2026-12-21",
       "durch": [
-       "fable-mythos-5-2",
-       "fable-mythos-5-2-abschaltung",
-       "fable-5-2-api-aenderungen"
+       "opus-5-6-sonnet-5-6",
+       "opus-5-6-sonnet-5-6-api-umstieg",
+       "abschaltungen-opus-5-6-sonnet-5-6",
+       "claude-code-2-1-354"
       ]
      }
     },
@@ -4195,13 +4361,13 @@
      "titel_de": "Abschaltungen",
      "text_de": "Jedes Modell wird irgendwann abgeschaltet. Anthropic nennt für aktive Modelle ein frühestes Datum („nicht vor“) und kündigt die echte Abschaltung vorher an, mit Empfehlung für den Nachfolger.",
      "punkte_de": [
-      "Sonnet 4.5 ist seit 30.11.2026 abgeschaltet (abgekündigt am 30.09.2026): Anfragen an claude-sonnet-4-5-20250929 und claude-sonnet-4-5 liefern auf der Claude API einen Fehler – Nachfolger: Sonnet 5.5. Auf Amazon Bedrock (bedrock-runtime) ist es noch als veraltetes Modell verfügbar.",
-      "Opus 4.5 ist seit 23.11.2026 abgekündigt und wird am 22.01.2027 abgeschaltet – Nachfolger: Opus 5.5. Das gilt auch für die ID ohne Datum, claude-opus-4-5.",
+      "Sonnet 4.5 ist seit 30.11.2026 abgeschaltet (abgekündigt am 30.09.2026): Anfragen an claude-sonnet-4-5-20250929 und claude-sonnet-4-5 liefern auf der Claude API einen Fehler – Nachfolger: Sonnet 5.6. Auf Amazon Bedrock (bedrock-runtime) ist es noch als veraltetes Modell verfügbar.",
+      "Opus 4.5 ist seit 23.11.2026 abgekündigt und wird am 22.01.2027 abgeschaltet – empfohlen wird Opus 5.6; kann deine Organisation dessen Datenspeicherungs-Anforderung nicht erfüllen, Opus 5.5. Das gilt auch für die ID ohne Datum, claude-opus-4-5.",
       "Claude Code nutzt die Claude API, auch mit Claude-Plan – die Daten dieser Seite gelten dann; bei anderer Plattform oder Gateway gelten deren Daten. Nach der Abschaltung zeigt Claude Code einen Fehler, außer eine Fallback-Modellkette ist gesetzt.",
       "Haiku 4.5: nicht vor dem 15.10.2026.",
-      "Fable 5.2 nicht vor dem 09.11.2027, Fable 5.1 nicht vor dem 01.09.2027, Opus 5.5 nicht vor dem 22.09.2027, Sonnet 5.5 nicht vor dem 28.09.2027, Haiku 5.5 nicht vor dem 07.10.2027.",
+      "Fable 5.2 nicht vor dem 09.11.2027, Fable 5.1 nicht vor dem 01.09.2027, Opus 5.6 und Sonnet 5.6 nicht vor dem 21.12.2027, Opus 5.5 nicht vor dem 22.09.2027, Sonnet 5.5 nicht vor dem 28.09.2027, Haiku 5.5 nicht vor dem 07.10.2027.",
       {
-       "text_de": "Ältere Modelle wie Fable 5.1, Fable 5, Opus 5, Opus 4.8, Sonnet 5 und Haiku 4.5 sind weiter verfügbar.",
+       "text_de": "Ältere Modelle wie Opus 5.5, Sonnet 5.5, Fable 5.1, Fable 5, Opus 5, Opus 4.8, Sonnet 5 und Haiku 4.5 sind weiter verfügbar.",
        "quelle": "https://platform.claude.com/docs/en/models/overview"
       },
       {
@@ -4211,23 +4377,30 @@
      ],
      "quelle": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
      "geaendert": {
-      "am": "2026-12-01",
+      "am": "2026-12-21",
       "durch": [
-       "sonnet-4-5-abgeschaltet",
-       "fast-mode-opus-4-8-entfernt"
+       "opus-5-6-sonnet-5-6",
+       "opus-5-6-sonnet-5-6-api-umstieg",
+       "abschaltungen-opus-5-6-sonnet-5-6",
+       "claude-code-2-1-354"
       ]
      }
     }
    ],
    "gesehen": [
-    "claude-code-2-1-353"
+    "claude-code-2-1-353",
+    "opus-5-6-sonnet-5-6",
+    "opus-5-6-sonnet-5-6-api-umstieg",
+    "abschaltungen-opus-5-6-sonnet-5-6",
+    "claude-code-2-1-354"
    ],
    "grafik_geaendert": {
-    "am": "2026-11-10",
+    "am": "2026-12-21",
     "durch": [
-     "fable-mythos-5-2",
-     "fable-mythos-5-2-abschaltung",
-     "fable-5-2-api-aenderungen"
+     "opus-5-6-sonnet-5-6",
+     "opus-5-6-sonnet-5-6-api-umstieg",
+     "abschaltungen-opus-5-6-sonnet-5-6",
+     "claude-code-2-1-354"
     ]
    }
   },
@@ -4236,7 +4409,7 @@
    "titel_de": "Claude Code",
    "kurz_de": "Das Werkzeug, mit dem Claude selbst programmiert – und wie man gut damit arbeitet.",
    "einleitung_de": "Mit Claude Code programmiert Claude selbst: Es liest den Code eines Projekts, ändert Dateien und führt Befehle aus. Du beschreibst, was du willst – Claude erkundet, plant und baut, während du zusiehst oder umlenkst.",
-   "stand": "2026-12-19",
+   "stand": "2026-12-21",
    "grafik": {
     "art": "schritte",
     "titel_de": "Der empfohlene Ablauf",
@@ -4269,9 +4442,19 @@
       "Regelmäßig von selbst laufen lassen: Routines in der Cloud oder geplante Aufgaben in der Desktop-App",
       "Pull Requests prüfen lassen: GitHub Actions und Code Review",
       "Laufende Web-Apps untersuchen: Claude in Chrome",
-      "Eigene Agenten bauen: Agent SDK"
+      "Eigene Agenten bauen: Agent SDK",
+      {
+       "text_de": "Standardmodelle (seit Fassung 2.1.354): Auf den meisten Plänen und bei den meisten Anbietern sind Opus 5.6 und Sonnet 5.6 Standard, mit Effort „medium“. Auf Enterprise-Plänen sind sie zunächst aus, bis ein Admin sie freischaltet; bis dahin bleibt Opus 5.5 Standard.",
+       "quelle": "https://code.claude.com/docs/en/changelog"
+      }
      ],
-     "quelle": "https://code.claude.com/docs/en/overview"
+     "quelle": "https://code.claude.com/docs/en/overview",
+     "geaendert": {
+      "am": "2026-12-21",
+      "durch": [
+       "claude-code-2-1-354"
+      ]
+     }
     },
     {
      "titel_de": "Das Wichtigste: der Kontext ist knapp",
@@ -4336,7 +4519,8 @@
     }
    ],
    "gesehen": [
-    "claude-code-2-1-353"
+    "claude-code-2-1-353",
+    "claude-code-2-1-354"
    ]
   },
   {
@@ -4440,7 +4624,7 @@
    "titel_de": "API und Plattform",
    "kurz_de": "Wie Programme Claude einbauen: Schnittstellen, Werkzeuge, Grenzen.",
    "einleitung_de": "Über die Claude-API (eine Schnittstelle, über die Programme mit Claude sprechen) bauen Entwickler Claude in eigene Anwendungen ein. Dafür gibt es zwei Wege: die Messages-API für volle Kontrolle und Claude Managed Agents für lange Aufgaben, die Anthropic betreibt.",
-   "stand": "2026-12-15",
+   "stand": "2026-12-21",
    "grafik": {
     "art": "schritte",
     "titel_de": "Der Weg für neue Entwickler",
@@ -4507,13 +4691,17 @@
       {
        "text_de": "Terraform-Provider 0.2.0 (15.12.2026): Einstellungen, die Strings waren (z. B. effort = \"high\"), sind jetzt Objekte (effort = { high = {} }). Bis zur Anpassung bricht terraform plan ab; ein nicht angepasster Vergleich mit einem String gibt keinen Fehler und kann Ressourcen zerstören – den ersten Plan vor dem Apply lesen",
        "quelle": "https://platform.claude.com/docs/en/release-notes/overview"
+      },
+      {
+       "text_de": "Claude Opus 5.6 und Sonnet 5.6 (seit 21.12.2026): Opus 5.6 verlangt 30 Tage Datenspeicherung, außer die Organisation ist für Zero Data Retention berechtigt. Code für die 5.5-Modelle kann brechen, wenn er Systemprompt, Tools oder frühere Nachrichten ändert (bei Sonnet 5.6 auch, wenn er Thinking abschaltet). Bei Modellen nach 5.5 kann eine Antwort mit strukturierter Ausgabe oder strikten Tool-Aufrufen mit dem Stop-Grund schema_enforcement_failed enden.",
+       "quelle": "https://platform.claude.com/docs/en/release-notes/overview"
       }
      ],
      "quelle": "https://platform.claude.com/docs/en/api/overview",
      "geaendert": {
-      "am": "2026-12-16",
+      "am": "2026-12-21",
       "durch": [
-       "platform-release-notes-2026-12-15"
+       "opus-5-6-sonnet-5-6-api-umstieg"
       ]
      }
     },
@@ -4602,9 +4790,8 @@
     }
    ],
    "gesehen": [
-    "platform-release-notes-2026-12-09",
-    "managed-agents-limited-sandbox-api-calls",
-    "platform-release-notes-2026-12-15"
+    "platform-release-notes-2026-12-15",
+    "opus-5-6-sonnet-5-6-api-umstieg"
    ]
   },
   {
