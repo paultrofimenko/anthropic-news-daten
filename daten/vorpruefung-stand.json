@@ -4005,5 +4005,11 @@
    "claude.com/changelog/workload-authorization-grant-beta",
    "claude.com/changelog/your-library"
   ]
+ },
+ "_stoerungen": {
+  "claude-changelog": {
+   "anzahl": 1,
+   "deckel": false
+  }
  }
 }
