@@ -1,0 +1,13 @@
+{
+  "id": "opus-5-6-playbook",
+  "quelle": "claude-dev-rss",
+  "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+  "titel_original": "Getting the most out of Opus 5.6",
+  "titel_de": "Opus 5.6 richtig einsetzen: Tipps aus dem claude.dev-Blog",
+  "kurz_de": "Playbook zu Opus 5.6: ganze Aufgabe samt Prüfweg geben, Zeichnungen und Screenshots direkt zeigen, Nachfolge-Prompt einplanen und die Prüftiefe begrenzen. Dazu API-Hinweise.",
+  "briefing_de": "- Gib die ganze Aufgabe samt Weg, das Ergebnis selbst zu prüfen (Score, fehlender Test, Zielzahl); den Rest offen lassen.\n- Zeig Skizzen, Fotos und Screenshots direkt statt sie zu beschreiben; Opus 5.6 liest sie laut Blog zuverlässiger als Opus 5.5.\n- Plane einen Folge-Prompt mit konkreten Wünschen ein.\n- Opus 5.6 prüft standardmäßig mehr und braucht dadurch oft länger; die Prüftiefe lässt sich vorgeben (z. B. in CLAUDE.md).\n- Wahl: Opus 5.6 bei Zeichnungen, Screenshots, 3D, Maus; Fable 5.2 bleibt die Wahl, um andere Agenten zu führen oder bei tagelanger unbeaufsichtigter Arbeit.\n- Wird eine harmlose Aufgabe durch die neuen Schutzmaßnahmen blockiert, meldet man das mit /feedback.",
+  "arbeitsweise_de": "Für eigene Harnesses: max_tokens für agentisches Programmieren auf 128.000 setzen und streamen; für Compaction mindestens 16.000 Token einplanen (64.000 bei xhigh oder max); frühere Nachrichten, Tools und Systemprompt beim Zurückschicken von Thinking nicht ändern (sonst Fehler 400); stop_reason vor dem Parsen strukturierter Ausgaben prüfen. Das gilt für Opus 5.6; der Hinweis zum Research-Systemprompt ist ausdrücklich nicht für Coding-Agenten gedacht.",
+  "bereich": "entwickler",
+  "datum": "2026-12-21",
+  "wichtig": false
+}

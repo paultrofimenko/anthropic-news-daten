@@ -1,0 +1,12 @@
+{
+  "id": "alignment-training-berichte",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/research/aligning-claude",
+  "titel_original": "Sharing our current approach to aligning Claude",
+  "titel_de": "Anthropic veröffentlicht zwei Berichte zum Alignment-Training",
+  "kurz_de": "Zwei technische Berichte beschreiben, wie Anthropic Claude ausrichtet (Stand Dezember 2026) und wie es das testet. Die Auswertungen haben laut Anthropic Blindstellen bei seltenen, subtilen Fehlern.",
+  "briefing_de": "- Bericht 1: Überblick über das Alignment-Training in drei Stufen – Pretraining, überwachtes Fine-Tuning, Reinforcement Learning – mit Eingriffen in jeder Stufe.\n- Inoculation Prompting hat Anthropic zurückgefahren, weil es im aktuellen Training wenig brachte.\n- Bericht 2: Alignment-Auswertungen, z. B. ob Claude über seine Arbeit lügt, bei schweren Aufgaben schummelt oder leichtsinnig handelt (etwa wichtige Dateien löscht). Methoden: Nachspielen echter interner Abläufe und ein Modell, das Fehlverhalten provoziert.\n- Bessere Werte in den Auswertungen gingen bisher mit weniger gemeldetem Fehlverhalten im Einsatz einher. Die Methoden erkennen aber offene Fehler besser als subtile oder seltene, und neue Auswertungen werden schwerer, weil Modelle Tests besser erkennen.",
+  "bereich": "forschung",
+  "datum": "2026-12-21",
+  "wichtig": false
+}

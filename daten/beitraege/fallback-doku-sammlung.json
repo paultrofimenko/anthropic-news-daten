@@ -1,0 +1,12 @@
+{
+  "id": "fallback-doku-sammlung",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/pricing",
+  "titel_original": "Refusals and fallback pricing",
+  "titel_de": "Neue Doku zu Refusals, Fallback und Fallback-Credit",
+  "kurz_de": "61 neue Doku-Seiten, vor allem zu Ablehnungen und Fallback. Server-seitiger Fallback (Beta) wiederholt abgelehnte Anfragen auf einem anderen Modell; Fallback-Credit verbilligt den Cache beim Retry.",
+  "briefing_de": "Neue Doku-Seiten zu „Refusals and fallback“ (u. a. Preise, Fehlersuche, Beispiele) und „Fallback credit“.\n- Server-seitiger Fallback (Beta, Beta-Header server-side-fallback-2026-07-01): Lehnt ein Sicherheitsklassifizierer ab, wiederholt die API die Anfrage im selben Aufruf auf einem Ausweichmodell. Rate-Limits, Überlast und Serverfehler lösen keinen Fallback aus; nur Messages API.\n- Client-seitiger Fallback (Beta): SDK-Middleware, die die Anfrage nacheinander auf den von dir gelisteten Modellen wiederholt.\n- Preise: Refusals haben keine eigenen Kosten. Abgelehnte Anfragen werden nur in bestimmten Fällen berechnet (z. B. mitten in der Antwort immer; vor jeder Ausgabe bei bio, frontier_llm und reasoning_extraction ja, bei cyber, cryptanalysis und general_harms nein). Ein Retry ist separat zu bezahlen.\n- Fallback-Credit (Beta): Beim Retry werden bereits gecachte Token zum Cache-Lesepreis des Ausweichmodells berechnet statt zum Schreibpreis.",
+  "bereich": "api",
+  "datum": "2026-12-21",
+  "wichtig": false
+}

@@ -3,7 +3,7 @@
   "titel_de": "Claude Code",
   "kurz_de": "Das Werkzeug, mit dem Claude selbst programmiert – und wie man gut damit arbeitet.",
   "einleitung_de": "Mit Claude Code programmiert Claude selbst: Es liest den Code eines Projekts, ändert Dateien und führt Befehle aus. Du beschreibst, was du willst – Claude erkundet, plant und baut, während du zusiehst oder umlenkst.",
-  "stand": "2026-12-19",
+  "stand": "2026-12-21",
   "grafik": {
     "art": "schritte",
     "titel_de": "Der empfohlene Ablauf",
@@ -36,7 +36,11 @@
         "Regelmäßig von selbst laufen lassen: Routines in der Cloud oder geplante Aufgaben in der Desktop-App",
         "Pull Requests prüfen lassen: GitHub Actions und Code Review",
         "Laufende Web-Apps untersuchen: Claude in Chrome",
-        "Eigene Agenten bauen: Agent SDK"
+        "Eigene Agenten bauen: Agent SDK",
+        {
+          "text_de": "Standardmodelle (seit Fassung 2.1.354): Auf den meisten Plänen und bei den meisten Anbietern sind Opus 5.6 und Sonnet 5.6 Standard, mit Effort „medium“. Auf Enterprise-Plänen sind sie zunächst aus, bis ein Admin sie freischaltet; bis dahin bleibt Opus 5.5 Standard.",
+          "quelle": "https://code.claude.com/docs/en/changelog"
+        }
       ],
       "quelle": "https://code.claude.com/docs/en/overview"
     },
@@ -99,6 +103,7 @@
     }
   ],
   "gesehen": [
-    "claude-code-2-1-353"
+    "claude-code-2-1-353",
+    "claude-code-2-1-354"
   ]
 }

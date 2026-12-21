@@ -1,0 +1,23 @@
+{
+  "id": "abschaltungen-opus-5-6-sonnet-5-6",
+  "quelle": "abschaltungen",
+  "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+  "titel_original": "Model deprecations",
+  "titel_de": "Abschaltliste: Opus 5.6 und Sonnet 5.6 aufgenommen, neue Empfehlungen",
+  "kurz_de": "Opus 5.6 und Sonnet 5.6 gelten nicht vor dem 21.12.2027 als abschaltbar. Opus 4.5 (Abschaltung 22.01.2027): empfohlener Nachfolger jetzt Opus 5.6, ersatzweise Opus 5.5.",
+  "briefing_de": "- Neu in der Liste: claude-opus-5-6 und claude-sonnet-5-6, beide aktiv, Abschaltung „nicht vor“ dem 21.12.2027.\n- Opus 4.5 (claude-opus-4-5-20251101, auch claude-opus-4-5): Abschaltung am 22.01.2027 bleibt. Empfohlen ist jetzt Opus 5.6; kann deine Organisation dessen Datenspeicherungs-Anforderung nicht erfüllen, wechsle auf Opus 5.5.\n- Sonnet 4.5 (Abschaltung 30.11.2026): empfohlener Nachfolger ist jetzt Sonnet 5.6 statt Sonnet 5.5.\n- Die übrigen Daten haben sich in dieser Änderung nicht verschoben.",
+  "arbeitsweise_de": "Wer noch Opus 4.5 nutzt, plant den Wechsel vor dem 22.01.2027 und prüft vorab, ob die Organisation die Datenspeicherungs-Anforderung von Opus 5.6 erfüllt. Für andere Plattformen als die Claude API gelten teils andere Daten; die Seite verweist auf eine Übersicht dazu.",
+  "bereich": "modelle",
+  "datum": "2026-12-21",
+  "wichtig": true,
+  "lernkarten": [
+    {
+      "frage_de": "Wann wird Claude Opus 4.5 abgeschaltet, und welchen Nachfolger empfiehlt Anthropic?",
+      "antwort_de": "Am 22.01.2027 (claude-opus-4-5-20251101 und claude-opus-4-5). Empfohlen: Opus 5.6, ersatzweise Opus 5.5, wenn die Datenspeicherungs-Anforderung von Opus 5.6 nicht erfüllbar ist."
+    },
+    {
+      "frage_de": "Bis wann sind claude-opus-5-6 und claude-sonnet-5-6 mindestens verfügbar?",
+      "antwort_de": "Abschaltung nicht vor dem 21.12.2027."
+    }
+  ]
+}

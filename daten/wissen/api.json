@@ -3,7 +3,7 @@
   "titel_de": "API und Plattform",
   "kurz_de": "Wie Programme Claude einbauen: Schnittstellen, Werkzeuge, Grenzen.",
   "einleitung_de": "Über die Claude-API (eine Schnittstelle, über die Programme mit Claude sprechen) bauen Entwickler Claude in eigene Anwendungen ein. Dafür gibt es zwei Wege: die Messages-API für volle Kontrolle und Claude Managed Agents für lange Aufgaben, die Anthropic betreibt.",
-  "stand": "2026-12-15",
+  "stand": "2026-12-21",
   "grafik": {
     "art": "schritte",
     "titel_de": "Der Weg für neue Entwickler",
@@ -69,6 +69,10 @@
         },
         {
           "text_de": "Terraform-Provider 0.2.0 (15.12.2026): Einstellungen, die Strings waren (z. B. effort = \"high\"), sind jetzt Objekte (effort = { high = {} }). Bis zur Anpassung bricht terraform plan ab; ein nicht angepasster Vergleich mit einem String gibt keinen Fehler und kann Ressourcen zerstören – den ersten Plan vor dem Apply lesen",
+          "quelle": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+          "text_de": "Claude Opus 5.6 und Sonnet 5.6 (seit 21.12.2026): Opus 5.6 verlangt 30 Tage Datenspeicherung, außer die Organisation ist für Zero Data Retention berechtigt. Code für die 5.5-Modelle kann brechen, wenn er Systemprompt, Tools oder frühere Nachrichten ändert (bei Sonnet 5.6 auch, wenn er Thinking abschaltet). Bei Modellen nach 5.5 kann eine Antwort mit strukturierter Ausgabe oder strikten Tool-Aufrufen mit dem Stop-Grund schema_enforcement_failed enden.",
           "quelle": "https://platform.claude.com/docs/en/release-notes/overview"
         }
       ],
@@ -141,8 +145,7 @@
     }
   ],
   "gesehen": [
-    "platform-release-notes-2026-12-09",
-    "managed-agents-limited-sandbox-api-calls",
-    "platform-release-notes-2026-12-15"
+    "platform-release-notes-2026-12-15",
+    "opus-5-6-sonnet-5-6-api-umstieg"
   ]
 }

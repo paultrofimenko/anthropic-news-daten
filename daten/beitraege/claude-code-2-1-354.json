@@ -1,0 +1,23 @@
+{
+  "id": "claude-code-2-1-354",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.354",
+  "titel_de": "Claude Code 2.1.354: Opus 5.6 und Sonnet 5.6 als Standard",
+  "kurz_de": "Opus 5.6 und Sonnet 5.6 sind neue Standardmodelle in Claude Code (die meisten Pläne und Anbieter). Effort startet auf medium; Enterprise: erst nach Freigabe durch einen Admin. Dazu Dateiübertragung zu Connectors.",
+  "briefing_de": "Neu in Fassung 2.1.354:\n- Claude Opus 5.6 (claude-opus-5-6, 1M Kontext, 4 $/20 $ je Mio. Token) und Sonnet 5.6 (claude-sonnet-5-6, 1M Kontext, 2 $/10 $) sind Standard auf den meisten Plänen und bei den meisten Anbietern. Gespeicherte Auswahlen von Opus 5.5 und Sonnet 5.5 wechseln auf 5.6; zurück mit /model claude-opus-5-5.\n- Effort startet bei beiden auf medium; ein für 5.5 gespeicherter Effort oder Auto-Compact-Wert wird nicht übernommen (neu setzen mit /effort bzw. /autocompact).\n- Enterprise: Opus 5.6 und Sonnet 5.6 sind zunächst aus, ein Admin kann sie freischalten; bis dahin bleibt der Standard Opus 5.5. Auf Amazon Bedrocks Mantle-Endpunkt (bedrock-mantle) noch nicht verfügbar.\n- Der Standard-Opus verlangt Datenspeicherung, außer die Organisation ist für Zero Data Retention damit bestätigt; für Opus 5.5 ANTHROPIC_DEFAULT_OPUS_MODEL setzen.\n- Neu: lokale Dateien an Connectors senden und von Connectors angebotene Dateien speichern (Terminal, VS Code, Desktop-App; nicht -p; bei Team und Enterprise schaltet ein Owner „File transfers“ ein). Fast Mode für Opus 5.6 auf Google Clouds Agent Platform (Vertex) und Claude Models on Google Cloud (Anthropic managed).\n- Dazu Shift+Hoch/Runter für Effort, sandbox.filesystem.ask und viele Fixes.",
+  "arbeitsweise_de": "Auf Bedrock, Vertex und Foundry wechselt der Standard teils auf 5.6; ohne Kontingent schlagen Anfragen fehl oder hängen. Dann ANTHROPIC_DEFAULT_OPUS_MODEL und ANTHROPIC_DEFAULT_SONNET_MODEL auf ein verfügbares Modell setzen. Auf Microsoft Foundry ist Sonnet 5.6 jetzt Standard (claude-sonnet-5-6 bereitstellen). In den EU-, Japan- und Australien-Regionen von Bedrock bleibt es auf älteren Modellen, solange es dort kein 5.6-Profil gibt.",
+  "bereich": "claude-code",
+  "datum": "2026-12-21",
+  "wichtig": true,
+  "lernkarten": [
+    {
+      "frage_de": "Wie bleibt Claude Code 2.1.354 bei Opus 5.5, obwohl Opus 5.6 Standard wird?",
+      "antwort_de": "ANTHROPIC_DEFAULT_OPUS_MODEL auf Opus 5.5 setzen; gespeicherte Auswahlen lassen sich mit /model claude-opus-5-5 zurückstellen."
+    },
+    {
+      "frage_de": "Mit welchem Effort starten Opus 5.6 und Sonnet 5.6 in Claude Code 2.1.354?",
+      "antwort_de": "Mit medium; ein für 5.5 gespeicherter Effort oder Auto-Compact-Wert wird nicht übernommen (neu mit /effort bzw. /autocompact)."
+    }
+  ]
+}

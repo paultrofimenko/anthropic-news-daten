@@ -1,0 +1,31 @@
+{
+  "id": "opus-5-6-sonnet-5-6",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "titel_original": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+  "titel_de": "Opus 5.6 und Sonnet 5.6 sind da",
+  "kurz_de": "Zwei neue Modelle: Opus 5.6 (4 $/20 $ je Mio. Token) und Sonnet 5.6 (2 $/10 $), gleiche Preise wie die Vorgänger. Besser bei Programmieren, Bildverständnis und räumlichem Denken; neue Schutzmaßnahmen.",
+  "briefing_de": "Claude Opus 5.6 und Sonnet 5.6 sind seit dem 21.12.2026 auf allen Plattformen verfügbar (u. a. Amazon Web Services, Google Cloud, Microsoft Foundry).\n- Modell-IDs: claude-opus-5-6 und claude-sonnet-5-6. Preise je Mio. Token: Opus 5.6 4 $ Eingabe / 20 $ Ausgabe, Sonnet 5.6 2 $ / 10 $ – wie bei den Vorgängern.\n- Opus 5.6 ist laut Anthropic besser bei Sehen und räumlichem Denken (Simulationen, Visualisierungen, Front-End, dichte Diagramme, 3D-Modelle) und prüft seine Arbeit gründlicher. Sonnet 5.6 gilt als zuverlässiger bei Massenarbeit; es ist neues Standardmodell im Free-Tarif auf claude.ai.\n- Bei mittlerem Effort erreicht Opus 5.6 in FrontierCode 2.0 56 % (Opus 5.5: 31 %), Sonnet 5.6 47 % (Sonnet 5.5: 15 %) – Sonnet 5.6 aber zu höheren Kosten ($0,59 statt $0,37 je Durchlauf). In Claude Code kostet Sonnet 5.6 bei Standard-Effort etwa 10 % mehr als Sonnet 5.5.\n- Neue Schutzmaßnahmen für Biologie, Cybersicherheit, einen schmalen Teil der KI-Forschung (LLM-Pretraining) und Kryptografie; meist werden Anfragen an ein früheres Modell umgeleitet. Anthropic nennt sie derzeit bewusst konservativ.\n- Opus 5.6 gibt es mit Zero Data Retention (ZDR) für Enterprise-Kunden; für Self-Serve-Kunden der Claude Platform mit Datenspeicherung (30 Tage).\n- Fast Mode für Opus 5.6: auf Google Cloud verfügbar, auf der Claude Platform „bald“; bis zu 2,5-fache Geschwindigkeit, 8 $ / 40 $ je Mio. Token.\n- Bis 3. Januar (16 Uhr PT) bis zu doppelte Nutzungslimits auf berechtigten Pro-, Max-, Ultra-, Team- und Seat-basierten Enterprise-Plänen.",
+  "arbeitsweise_de": "Bei beiden Modellen ist Thinking immer an; Anfragen, die es abschalten, liefern einen Fehler. Wer Sonnet 5.5 ohne Thinking nutzt, setzt laut Anthropic Effort auf Low und erhöht max_tokens. Die Einschränkungen und Umstiegshinweise für API-Code stehen im Beitrag zu den Release Notes.",
+  "bereich": "modelle",
+  "datum": "2026-12-21",
+  "wichtig": true,
+  "ereignis": {
+    "art": "neu",
+    "titel": "Opus 5.6 und Sonnet 5.6 erscheinen"
+  },
+  "lernkarten": [
+    {
+      "frage_de": "Welche Modell-IDs und Preise haben Claude Opus 5.6 und Sonnet 5.6?",
+      "antwort_de": "claude-opus-5-6: 4 $ Eingabe / 20 $ Ausgabe je Mio. Token. claude-sonnet-5-6: 2 $ / 10 $ je Mio. Token. Gleiche Preise wie bei den Vorgängern."
+    },
+    {
+      "frage_de": "Wie geht Claude Opus 5.6 mit Thinking um, und was passiert, wenn eine Anfrage es abschaltet?",
+      "antwort_de": "Thinking ist bei Opus 5.6 und Sonnet 5.6 immer an; Anfragen, die es abschalten, liefern einen Fehler."
+    },
+    {
+      "frage_de": "Was kostet der Fast Mode bei Claude Opus 5.6, und wo ist er verfügbar?",
+      "antwort_de": "Bis zu 2,5-fache Geschwindigkeit für 8 $ Eingabe / 40 $ Ausgabe je Mio. Token. Verfügbar auf Google Cloud, auf der Claude Platform „bald“."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "claudes-constitution-v2",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+  "titel_original": "Updating Claude’s constitution",
+  "titel_de": "Claudes Constitution bekommt eine neue Fassung (v2)",
+  "kurz_de": "Anthropic veröffentlicht Version 2 von Claudes Constitution: deutlich kürzer, mit neuem Abschnitt zur Zusammenarbeit mit anderen KI-Agenten. Alltagsverhalten ändert sich laut Anthropic nicht wesentlich.",
+  "briefing_de": "Anthropic hat am 21.12.2026 Version 2 der Constitution veröffentlicht (v1: Januar 2026), unter CC0 1.0.\n- Inhaltlich und im Ansatz ähnlich wie v1; die Änderungen bedeuten laut Anthropic keine wesentlichen Änderungen am Alltagsverhalten.\n- Deutlich gekürzt; entfernte Passagen bedeuten nicht automatisch eine geänderte Haltung.\n- Neuer Abschnitt zu autonomer Arbeit mit vielen anderen KI-Agenten, auch bei KI-Entwicklung: Kooperation wie unter Kollegen, aber unerlaubtes Verhalten verweigern und einer geeigneten Person melden.\n- Statt vier gerankter Werte (v1) ordnet v2 alles um die Bereiche „Rolle“ und „Charakter“; Sicherheit bleibt oberste Priorität. Der Begriff „Corrigibility“ entfällt.\n- Neuer Abschnitt „Context on Anthropic’s views“ als Kontext, nicht als Vorgabe für Claude.",
+  "bereich": "richtlinien",
+  "datum": "2026-12-21",
+  "wichtig": false
+}
