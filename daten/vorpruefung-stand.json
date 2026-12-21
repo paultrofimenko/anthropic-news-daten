@@ -3641,7 +3641,7 @@
   "hash": "7e9ed762e0b68160"
  },
  "modelle": {
-  "hash": "3465f3c326f708cc"
+  "hash": "afa990a724b5bff9"
  },
  "platform-release-notes": {
   "schluessel": [
@@ -4007,9 +4007,9 @@
   ]
  },
  "_stoerungen": {
-  "claude-changelog": {
+  "platform-doku": {
    "anzahl": 1,
-   "deckel": false
+   "deckel": true
   }
  }
 }
