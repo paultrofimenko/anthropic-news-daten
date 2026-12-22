@@ -1,8 +1,20 @@
 {
  "version": 1,
- "erzeugt": "2026-12-22T10:18:54.881Z",
- "anzahl": 284,
+ "erzeugt": "2026-12-22T19:22:51.982Z",
+ "anzahl": 289,
  "beitraege": [
+  {
+   "id": "claude-axion-dunkle-materie",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+   "titel_original": "Will Claude discover dark matter? No, but it can help (a lot)",
+   "titel_de": "Dunkle Materie: Wie Claude beim Entwurf eines Axion-Experiments hilft",
+   "kurz_de": "Der Physiker Ben Safdi beschreibt, wie Claude eine Simulationssoftware für Axion-Detektoren schrieb. Das Design des CAL-Experiments könnte laut ihm etwa halb so teuer werden wie bisherige Entwürfe.",
+   "briefing_de": "Gastbeitrag von Ben Safdi (UC Berkeley) über das CAL-Experiment (Cal Axion LC):\n- Claude Opus 5.5 baute in Claude Code das Paket axionMultiPhysics (Finite-Elemente-Simulation auf MFEM, C++ mit Python- und MCP-Schnittstelle); die erste Fassung dauerte etwa einen halben Tag. Der Code wird öffentlich gemacht.\n- Damit fand das Team ein Design, das laut Beitrag etwa halb so teuer ist wie der führende Entwurf (bisher in der Größenordnung von 100 Mio. US-Dollar); ein Entwurf nutzt einen 6-Tesla-Magneten statt 16 Tesla.\n- Adversariale Reviews waren entscheidend: Ein zweiter Claude fand etwa 20 Fehler, darunter einen Vorzeichenfehler; absichtlich eingebaute Fehler: 71 von 72 entdeckt. Claude Fable 5.1 lieferte außerdem einen Beweis für eine Dualität zweier Detektorformen.\n- Grenzen: Claude traf unbemerkt eigene Annahmen (z. B. eine 12-Meter-Decke) und hielt sie später für Vorgaben; die Korrektur dauerte eine Woche. Die Kosten für KI-Nutzung beschreibt der Autor als höher als eine COMSOL-Lizenz.\n- CAL-Pathfinder (etwa einen halben Meter hoch) läuft erstmals Anfang 2027; CAL selbst ist noch nicht finanziert.",
+   "bereich": "forschung",
+   "datum": "2026-12-22",
+   "wichtig": false
+  },
   {
    "id": "claude-code-2-1-355",
    "quelle": "code-changelog",
@@ -16,6 +28,18 @@
    "wichtig": false
   },
   {
+   "id": "claude-code-2-1-356",
+   "quelle": "code-changelog",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel_original": "Claude Code 2.1.356",
+   "titel_de": "Claude Code 2.1.356: Fehlerbehebungen",
+   "kurz_de": "Claude Code 2.1.356 bringt laut Changelog Fehlerbehebungen und Verbesserungen der Zuverlässigkeit.",
+   "briefing_de": "- Fassung 2.1.356 enthält laut Changelog nur Fehlerbehebungen und Verbesserungen der Zuverlässigkeit.\n- Neue Funktionen oder geänderte Einstellungen nennt der Eintrag nicht.",
+   "bereich": "claude-code",
+   "datum": "2026-12-22",
+   "wichtig": false
+  },
+  {
    "id": "claude-tag-api-doku-sammlung",
    "quelle": "platform-doku",
    "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/settings",
@@ -23,6 +47,44 @@
    "titel_de": "Claude Tag API: neue Doku zu Einstellungen, Bundles, Terraform und Read-only-Modus",
    "kurz_de": "Die Platform-Doku hat 15 neue Seiten zur Claude Tag API (Beta, nur Claude Enterprise): Einstellungen, Audit, Bundles, Terraform, Read-only-Modus, Regeln, Limits und Fehlersuche.",
    "briefing_de": "Neu unter manage-claude/claude-tag-api (alle Beta, nur für Claude-Enterprise-Organisationen, Beta-Header `experimental-claude-tag-2026-10-21`):\n- Einstellungen: Es gibt sechs Einstellungen (`enabled`, `instructions`, `model`, `environment_id`, `guest_policy`, `reply_mode`). Kanäle erben sie standardmäßig vom Workspace und den Slack-Standards der Organisation; `instructions` sind auf 8.192 Zeichen begrenzt. Ein Sync aus der Versionsverwaltung kann laufende Sitzungen beenden oder Claude dort antworten lassen, wo er vorher nicht antwortete.\n- Audit, Bundles und Kanal entfernen: Mit `include_inherited` zeigt die API, welche Einstellungen gelten und woher sie kommen. Ein Bundle (Zugriffe wie Connectors, Repositories, Plugins) hängst du per API an Kanäle oder Workspaces an oder löst es; löschen lässt es sich nur in claude.ai. Das Entfernen eines Kanals löscht dessen Einstellungen, Sitzungen und Memory, nicht den Slack-Kanal selbst.\n- Terraform: Die `anthropic_beta_claude_tag_*`-Ressourcen deklarieren die vollständigen Einstellungen eines Kanals oder Workspaces; weggelassene Einstellungen werden geleert (außer dem Reply Mode des Kanals).\n- Read-only-Modus: Ein Organization Owner schaltet ihn in claude.ai ein; danach lehnen claude.ai und Slack manuelle Änderungen an Einstellungen und Bundle-Anhängen ab, auch von Owners. Er begrenzt Menschen, nicht API oder Terraform. Mit Ausnahmen, etwa kann man Bundle-Inhalte weiter bearbeiten.\n- Regeln und Limits: Nötig ist ein Enterprise-Admin-API-Key mit `read:claude_tag` und/oder `write:claude_tag`, angelegt in claude.ai (ein Console-Key funktioniert nicht). Lesen: Burst 120, dann 2 pro Sekunde; Ändern: Burst 60, dann 1 pro Sekunde; darüber `429`.\n- Dazu kommen Seiten zu Fehlersuche und Activity-Feed-Ereignissen.",
+   "bereich": "api",
+   "datum": "2026-12-22",
+   "wichtig": false
+  },
+  {
+   "id": "claude-tag-api-zugangsdaten-domains",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel_original": "Claude Tag API: credentials and domains",
+   "titel_de": "Claude-Tag-API verwaltet Zugangsdaten und Domains von Bundles",
+   "kurz_de": "Die Claude Tag API kann jetzt Service-Zugangsdaten und erlaubte oder gesperrte Domains eines Claude-Tag-Bundles verwalten. Die Endpunkte sind in Beta für Claude-Enterprise-Organisationen.",
+   "briefing_de": "- Die Claude Tag API verwaltet jetzt die Service-Zugangsdaten und die erlaubten oder gesperrten Domains eines Claude-Tag-Bundles.\n- Beta, nur für Claude-Enterprise-Organisationen; Pflicht ist der Beta-Header `experimental-claude-tag-2026-10-21`.\n- Vorhandene Enterprise-Admin-API-Schlüssel mit dem Scope `write:claude_tag` können diese Änderungen vornehmen.",
+   "bereich": "api",
+   "datum": "2026-12-22",
+   "wichtig": false
+  },
+  {
+   "id": "oss-scanner-fruehe-ergebnisse",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "titel_original": "OSS Scanner: Early results and updates",
+   "titel_de": "OSS Scanner: erste Ergebnisse und neue Funktionen",
+   "kurz_de": "594 Projekte nutzen den OSS Scanner, Maintainer haben 21.337 gemeldete Probleme behoben. 99 von 100 hoch/kritisch bewerteten Funden erfüllten die Prüfschwelle externer Experten.",
+   "briefing_de": "Anthropic zieht nach zwei Monaten Bilanz zum OSS Scanner (Start 15. Oktober):\n- 594 Projekte angemeldet; 85.077 Berichte bis 15. Dezember, 25 % davon gepatcht. Von 12.253 hoch/kritisch bewerteten Berichten wurden 4.378 (36 %) gepatcht. Mediane Zeit bis zum Fix: 6,6 Tage, bei hoch/kritisch 4,7.\n- Genauigkeit: 99 von 100 hoch/kritischen Funden erfüllten die Schwelle des CVD-Programms (vor dem Start 88 %); Schweregrad stimmte bei 78 % von 186 bestätigten Funden mit den Experten überein.\n- Patches: 84 % der Berichte kamen mit mindestens einem von Claude geprüften Patch; Maintainer übernahmen 17 % unverändert. Die Autoren nennen mögliche Verzerrungen, u. a. wählen Maintainer schwierigere Fehler eher selbst.\n- Kosten: geschätzt 8,7 Mio. US-Dollar API-Nutzung, über den Defender Advantage Fund gedeckt.\n- Neu: Berichte als GitHub Security Advisories, Benachrichtigungen über Risiken in Abhängigkeiten, eigene Bericht- und Patch-Richtlinien, Mindest-Schweregrad, Hinweis bei Scans ohne Fund. Aktivieren per Pull Request auf `project.yaml`.",
+   "arbeitsweise_de": "Wenn du ein Open-Source-Projekt pflegst: Die neuen Optionen (Security Advisories, Severity-Cutoff, Richtlinien-Dateien) gelten nur für Projekte, die am OSS Scanner teilnehmen, und werden über `project.yaml` im öffentlichen Repository des Scanners aktiviert. Die Autoren weisen darauf hin, dass Claude das Patchen noch nicht vollständig automatisieren kann.",
+   "bereich": "forschung",
+   "datum": "2026-12-22",
+   "wichtig": false
+  },
+  {
+   "id": "resumable-messages-beta",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+   "titel_original": "Resumable Messages",
+   "titel_de": "Resumable Messages: lange Antworten in weiteren Anfragen fortsetzen",
+   "kurz_de": "Neu in Beta (Header `resumption-2026-10-08`): Stoppt eine Antwort bei `max_tokens`, Server-Timeout oder `pause_turn`, kann die API ein Resumption-Token liefern, mit dem Claude weitermacht.",
+   "briefing_de": "Resumable Messages lassen einen Assistenten-Turn über mehrere Anfragen laufen:\n- Beta mit dem Header `resumption-2026-10-08`; die erste Anfrage enthält `\"resumption\": {\"type\": \"enabled\"}`.\n- Bei `max_tokens`, Server-Timeout oder `pause_turn` kann die Antwort ein Token liefern. Du schickst die vollständigen Blöcke mit dem Token zurück, Claude setzt dort fort; unvollständige Blöcke sendest du nicht zurück.\n- Ein Token läuft 24 Stunden nach der Antwort ab (ein `available_on_other_model`-Token nach 5 Minuten). Der Server-Timeout beträgt standardmäßig 60 Minuten, einstellbar mit `server_timeout_minutes` von 15 bis 60.\n- Die SDKs können automatisch fortsetzen (z. B. `BetaAutoResumeMiddleware`) mit einem Limit für Fortsetzungen je Turn.\n- Abrechnung: Jede Anfrage wird berechnet; bereits erzeugte Ausgabe zählt bei der Fortsetzung als Input. Kurze Antworten bekommen eventuell kein Token.",
+   "arbeitsweise_de": "Wer lange Ausgaben erzeugt und bisher bei `max_tokens` abbricht, kann mit dem automatischen Fortsetzen der SDKs arbeiten. Setze ein Limit für Fortsetzungen und summiere `usage` selbst: `max_tokens` und der Timeout begrenzen nur eine einzelne Anfrage. Nicht jeder Stopp liefert ein Token, und manche SDK-Helfer funktionieren mit Resumable Messages nicht – vorher die Hinweise in der Doku lesen.",
    "bereich": "api",
    "datum": "2026-12-22",
    "wichtig": false
