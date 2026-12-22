@@ -2485,6 +2485,20 @@
    "platform.claude.com/docs/en/manage-claude/authentication",
    "platform.claude.com/docs/en/manage-claude/claude-code-analytics-api",
    "platform.claude.com/docs/en/manage-claude/claude-tag-api",
+   "platform.claude.com/docs/en/manage-claude/claude-tag-api/activity-feed-events",
+   "platform.claude.com/docs/en/manage-claude/claude-tag-api/audit",
+   "platform.claude.com/docs/en/manage-claude/claude-tag-api/bundle-rules-and-limits",
+   "platform.claude.com/docs/en/manage-claude/claude-tag-api/bundles",
+   "platform.claude.com/docs/en/manage-claude/claude-tag-api/channel-rules",
+   "platform.claude.com/docs/en/manage-claude/claude-tag-api/read-only-mode",
+   "platform.claude.com/docs/en/manage-claude/claude-tag-api/read-only-mode-rules",
+   "platform.claude.com/docs/en/manage-claude/claude-tag-api/remove-a-channel",
+   "platform.claude.com/docs/en/manage-claude/claude-tag-api/rules-and-limits",
+   "platform.claude.com/docs/en/manage-claude/claude-tag-api/setting-values",
+   "platform.claude.com/docs/en/manage-claude/claude-tag-api/settings",
+   "platform.claude.com/docs/en/manage-claude/claude-tag-api/terraform",
+   "platform.claude.com/docs/en/manage-claude/claude-tag-api/terraform-rules",
+   "platform.claude.com/docs/en/manage-claude/claude-tag-api/troubleshooting",
    "platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins",
    "platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories",
    "platform.claude.com/docs/en/manage-claude/cmek",
@@ -3424,6 +3438,7 @@
    "anthropic.com/news/partnerships",
    "anthropic.com/news/paul-smith-to-join-anthropic",
    "anthropic.com/news/physical-ai",
+   "anthropic.com/news/piloting-a-speed-limit",
    "anthropic.com/news/policy",
    "anthropic.com/news/policy-principles-embedded-evaluators",
    "anthropic.com/news/policy-recap-q4-2023",
@@ -3526,6 +3541,7 @@
    "anthropic.com/research/agents-in-biology",
    "anthropic.com/research/agents-judgment-calls",
    "anthropic.com/research/ai-assistance-coding-skills",
+   "anthropic.com/research/ai-changing-ai-research",
    "anthropic.com/research/ai-expectations-gap",
    "anthropic.com/research/ai-fluency-index",
    "anthropic.com/research/ai-resistant-technical-evaluations",
@@ -3779,7 +3795,7 @@
   "hash": "c3097cbc96b1f901"
  },
  "modelle": {
-  "hash": "c78e0e42830c496c"
+  "hash": "6394a5a7e2e0ea5c"
  },
  "platform-release-notes": {
   "schluessel": [
