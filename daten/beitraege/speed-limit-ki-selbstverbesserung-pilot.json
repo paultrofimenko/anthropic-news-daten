@@ -1,0 +1,12 @@
+{
+  "id": "speed-limit-ki-selbstverbesserung-pilot",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+  "titel_original": "Piloting a speed limit on AI self-improvement",
+  "titel_de": "Pilot: 14 Tage Wartezeit für neue Modelle in der KI-Entwicklung",
+  "kurz_de": "Anthropic hat die erste 14-tägige Wartezeit abgeschlossen: Das neue Modell durfte für Safety-Arbeit genutzt werden, nicht für Capabilities-Forschung. Nur 0,3 % der Nutzung gingen dorthin, beim Vorgänger waren es rund 12 %.",
+  "briefing_de": "Anthropic hatte am 30. November eine 14-tägige Wartezeit als Pilot angekündigt und berichtet nun vom ersten Durchlauf:\n- Das am 3. Dezember fertig trainierte „Model 8“ war in frühen Evaluationen nicht klar besser als Model 7, aber etwas besser in ML-Forschung und deutlich besser beim Schreiben von Kernels. Anthropic startete die Wartezeit vorsorglich.\n- Pausiert waren vier Arten von Capabilities-Arbeit: Suche nach Compute Multipliers, schnelleres Training (z. B. Kernels), RL-Umgebungen und Daten für Capabilities sowie das Anleiten anderer Modelle für diese Arbeit. Safety-Arbeit, Mathe- und Wissenschaftsforschung, Sicherheitsfixes, Produktbau und die Evaluation des Modells selbst blieben erlaubt.\n- Ergebnis laut vorläufiger Schätzung: 0,3 % der Nutzung (nach Compute) gingen in Capabilities-Arbeit, gegenüber 12 % in den ersten 14 Tagen von Model 7, rund 98 % weniger. Die Verstöße waren meist klein und unabsichtlich.\n- Nicht zuverlässig durchsetzbar war, Ergebnisse aus erlaubter Mathe- und Wissenschaftsarbeit aus dem Training herauszuhalten; diese Regel wurde nach der Wartezeit aufgehoben.\n- Anthropic versteht den Pilot als Machbarkeitsnachweis mit einem Modell über 14 Tage; offen bleiben u. a. die Frage, welche Modelle eine Wartezeit auslösen sollten.",
+  "bereich": "richtlinien",
+  "datum": "2026-12-21",
+  "wichtig": false
+}

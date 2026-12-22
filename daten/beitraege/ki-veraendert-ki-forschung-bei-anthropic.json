@@ -1,0 +1,12 @@
+{
+  "id": "ki-veraendert-ki-forschung-bei-anthropic",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+  "titel_original": "How AI is changing AI research",
+  "titel_de": "Wie KI die KI-Forschung bei Anthropic verändert",
+  "kurz_de": "Anthropic meldet: Die Ausgaben des mittleren Forschers für KI-Agenten sind seit Januar um etwa das 100-Fache gewachsen. Menschen steuern zunehmend als Manager; kein Bereich läuft vollständig autonom.",
+  "briefing_de": "Anthropic gibt ein Update dazu, wie KI die eigene KI-Forschung verändert:\n- Der mittlere Anthropic-Forscher gibt rund 100-mal mehr für KI-Agenten aus als im Januar (gemessen zu API-Listenpreisen); beim 90. Perzentil ist es das 11-Fache des Medians, in der ersten Jahreshälfte das 4- bis 5-Fache.\n- Mensch als Manager (Automation Level 4): Ende November lag der Anteil von AL4 bei etwa der Hälfte der AI-R&D-Arbeit, im Februar unter 1 % und im August 26 %. Im Oktober liefen rund 75 % der Analyse- und Bauaufgaben auf AL4 oder höher, aber nur 14 % der Entscheidungsaufgaben. Kein Arbeitsbereich ist vollständig autonom (AL5).\n- Die Aktivität wächst: Code pro Beitragendem lag im November bei etwa dem 150-Fachen des Durchschnitts 2021–2024, Trainingsläufe in Kernteams bei etwa dem 6-Fachen von 2025.\n- Arbeit mit unscharfen Zielen ist deutlich weniger automatisiert (14 % bei der unschärfsten, 78 % bei der klarsten Arbeit). Zeit für Risikominderung hat sich von Januar bis Oktober fast verdreifacht, die für Modellentwicklung wuchs um 37 %.\n- Anthropic verzögert seinen nächsten großen Pretraining-Lauf, vor allem für Modellgewichts-Sicherheit und Alignment, und verlagert über 100 weitere Mitarbeitende zu Safety und Security.",
+  "bereich": "forschung",
+  "datum": "2026-12-21",
+  "wichtig": false
+}

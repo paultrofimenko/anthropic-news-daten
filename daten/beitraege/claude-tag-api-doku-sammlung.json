@@ -1,0 +1,12 @@
+{
+  "id": "claude-tag-api-doku-sammlung",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/settings",
+  "titel_original": "Claude Tag API documentation pages",
+  "titel_de": "Claude Tag API: neue Doku zu Einstellungen, Bundles, Terraform und Read-only-Modus",
+  "kurz_de": "Die Platform-Doku hat 15 neue Seiten zur Claude Tag API (Beta, nur Claude Enterprise): Einstellungen, Audit, Bundles, Terraform, Read-only-Modus, Regeln, Limits und Fehlersuche.",
+  "briefing_de": "Neu unter manage-claude/claude-tag-api (alle Beta, nur für Claude-Enterprise-Organisationen, Beta-Header `experimental-claude-tag-2026-10-21`):\n- Einstellungen: Es gibt sechs Einstellungen (`enabled`, `instructions`, `model`, `environment_id`, `guest_policy`, `reply_mode`). Kanäle erben sie standardmäßig vom Workspace und den Slack-Standards der Organisation; `instructions` sind auf 8.192 Zeichen begrenzt. Ein Sync aus der Versionsverwaltung kann laufende Sitzungen beenden oder Claude dort antworten lassen, wo er vorher nicht antwortete.\n- Audit, Bundles und Kanal entfernen: Mit `include_inherited` zeigt die API, welche Einstellungen gelten und woher sie kommen. Ein Bundle (Zugriffe wie Connectors, Repositories, Plugins) hängst du per API an Kanäle oder Workspaces an oder löst es; löschen lässt es sich nur in claude.ai. Das Entfernen eines Kanals löscht dessen Einstellungen, Sitzungen und Memory, nicht den Slack-Kanal selbst.\n- Terraform: Die `anthropic_beta_claude_tag_*`-Ressourcen deklarieren die vollständigen Einstellungen eines Kanals oder Workspaces; weggelassene Einstellungen werden geleert (außer dem Reply Mode des Kanals).\n- Read-only-Modus: Ein Organization Owner schaltet ihn in claude.ai ein; danach lehnen claude.ai und Slack manuelle Änderungen an Einstellungen und Bundle-Anhängen ab, auch von Owners. Er begrenzt Menschen, nicht API oder Terraform. Mit Ausnahmen, etwa kann man Bundle-Inhalte weiter bearbeiten.\n- Regeln und Limits: Nötig ist ein Enterprise-Admin-API-Key mit `read:claude_tag` und/oder `write:claude_tag`, angelegt in claude.ai (ein Console-Key funktioniert nicht). Lesen: Burst 120, dann 2 pro Sekunde; Ändern: Burst 60, dann 1 pro Sekunde; darüber `429`.\n- Dazu kommen Seiten zu Fehlersuche und Activity-Feed-Ereignissen.",
+  "bereich": "api",
+  "datum": "2026-12-22",
+  "wichtig": false
+}
