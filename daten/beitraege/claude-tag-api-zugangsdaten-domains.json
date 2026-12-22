@@ -1,0 +1,12 @@
+{
+  "id": "claude-tag-api-zugangsdaten-domains",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "titel_original": "Claude Tag API: credentials and domains",
+  "titel_de": "Claude-Tag-API verwaltet Zugangsdaten und Domains von Bundles",
+  "kurz_de": "Die Claude Tag API kann jetzt Service-Zugangsdaten und erlaubte oder gesperrte Domains eines Claude-Tag-Bundles verwalten. Die Endpunkte sind in Beta für Claude-Enterprise-Organisationen.",
+  "briefing_de": "- Die Claude Tag API verwaltet jetzt die Service-Zugangsdaten und die erlaubten oder gesperrten Domains eines Claude-Tag-Bundles.\n- Beta, nur für Claude-Enterprise-Organisationen; Pflicht ist der Beta-Header `experimental-claude-tag-2026-10-21`.\n- Vorhandene Enterprise-Admin-API-Schlüssel mit dem Scope `write:claude_tag` können diese Änderungen vornehmen.",
+  "bereich": "api",
+  "datum": "2026-12-22",
+  "wichtig": false
+}

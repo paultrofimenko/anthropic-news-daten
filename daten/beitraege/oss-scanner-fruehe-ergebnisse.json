@@ -1,0 +1,13 @@
+{
+  "id": "oss-scanner-fruehe-ergebnisse",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+  "titel_original": "OSS Scanner: Early results and updates",
+  "titel_de": "OSS Scanner: erste Ergebnisse und neue Funktionen",
+  "kurz_de": "594 Projekte nutzen den OSS Scanner, Maintainer haben 21.337 gemeldete Probleme behoben. 99 von 100 hoch/kritisch bewerteten Funden erfüllten die Prüfschwelle externer Experten.",
+  "briefing_de": "Anthropic zieht nach zwei Monaten Bilanz zum OSS Scanner (Start 15. Oktober):\n- 594 Projekte angemeldet; 85.077 Berichte bis 15. Dezember, 25 % davon gepatcht. Von 12.253 hoch/kritisch bewerteten Berichten wurden 4.378 (36 %) gepatcht. Mediane Zeit bis zum Fix: 6,6 Tage, bei hoch/kritisch 4,7.\n- Genauigkeit: 99 von 100 hoch/kritischen Funden erfüllten die Schwelle des CVD-Programms (vor dem Start 88 %); Schweregrad stimmte bei 78 % von 186 bestätigten Funden mit den Experten überein.\n- Patches: 84 % der Berichte kamen mit mindestens einem von Claude geprüften Patch; Maintainer übernahmen 17 % unverändert. Die Autoren nennen mögliche Verzerrungen, u. a. wählen Maintainer schwierigere Fehler eher selbst.\n- Kosten: geschätzt 8,7 Mio. US-Dollar API-Nutzung, über den Defender Advantage Fund gedeckt.\n- Neu: Berichte als GitHub Security Advisories, Benachrichtigungen über Risiken in Abhängigkeiten, eigene Bericht- und Patch-Richtlinien, Mindest-Schweregrad, Hinweis bei Scans ohne Fund. Aktivieren per Pull Request auf `project.yaml`.",
+  "arbeitsweise_de": "Wenn du ein Open-Source-Projekt pflegst: Die neuen Optionen (Security Advisories, Severity-Cutoff, Richtlinien-Dateien) gelten nur für Projekte, die am OSS Scanner teilnehmen, und werden über `project.yaml` im öffentlichen Repository des Scanners aktiviert. Die Autoren weisen darauf hin, dass Claude das Patchen noch nicht vollständig automatisieren kann.",
+  "bereich": "forschung",
+  "datum": "2026-12-22",
+  "wichtig": false
+}

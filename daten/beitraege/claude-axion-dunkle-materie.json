@@ -1,0 +1,12 @@
+{
+  "id": "claude-axion-dunkle-materie",
+  "quelle": "anthropic",
+  "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+  "titel_original": "Will Claude discover dark matter? No, but it can help (a lot)",
+  "titel_de": "Dunkle Materie: Wie Claude beim Entwurf eines Axion-Experiments hilft",
+  "kurz_de": "Der Physiker Ben Safdi beschreibt, wie Claude eine Simulationssoftware für Axion-Detektoren schrieb. Das Design des CAL-Experiments könnte laut ihm etwa halb so teuer werden wie bisherige Entwürfe.",
+  "briefing_de": "Gastbeitrag von Ben Safdi (UC Berkeley) über das CAL-Experiment (Cal Axion LC):\n- Claude Opus 5.5 baute in Claude Code das Paket axionMultiPhysics (Finite-Elemente-Simulation auf MFEM, C++ mit Python- und MCP-Schnittstelle); die erste Fassung dauerte etwa einen halben Tag. Der Code wird öffentlich gemacht.\n- Damit fand das Team ein Design, das laut Beitrag etwa halb so teuer ist wie der führende Entwurf (bisher in der Größenordnung von 100 Mio. US-Dollar); ein Entwurf nutzt einen 6-Tesla-Magneten statt 16 Tesla.\n- Adversariale Reviews waren entscheidend: Ein zweiter Claude fand etwa 20 Fehler, darunter einen Vorzeichenfehler; absichtlich eingebaute Fehler: 71 von 72 entdeckt. Claude Fable 5.1 lieferte außerdem einen Beweis für eine Dualität zweier Detektorformen.\n- Grenzen: Claude traf unbemerkt eigene Annahmen (z. B. eine 12-Meter-Decke) und hielt sie später für Vorgaben; die Korrektur dauerte eine Woche. Die Kosten für KI-Nutzung beschreibt der Autor als höher als eine COMSOL-Lizenz.\n- CAL-Pathfinder (etwa einen halben Meter hoch) läuft erstmals Anfang 2027; CAL selbst ist noch nicht finanziert.",
+  "bereich": "forschung",
+  "datum": "2026-12-22",
+  "wichtig": false
+}

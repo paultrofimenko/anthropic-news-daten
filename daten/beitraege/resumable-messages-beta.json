@@ -1,0 +1,13 @@
+{
+  "id": "resumable-messages-beta",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+  "titel_original": "Resumable Messages",
+  "titel_de": "Resumable Messages: lange Antworten in weiteren Anfragen fortsetzen",
+  "kurz_de": "Neu in Beta (Header `resumption-2026-10-08`): Stoppt eine Antwort bei `max_tokens`, Server-Timeout oder `pause_turn`, kann die API ein Resumption-Token liefern, mit dem Claude weitermacht.",
+  "briefing_de": "Resumable Messages lassen einen Assistenten-Turn über mehrere Anfragen laufen:\n- Beta mit dem Header `resumption-2026-10-08`; die erste Anfrage enthält `\"resumption\": {\"type\": \"enabled\"}`.\n- Bei `max_tokens`, Server-Timeout oder `pause_turn` kann die Antwort ein Token liefern. Du schickst die vollständigen Blöcke mit dem Token zurück, Claude setzt dort fort; unvollständige Blöcke sendest du nicht zurück.\n- Ein Token läuft 24 Stunden nach der Antwort ab (ein `available_on_other_model`-Token nach 5 Minuten). Der Server-Timeout beträgt standardmäßig 60 Minuten, einstellbar mit `server_timeout_minutes` von 15 bis 60.\n- Die SDKs können automatisch fortsetzen (z. B. `BetaAutoResumeMiddleware`) mit einem Limit für Fortsetzungen je Turn.\n- Abrechnung: Jede Anfrage wird berechnet; bereits erzeugte Ausgabe zählt bei der Fortsetzung als Input. Kurze Antworten bekommen eventuell kein Token.",
+  "arbeitsweise_de": "Wer lange Ausgaben erzeugt und bisher bei `max_tokens` abbricht, kann mit dem automatischen Fortsetzen der SDKs arbeiten. Setze ein Limit für Fortsetzungen und summiere `usage` selbst: `max_tokens` und der Timeout begrenzen nur eine einzelne Anfrage. Nicht jeder Stopp liefert ein Token, und manche SDK-Helfer funktionieren mit Resumable Messages nicht – vorher die Hinweise in der Doku lesen.",
+  "bereich": "api",
+  "datum": "2026-12-22",
+  "wichtig": false
+}
