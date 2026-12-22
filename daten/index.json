@@ -1,8 +1,20 @@
 {
  "version": 1,
- "erzeugt": "2026-12-21T21:07:56.004Z",
- "anzahl": 280,
+ "erzeugt": "2026-12-22T02:42:48.086Z",
+ "anzahl": 283,
  "beitraege": [
+  {
+   "id": "claude-tag-api-doku-sammlung",
+   "quelle": "platform-doku",
+   "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/settings",
+   "titel_original": "Claude Tag API documentation pages",
+   "titel_de": "Claude Tag API: neue Doku zu Einstellungen, Bundles, Terraform und Read-only-Modus",
+   "kurz_de": "Die Platform-Doku hat 15 neue Seiten zur Claude Tag API (Beta, nur Claude Enterprise): Einstellungen, Audit, Bundles, Terraform, Read-only-Modus, Regeln, Limits und Fehlersuche.",
+   "briefing_de": "Neu unter manage-claude/claude-tag-api (alle Beta, nur für Claude-Enterprise-Organisationen, Beta-Header `experimental-claude-tag-2026-10-21`):\n- Einstellungen: Es gibt sechs Einstellungen (`enabled`, `instructions`, `model`, `environment_id`, `guest_policy`, `reply_mode`). Kanäle erben sie standardmäßig vom Workspace und den Slack-Standards der Organisation; `instructions` sind auf 8.192 Zeichen begrenzt. Ein Sync aus der Versionsverwaltung kann laufende Sitzungen beenden oder Claude dort antworten lassen, wo er vorher nicht antwortete.\n- Audit, Bundles und Kanal entfernen: Mit `include_inherited` zeigt die API, welche Einstellungen gelten und woher sie kommen. Ein Bundle (Zugriffe wie Connectors, Repositories, Plugins) hängst du per API an Kanäle oder Workspaces an oder löst es; löschen lässt es sich nur in claude.ai. Das Entfernen eines Kanals löscht dessen Einstellungen, Sitzungen und Memory, nicht den Slack-Kanal selbst.\n- Terraform: Die `anthropic_beta_claude_tag_*`-Ressourcen deklarieren die vollständigen Einstellungen eines Kanals oder Workspaces; weggelassene Einstellungen werden geleert (außer dem Reply Mode des Kanals).\n- Read-only-Modus: Ein Organization Owner schaltet ihn in claude.ai ein; danach lehnen claude.ai und Slack manuelle Änderungen an Einstellungen und Bundle-Anhängen ab, auch von Owners. Er begrenzt Menschen, nicht API oder Terraform. Mit Ausnahmen, etwa kann man Bundle-Inhalte weiter bearbeiten.\n- Regeln und Limits: Nötig ist ein Enterprise-Admin-API-Key mit `read:claude_tag` und/oder `write:claude_tag`, angelegt in claude.ai (ein Console-Key funktioniert nicht). Lesen: Burst 120, dann 2 pro Sekunde; Ändern: Burst 60, dann 1 pro Sekunde; darüber `429`.\n- Dazu kommen Seiten zu Fehlersuche und Activity-Feed-Ereignissen.",
+   "bereich": "api",
+   "datum": "2026-12-22",
+   "wichtig": false
+  },
   {
    "id": "abschaltungen-opus-5-6-sonnet-5-6",
    "quelle": "abschaltungen",
@@ -86,6 +98,18 @@
    "wichtig": false
   },
   {
+   "id": "ki-veraendert-ki-forschung-bei-anthropic",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+   "titel_original": "How AI is changing AI research",
+   "titel_de": "Wie KI die KI-Forschung bei Anthropic verändert",
+   "kurz_de": "Anthropic meldet: Die Ausgaben des mittleren Forschers für KI-Agenten sind seit Januar um etwa das 100-Fache gewachsen. Menschen steuern zunehmend als Manager; kein Bereich läuft vollständig autonom.",
+   "briefing_de": "Anthropic gibt ein Update dazu, wie KI die eigene KI-Forschung verändert:\n- Der mittlere Anthropic-Forscher gibt rund 100-mal mehr für KI-Agenten aus als im Januar (gemessen zu API-Listenpreisen); beim 90. Perzentil ist es das 11-Fache des Medians, in der ersten Jahreshälfte das 4- bis 5-Fache.\n- Mensch als Manager (Automation Level 4): Ende November lag der Anteil von AL4 bei etwa der Hälfte der AI-R&D-Arbeit, im Februar unter 1 % und im August 26 %. Im Oktober liefen rund 75 % der Analyse- und Bauaufgaben auf AL4 oder höher, aber nur 14 % der Entscheidungsaufgaben. Kein Arbeitsbereich ist vollständig autonom (AL5).\n- Die Aktivität wächst: Code pro Beitragendem lag im November bei etwa dem 150-Fachen des Durchschnitts 2021–2024, Trainingsläufe in Kernteams bei etwa dem 6-Fachen von 2025.\n- Arbeit mit unscharfen Zielen ist deutlich weniger automatisiert (14 % bei der unschärfsten, 78 % bei der klarsten Arbeit). Zeit für Risikominderung hat sich von Januar bis Oktober fast verdreifacht, die für Modellentwicklung wuchs um 37 %.\n- Anthropic verzögert seinen nächsten großen Pretraining-Lauf, vor allem für Modellgewichts-Sicherheit und Alignment, und verlagert über 100 weitere Mitarbeitende zu Safety und Security.",
+   "bereich": "forschung",
+   "datum": "2026-12-21",
+   "wichtig": false
+  },
+  {
    "id": "opus-5-6-playbook",
    "quelle": "claude-dev-rss",
    "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
@@ -155,6 +179,18 @@
      "antwort_de": "Standard-Effort ist medium (Sonnet 5.5: high); Thinking ist immer an."
     }
    ]
+  },
+  {
+   "id": "speed-limit-ki-selbstverbesserung-pilot",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "titel_original": "Piloting a speed limit on AI self-improvement",
+   "titel_de": "Pilot: 14 Tage Wartezeit für neue Modelle in der KI-Entwicklung",
+   "kurz_de": "Anthropic hat die erste 14-tägige Wartezeit abgeschlossen: Das neue Modell durfte für Safety-Arbeit genutzt werden, nicht für Capabilities-Forschung. Nur 0,3 % der Nutzung gingen dorthin, beim Vorgänger waren es rund 12 %.",
+   "briefing_de": "Anthropic hatte am 30. November eine 14-tägige Wartezeit als Pilot angekündigt und berichtet nun vom ersten Durchlauf:\n- Das am 3. Dezember fertig trainierte „Model 8“ war in frühen Evaluationen nicht klar besser als Model 7, aber etwas besser in ML-Forschung und deutlich besser beim Schreiben von Kernels. Anthropic startete die Wartezeit vorsorglich.\n- Pausiert waren vier Arten von Capabilities-Arbeit: Suche nach Compute Multipliers, schnelleres Training (z. B. Kernels), RL-Umgebungen und Daten für Capabilities sowie das Anleiten anderer Modelle für diese Arbeit. Safety-Arbeit, Mathe- und Wissenschaftsforschung, Sicherheitsfixes, Produktbau und die Evaluation des Modells selbst blieben erlaubt.\n- Ergebnis laut vorläufiger Schätzung: 0,3 % der Nutzung (nach Compute) gingen in Capabilities-Arbeit, gegenüber 12 % in den ersten 14 Tagen von Model 7, rund 98 % weniger. Die Verstöße waren meist klein und unabsichtlich.\n- Nicht zuverlässig durchsetzbar war, Ergebnisse aus erlaubter Mathe- und Wissenschaftsarbeit aus dem Training herauszuhalten; diese Regel wurde nach der Wartezeit aufgehoben.\n- Anthropic versteht den Pilot als Machbarkeitsnachweis mit einem Modell über 14 Tage; offen bleiben u. a. die Frage, welche Modelle eine Wartezeit auslösen sollten.",
+   "bereich": "richtlinien",
+   "datum": "2026-12-21",
+   "wichtig": false
   },
   {
    "id": "academy-enrollments-api-doku",
