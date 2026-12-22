@@ -1,0 +1,97 @@
+{
+ "zeit": "2026-12-22T10:17:56.967Z",
+ "neu": [
+  {
+   "quelle": "code-changelog",
+   "name": "Claude Code Changelog",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel": "2.1.355",
+   "zeilen": [
+    "- Bug fixes and reliability improvements"
+   ]
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+   "titel": "You can now choose a model and effort level in Claude Duet",
+   "datum": "Mon, 21 Dec 2026 21:46:37 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/better-time-estimates",
+   "titel": "Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6",
+   "datum": "Mon, 21 Dec 2026 20:54:13 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/structured-outputs-v2",
+   "titel": "Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6",
+   "datum": "Mon, 21 Dec 2026 20:25:48 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/thinking-summaries-no-longer-stream",
+   "titel": "Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6",
+   "datum": "Mon, 21 Dec 2026 20:20:46 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on",
+   "titel": "Thinking is always on in Claude Sonnet 5.6",
+   "datum": "Mon, 21 Dec 2026 20:20:38 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "titel": "Claude Opus 5.6 requires data retention by default",
+   "datum": "Mon, 21 Dec 2026 20:20:30 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/design-3d-parts-in-claude",
+   "titel": "Introducing Claude 3D Builds, now in beta",
+   "datum": "Mon, 21 Dec 2026 18:29:11 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+   "titel": "Claude Opus 5.6 and Claude Sonnet 5.6",
+   "datum": "Mon, 21 Dec 2026 18:27:51 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api",
+   "titel": "Admin API now returns Claude Academy enrollments",
+   "datum": "Mon, 21 Dec 2026 17:32:45 GMT"
+  }
+ ]
+}
