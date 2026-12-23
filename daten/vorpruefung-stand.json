@@ -1565,6 +1565,19 @@
    "platform.claude.com/docs/en/api/beta/organization/claude_code/managed_settings/rbac_groups/set",
    "platform.claude.com/docs/en/api/beta/organization/claude_tag",
    "platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles",
+   "platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/create",
+   "platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials",
+   "platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/create",
+   "platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/delete",
+   "platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/list",
+   "platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/retrieve",
+   "platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/update",
+   "platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains",
+   "platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/create",
+   "platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/delete",
+   "platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/list",
+   "platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/retrieve",
+   "platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/update",
    "platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/list",
    "platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/plugins",
    "platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/plugins/retrieve",
@@ -2313,6 +2326,10 @@
    "platform.claude.com/docs/en/manage-claude/claude-tag-api/bundle-rules-and-limits",
    "platform.claude.com/docs/en/manage-claude/claude-tag-api/bundles",
    "platform.claude.com/docs/en/manage-claude/claude-tag-api/channel-rules",
+   "platform.claude.com/docs/en/manage-claude/claude-tag-api/credential-rules",
+   "platform.claude.com/docs/en/manage-claude/claude-tag-api/credentials",
+   "platform.claude.com/docs/en/manage-claude/claude-tag-api/domain-rules",
+   "platform.claude.com/docs/en/manage-claude/claude-tag-api/domains",
    "platform.claude.com/docs/en/manage-claude/claude-tag-api/read-only-mode",
    "platform.claude.com/docs/en/manage-claude/claude-tag-api/read-only-mode-rules",
    "platform.claude.com/docs/en/manage-claude/claude-tag-api/remove-a-channel",
@@ -3816,7 +3833,9 @@
   "zeilen": {
    "December 22, 2026": [
     "cdd6420205",
-    "defae2294b"
+    "defae2294b",
+    "6d1ef173c5",
+    "078fbd90fa"
    ],
    "December 21, 2026": [
     "c1d8c4139d",
@@ -3829,7 +3848,8 @@
     "4772bb7fd9",
     "0736c1a6f2",
     "95931d92a7",
-    "72c359b175"
+    "72c359b175",
+    "155205236f"
    ],
    "December 18, 2026": [
     "e7383923c2",
