@@ -1,0 +1,13 @@
+{
+  "id": "structured-outputs-aeltere-modelle",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/earlier-models",
+  "titel_original": "Structured outputs on Claude 5.5 and earlier",
+  "titel_de": "Structured outputs: Besonderheiten bei Claude 5.5 und älter",
+  "kurz_de": "Neue Doku-Seite: Bei Claude Mythos Preview und allen Modellen bis Version 5.5 gelten für Structured outputs andere Regeln, etwa bei Enum-Schreibweise und optionalen Eigenschaften.",
+  "briefing_de": "Die Seite gilt für Claude Mythos Preview und alle Modelle mit Versionsnummer 5.5 oder niedriger, z. B. Claude Haiku 5.5 und Claude Fable 5.2.\n- Diese Modelle liefern nie den Stop-Grund `schema_enforcement_failed`.\n- Die Schreibweise von `enum`- und `const`-Werten ist nicht garantiert (meist der erste Buchstabe nach einem Leerzeichen); es gibt weder Fehler noch besonderen `stop_reason`. Vergleiche Enum-Werte ohne Beachtung der Groß-/Kleinschreibung.\n- Claude schreibt Eigenschaften in der Reihenfolge des Schemas und kann eine optionale überspringen, die vor einer Pflicht-Eigenschaft steht. Besser: alle Eigenschaften als Pflicht, `null` erlauben, oder optionale ans Ende.\n- Grenzen pro Anfrage: 20 strikte Tools, 24 optionale Parameter, 16 Parameter mit Union-Typen. Kompilierte Grammatiken werden 24 Stunden ab letzter Nutzung zwischengespeichert; eine Änderung der Schema-Struktur macht den Cache ungültig, nur `description`-Änderungen nicht.\n- Ein Schema wechselt nur dann auf ein späteres Modell, wenn du dieses in `model` oder in einem `fallbacks`-Eintrag nennst; ein Alias oder `fallbacks: \"default\"` genügt nicht.",
+  "arbeitsweise_de": "Wer Structured outputs mit Modellen bis 5.5 nutzt und auf spätere Modelle umsteigt, prüft Enum-Vergleiche, die Reihenfolge optionaler Eigenschaften und nichtstandardisierte Schlüsselwörter wie `nullable` – diese akzeptieren die älteren Modelle noch, spätere geben einen Fehler zurück.",
+  "bereich": "api",
+  "datum": "2026-12-23",
+  "wichtig": false
+}
