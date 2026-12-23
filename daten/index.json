@@ -1,8 +1,33 @@
 {
  "version": 1,
- "erzeugt": "2026-12-22T19:22:51.982Z",
- "anzahl": 289,
+ "erzeugt": "2026-12-23T19:02:27.327Z",
+ "anzahl": 292,
  "beitraege": [
+  {
+   "id": "claude-code-2-1-357",
+   "quelle": "code-changelog",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel_original": "Claude Code 2.1.357",
+   "titel_de": "Claude Code 2.1.357: Fehlerbehebungen",
+   "kurz_de": "Claude Code 2.1.357 bringt laut Changelog Fehlerbehebungen und Verbesserungen der Zuverlässigkeit.",
+   "briefing_de": "- Fassung 2.1.357 (23. Dezember 2026) enthält laut Changelog nur Fehlerbehebungen und Verbesserungen der Zuverlässigkeit.\n- Neue Funktionen oder geänderte Einstellungen nennt der Eintrag nicht.",
+   "bereich": "claude-code",
+   "datum": "2026-12-23",
+   "wichtig": false
+  },
+  {
+   "id": "structured-outputs-claude-5-5-und-frueher",
+   "quelle": "platform-doku",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/earlier-models",
+   "titel_original": "Structured outputs on Claude 5.5 and earlier",
+   "titel_de": "Structured outputs bei Claude 5.5 und älter: Unterschiede",
+   "kurz_de": "Neue Doku-Seite: Wie Structured outputs bei Claude Mythos Preview und allen Modellen bis Version 5.5 von neueren Modellen abweichen – Stop-Grund, Enum-Schreibweise, optionale Felder, Limits.",
+   "briefing_de": "Die Seite gilt für Claude Mythos Preview und jedes Modell mit Versionsnummer 5.5 oder niedriger, etwa Claude Haiku 5.5 und Claude Fable 5.2.\n- Diese Modelle liefern den Stop-Grund `schema_enforcement_failed` nicht.\n- Die Groß-/Kleinschreibung von `enum`- und `const`-Werten ist nicht garantiert: Werte ohne Beachtung der Schreibweise vergleichen und keine Werte nutzen, die sich nur darin unterscheiden.\n- Claude schreibt Eigenschaften in der Reihenfolge des Schemas und kann eine optionale Eigenschaft überspringen, die vor einer Pflichteigenschaft steht – auch wenn die Eingabe einen Wert hat. Besser alle Eigenschaften als Pflicht markieren und `null` erlauben, oder optionale Felder ans Ende stellen.\n- Limits pro Anfrage: 20 strikte Tools, 24 optionale Parameter, 16 Parameter mit Union-Typen. Bei „Schema is too complex for compilation.“ Parameter zu Pflichtfeldern machen.\n- Nicht standardisierte Schlüsselwörter wie `nullable` nehmen diese Modelle meist an, spätere Modelle geben dafür einen Fehler. `\"$ref\": \"#\"` außerhalb von `$defs` wird akzeptiert, ergibt aber eine leere oder ungültige Ausgabe ohne Fehler.\n- Kompilierte Grammatiken werden 24 Stunden ab letzter Nutzung zwischengespeichert; geänderte Schema-Struktur (bei Tool-Nutzung auch geänderte Tools) macht den Cache ungültig, geänderte `description`-Felder nicht.",
+   "arbeitsweise_de": "Relevant, wenn du Structured outputs oder strikte Tools nutzt und zwischen Modellen wechselst: Verlass dich bei Claude 5.5 und älter nicht auf nicht standardisierte Schlüsselwörter, da spätere Modelle dafür einen Fehler liefern.",
+   "bereich": "api",
+   "datum": "2026-12-23",
+   "wichtig": false
+  },
   {
    "id": "claude-axion-dunkle-materie",
    "quelle": "anthropic",
@@ -73,6 +98,19 @@
    "briefing_de": "Anthropic zieht nach zwei Monaten Bilanz zum OSS Scanner (Start 15. Oktober):\n- 594 Projekte angemeldet; 85.077 Berichte bis 15. Dezember, 25 % davon gepatcht. Von 12.253 hoch/kritisch bewerteten Berichten wurden 4.378 (36 %) gepatcht. Mediane Zeit bis zum Fix: 6,6 Tage, bei hoch/kritisch 4,7.\n- Genauigkeit: 99 von 100 hoch/kritischen Funden erfüllten die Schwelle des CVD-Programms (vor dem Start 88 %); Schweregrad stimmte bei 78 % von 186 bestätigten Funden mit den Experten überein.\n- Patches: 84 % der Berichte kamen mit mindestens einem von Claude geprüften Patch; Maintainer übernahmen 17 % unverändert. Die Autoren nennen mögliche Verzerrungen, u. a. wählen Maintainer schwierigere Fehler eher selbst.\n- Kosten: geschätzt 8,7 Mio. US-Dollar API-Nutzung, über den Defender Advantage Fund gedeckt.\n- Neu: Berichte als GitHub Security Advisories, Benachrichtigungen über Risiken in Abhängigkeiten, eigene Bericht- und Patch-Richtlinien, Mindest-Schweregrad, Hinweis bei Scans ohne Fund. Aktivieren per Pull Request auf `project.yaml`.",
    "arbeitsweise_de": "Wenn du ein Open-Source-Projekt pflegst: Die neuen Optionen (Security Advisories, Severity-Cutoff, Richtlinien-Dateien) gelten nur für Projekte, die am OSS Scanner teilnehmen, und werden über `project.yaml` im öffentlichen Repository des Scanners aktiviert. Die Autoren weisen darauf hin, dass Claude das Patchen noch nicht vollständig automatisieren kann.",
    "bereich": "forschung",
+   "datum": "2026-12-22",
+   "wichtig": false
+  },
+  {
+   "id": "platform-release-notes-2026-12-22-berichte",
+   "quelle": "platform-release-notes",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel_original": "December 22, 2026 – Claude Enterprise cost and usage reports",
+   "titel_de": "Enterprise-Berichte: null bei Modell, Produkt und Kontextfenster",
+   "kurz_de": "In Claude-Enterprise-Kosten- und Nutzungsberichten können model, product und context_window jetzt null sein. Bericht-Summen für November und Dezember 2026 können höher ausfallen als in früher gespeicherten Berichten.",
+   "briefing_de": "Release Notes vom 22. Dezember 2026:\n- In Claude-Enterprise-Kosten- und Nutzungsberichten können `model`, `product` und `context_window` jetzt `null` enthalten. Das gilt für Daten ab dem 1. November 2026 (UTC) in der Usage and Cost Analytics API und der Claude Enterprise Analytics API. Die Release Notes verlangen, die Integration so anzupassen, dass sie diese Werte akzeptiert.\n- Die Berichte zeigen manche Kosten jetzt schon während des Monats statt erst nach dessen Abschluss. Es sind keine neuen Gebühren.\n- Die Summen für November und Dezember 2026 können höher sein als in früher gespeicherten Berichten. Beide Monate neu abrufen und die gespeicherten Zeilen ersetzen.",
+   "arbeitsweise_de": "Wer Enterprise-Kosten- oder Nutzungsberichte per API abruft und speichert: Parser so anpassen, dass `null` bei `model`, `product` und `context_window` erlaubt ist, und die Monate November und Dezember 2026 neu abrufen, statt alte Zeilen zu behalten.",
+   "bereich": "api",
    "datum": "2026-12-22",
    "wichtig": false
   },
