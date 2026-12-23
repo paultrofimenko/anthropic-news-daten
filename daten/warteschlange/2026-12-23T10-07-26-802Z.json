@@ -1,0 +1,72 @@
+{
+ "zeit": "2026-12-23T10:07:26.802Z",
+ "neu": [
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+   "titel": "The experimental advisor in Claude Code turns off in January",
+   "datum": "Tue, 22 Dec 2026 17:09:39 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/api-keys-view-telemetry-destinations",
+   "titel": "Console API keys can now only view and test telemetry destinations",
+   "datum": "Tue, 22 Dec 2026 16:35:11 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/projects-can-message-each-other",
+   "titel": "Projects can now message each other",
+   "datum": "Tue, 22 Dec 2026 14:30:48 GMT"
+  },
+  {
+   "quelle": "claude-changelog",
+   "name": "Claude-Changelog (claude.com)",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://claude.com/changelog/eval-builder-for-code-review-beta",
+   "titel": "Tune code review with /eval-builder",
+   "datum": "Mon, 21 Dec 2026 20:38:38 GMT"
+  },
+  {
+   "quelle": "code-changelog",
+   "name": "Claude Code Changelog",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "titel": "2.1.357",
+   "zeilen": [
+    "- Bug fixes and reliability improvements"
+   ]
+  },
+  {
+   "quelle": "platform-doku",
+   "name": "Claude-Platform-Doku",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/earlier-models",
+   "titel": null,
+   "datum": null
+  },
+  {
+   "quelle": "platform-release-notes",
+   "name": "Claude Platform Release Notes",
+   "wichtig": false,
+   "art": "ergaenzt",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "titel": "December 21, 2026",
+   "zeilen": [
+    "* In rare cases on models later than Claude 5.5, a response with [structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) or [strict tool calls](https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use) can stop with the new stop reason [`schema_enforcement_failed`](https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons#schema-enforcement-failed). It means that the output didn’t match your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see [Troubleshooting structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting) and [Nonstandard keywords](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/schema-rules#schema-keywords)."
+   ]
+  }
+ ]
+}
