@@ -1,0 +1,13 @@
+{
+  "id": "claude-tag-api-doku-zugangsdaten-domains-seiten",
+  "quelle": "platform-doku",
+  "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domain-rules",
+  "titel_original": "Claude Tag API: credentials and domains documentation pages",
+  "titel_de": "Claude Tag API: Doku zu Zugangsdaten und Domains von Bundles",
+  "kurz_de": "Die Platform-Doku hat neue Seiten zur Claude Tag API (Beta, nur Claude Enterprise): Zugangsdaten und Domain-Einträge eines Bundles verwalten, dazu Regeln und API-Referenz.",
+  "briefing_de": "Neu unter manage-claude/claude-tag-api (Beta, nur für Claude-Enterprise-Organisationen, Beta-Header `experimental-claude-tag-2026-10-21`; Enterprise-Admin-API-Schlüssel mit `read:claude_tag` zum Lesen, `write:claude_tag` zum Ändern):\n- Zugangsdaten: Ein Bundle kann Zugangsdaten für fremde Dienste halten. Typen: `bearer` (HTTP-Header), `basic` (Benutzername und Passwort), `gcp_service_account_key` und `oauth2_jwt_bearer`. Claude Tag fügt das Geheimnis der Anfrage hinzu, gibt es Claude aber nicht; auch keine API-Antwort enthält es. Wer mit Claude dort arbeiten kann, wo das Bundle angehängt ist, kann das Zugangsdatum von Claude nutzen lassen.\n- Domain-Einträge: Ein Eintrag erlaubt (`allow`) oder sperrt (`block`) Anfragen an Hosts. Ein Allow-Eintrag erlaubt standardmäßig nur `GET`, `HEAD` und `OPTIONS` auf Port 443; ein Block-Eintrag gilt standardmäßig für jede Methode und jeden Port. Bei gleicher Ebene gewinnt der Block.\n- Reihenfolge: Bundles am Kanal gehen vor denen am Workspace, dann folgen die Slack-Standards und weitere Bundles. Ein Allow-Eintrag kann Zugriff wegnehmen, etwa `POST`-Anfragen, Client-Zertifikate oder Zertifikat-Pinning. Nicht erfasst sind u. a. das Fetch-Tool, einfache HTTP-Anfragen, GitHub-API und Git sowie die Websuche.\n- Endpunkte unter `/v1/organizations/claude_tag/bundles/{bundle_id}`: `/credentials` und `/domains` jeweils zum Anlegen, Auflisten, Abrufen, Ändern und Löschen. Dazu kommen neue API-Referenzseiten für Bundles, Zugangsdaten und Domains.",
+  "arbeitsweise_de": "Wer Claude Tag mit Zugriff auf eigene Dienste einsetzt, kann Zugangsdaten und Freigaben per API aus einer Pipeline pflegen. Allow-Einträge nur setzen, wenn der Host noch keine passende Freigabe hat: Sie können bestehenden Zugriff einschränken. Gilt nur für Claude-Enterprise-Organisationen in der Beta.",
+  "bereich": "api",
+  "datum": "2026-12-22",
+  "wichtig": false
+}

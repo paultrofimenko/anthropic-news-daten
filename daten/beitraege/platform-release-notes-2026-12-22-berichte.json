@@ -1,0 +1,13 @@
+{
+  "id": "platform-release-notes-2026-12-22-berichte",
+  "quelle": "platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "titel_original": "December 22, 2026 – Enterprise cost and usage reports",
+  "titel_de": "Enterprise-Berichte: null-Werte und frühere Kosten im Monat",
+  "kurz_de": "Claude-Enterprise-Berichte können bei `model`, `product` und `context_window` jetzt `null` enthalten, und sie zeigen manche Kosten schon im laufenden Monat. Integrationen müssen null akzeptieren.",
+  "briefing_de": "Release Notes vom 22.12.2026:\n- Kosten- und Nutzungsberichte für Claude Enterprise können `null` in `model`, `product` und `context_window` enthalten. Das gilt für Daten ab dem 1. November 2026 (UTC) in der Usage and Cost Analytics API und der Claude Enterprise Analytics API.\n- Die Berichte zeigen manche Kosten jetzt während des Monats statt erst nach dessen Abschluss. Das sind keine neuen Kosten.\n- Die Summen für November und Dezember 2026 können höher sein als in früher gespeicherten Berichten. Beide Monate neu abrufen und gespeicherte Zeilen ersetzen.",
+  "arbeitsweise_de": "Wer Berichte aus diesen APIs verarbeitet, sollte `null` bei `model`, `product` und `context_window` zulassen und die Monate November und Dezember 2026 neu abrufen, statt gespeicherte Zeilen weiterzuverwenden. Betrifft nur Claude-Enterprise-Berichte.",
+  "bereich": "api",
+  "datum": "2026-12-22",
+  "wichtig": false
+}
