@@ -1,7 +1,7 @@
 {
  "version": 1,
- "erzeugt": "2026-12-23T19:02:27.327Z",
- "anzahl": 292,
+ "erzeugt": "2026-12-24T01:30:16.642Z",
+ "anzahl": 293,
  "beitraege": [
   {
    "id": "claude-code-2-1-357",
@@ -12,6 +12,18 @@
    "kurz_de": "Claude Code 2.1.357 bringt laut Changelog Fehlerbehebungen und Verbesserungen der Zuverlässigkeit.",
    "briefing_de": "- Fassung 2.1.357 (23. Dezember 2026) enthält laut Changelog nur Fehlerbehebungen und Verbesserungen der Zuverlässigkeit.\n- Neue Funktionen oder geänderte Einstellungen nennt der Eintrag nicht.",
    "bereich": "claude-code",
+   "datum": "2026-12-23",
+   "wichtig": false
+  },
+  {
+   "id": "golden-library-mathematik-lean",
+   "quelle": "anthropic",
+   "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+   "titel_original": "Tools for building a golden library for all of mathematics",
+   "titel_de": "Werkzeuge für eine „Golden Library“ der Mathematik in Lean",
+   "kurz_de": "Gastbeitrag von David Jordan: Mit Claude Opus 5.5, Opus 5.6 und Fable 5.2 entstand eine Lean-Bibliothek zur Quantentopologie samt Werkzeugen, die Definitionen prüfen und auditieren.",
+   "briefing_de": "Der Gastbeitrag beschreibt den Versuch, die Quantentopologie in Lean zu formalisieren – gemeinsam mit Anthropic-Entwicklern.\n- Das Hauptproblem sind nicht die Beweise, sondern die Definitionen: Lean prüft Beweise mechanisch, aber eine fehlerhafte Definition macht einen Satz bedeutungslos, etwa durch Vakuität (die Voraussetzungen widersprechen sich).\n- Die Bibliothek enthält 421 „Pinnacles“ (385 wichtige Sätze und 36 Vermutungen) über 1.819 bewiesenen Hilfssätzen und 24.957 Definitionen; dazu gehören Beweise der Cobordism-Hypothese und der geometrischen Langlands-Vermutung.\n- Vier Werkzeuge (Python-Skripte und Markdown-Dateien): Cataloger, Author, Referee und Auditor. Der Referee pflanzt absichtlich Fehler ein, um die Tests zu testen.\n- Stichproben bei sechs externen KI-generierten Bibliotheken fanden bei etwa 1 % der 13.605 Einträge einen kritischen oder schweren Fehler. Die Funde sind noch nicht von Menschen bestätigt.\n- Die Agenten stellten dem Autor Entscheidungskarten mit einer empfohlenen Option; später entschieden sie selbst, was zu häufigeren Abweichungen von der Empfehlung führte.",
+   "bereich": "forschung",
    "datum": "2026-12-23",
    "wichtig": false
   },
