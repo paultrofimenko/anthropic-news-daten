@@ -1,0 +1,12 @@
+{
+  "id": "claude-code-2-1-358",
+  "quelle": "code-changelog",
+  "url": "https://code.claude.com/docs/en/changelog",
+  "titel_original": "Claude Code 2.1.358",
+  "titel_de": "Claude Code 2.1.358: Auto Mode prüft rm in Git Bash",
+  "kurz_de": "Unter Windows prüft der Auto Mode in Claude Code 2.1.358 ein rm in Git Bash auch dann, wenn das Ziel nicht ausgeschrieben ist, etwa bei „cd out && rm -rf *“.",
+  "briefing_de": "- Nur Windows: Der Auto Mode prüft jetzt ein `rm` in Git Bash, dessen Ziel nicht ausgeschrieben ist, etwa `cd out && rm -rf *`.\n- Vorher wurde so ein Befehl laut Changelog nachgefragt oder abgelehnt; jetzt wird er geprüft.",
+  "bereich": "claude-code",
+  "datum": "2026-12-24",
+  "wichtig": false
+}
