@@ -1,0 +1,14 @@
+{
+ "zeit": "2026-12-24T01:29:29.287Z",
+ "neu": [
+  {
+   "quelle": "anthropic",
+   "name": "anthropic.com",
+   "wichtig": false,
+   "art": "neu",
+   "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+   "titel": null,
+   "datum": "2026-12-23T20:39:44.224Z"
+  }
+ ]
+}
